@@ -166,7 +166,7 @@ function Orden {
   while ($quedan.Count -gt 0) {
     $ola = @($quedan | Where-Object {
         $ok = $true
-        foreach ($d in @($_.depende_de)) { if ($d -and -not $hecho.ContainsKey($d) -and ((EstadoDe $d) -notmatch '^listo')) { $ok = $false } }
+        foreach ($d in @($_.depende_de)) { if ($d -and ($d -notmatch '/') -and -not $hecho.ContainsKey($d)) { $ok = $false } }
         $ok })
     if ($ola.Count -eq 0) { break }
     $olas += , $ola; foreach ($t in $ola) { $hecho[$t.id] = $true }
@@ -183,6 +183,7 @@ if ($Probar) {
     foreach ($t in $ola) { Write-Host ("    {0,-18} {1}" -f $t.id, $t.titulo) }
   }
   foreach ($t in $trabajos) { $p = NoSeCorre $t; if ($p) { Ojo ("  No lo corro: {0} ({1})" -f $t.id, $p) } }
+  foreach ($t in $trabajos) { foreach ($d in @($t.depende_de)) { if ($d -match '/' -and ((EstadoDe $d) -notmatch '^listo')) { Ojo ("  {0} espera a {1}, de otro lote: este lanzador se queda esperándolo." -f $t.id, $d) } } }
   exit 0
 }
 
@@ -245,7 +246,12 @@ function Worktree($t) {
   New-Item -ItemType Directory -Force (Split-Path $dir -Parent) | Out-Null
   $existe = (& git -C $repo branch --list $t.rama | Out-String).Trim()
   if ($existe) { & git -C $repo worktree add --quiet $dir $t.rama 2>&1 | Out-Null }
-  else { & git -C $repo worktree add --quiet -b $t.rama $dir origin/main 2>&1 | Out-Null }
+  else {
+    # «desde»: la rama de la que sale el worktree (por omisión origin/main); así una cadena sigue el trabajo de su paso
+    # anterior sin esperar a que se fusione.
+    $desde = 'origin/main'; if ($t.desde) { $desde = [string]$t.desde }
+    & git -C $repo worktree add --quiet -b $t.rama $dir $desde 2>&1 | Out-Null
+  }
   if (-not (Test-Path (Join-Path $dir '.git'))) { throw "No pude crear el worktree de $($t.id) en $dir" }
   return $dir
 }
@@ -255,7 +261,7 @@ function Instrucciones($t, [string]$dir) {
   if (-not (Test-Path $f)) { throw "No encuentro las instrucciones $f" }
   $txt = Get-Content $f -Raw -Encoding UTF8
   $v = @{ ID = $t.id; RAMA = $t.rama; REPO = $t.repo; REPORTE = (Join-Path $reg "$($t.id).md"); HOY = (Get-Date -Format 'yyyy-MM-dd HH:mm') }
-  if ($t.vars) { foreach ($p in $t.vars.PSObject.Properties) { $v[$p.Name] = [string]$p.Value } }
+  if ($t.vars) { foreach ($p in $t.vars.PSObject.Properties) { $v[$p.Name] = ([string]$p.Value).Replace('{{MC}}', $mc) } }
   $ramas = @(); $reps = @()
   foreach ($d in @($t.depende_de)) { if ($d -and $porId.ContainsKey($d)) { $ramas += ('`' + $porId[$d].rama + '`'); $reps += ('`' + (Join-Path $reg "$d.md") + '`') } }
   $v['DEPS_RAMAS'] = ($ramas -join ', '); $v['DEPS_REPORTES'] = ($reps -join ', ')
@@ -299,6 +305,7 @@ function Arranca($t) {
   if ($t.esfuerzo) { $args2 += @('--effort', [string]$t.esfuerzo) }
   $args2 += @('--permission-mode', 'acceptEdits', '--allowedTools', $permitidas, '--disallowedTools', $prohibidas,
     '--add-dir', $reg, '--max-budget-usd', $tope.ToString('0.00', $inv), '--output-format', 'json')
+  foreach ($x in @($t.dirs_extra)) { if ($x) { $args2 += @('--add-dir', (Join-Path $mc $x)) } }
   if ($sigue -and $e.sesion -and ($e.cuenta -eq $firma)) { $args2 += @('--resume', [string]$e.sesion) }
   $salida = Join-Path $reg ("{0}-{1}.json" -f $t.id, (Get-Date -Format 'yyyyMMdd-HHmmss'))
   $job = Start-Job -Name $t.id -ScriptBlock $bloque -ArgumentList $dir, $cfg, $args2, $salida
@@ -375,7 +382,21 @@ while ($true) {
       if ($listas) { Arranca $t; Guarda }
     }
   }
-  if ($script:corriendo.Count -eq 0) { break }
+  if ($script:corriendo.Count -eq 0) {
+    # Sin nada corriendo: solo se queda esperando si algún trabajo espera a otro lote que todavía puede terminar.
+    $espera = $false
+    if (-not $script:parar) {
+      foreach ($t in $trabajos) {
+        if ($est[$t.id].estado -ne 'pendiente' -or (NoSeCorre $t)) { continue }
+        $externas = @(@($t.depende_de) | Where-Object { $_ -match '/' -and ((EstadoDe $_) -match '^(pendiente|corriendo)$') })
+        if ($externas.Count -gt 0) { $espera = $true }
+      }
+    }
+    if (-not $espera) { break }
+    if (-not $script:avisoEspera) { Write-Host ("[{0}] Esperando a que termine el otro lote del que depende este; no cierres la ventana." -f (Hora)) -ForegroundColor Cyan; $script:avisoEspera = $true }
+    Start-Sleep -Seconds 60
+    continue
+  }
   Start-Sleep -Seconds 20
 }
 

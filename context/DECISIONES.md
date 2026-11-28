@@ -3762,3 +3762,29 @@ Lo pidió Chris el 2026-11-26: *«hay que pulir el sistema de estados para que j
 **Lo que esta decisión NO hace:** no cambia quién tiene ningún repo, ni saca a Studio de la pausa (D-079).
 
 **Criterio de borrado:** se reabre si el cierre de una cuenta vuelve a mostrar un estado que no está en `LINEAS.md`.
+
+## D-089 — MÉTODO CANTÚ: LA GALERÍA DE CLAUDE ES LA ÚNICA PARA VOTAR Y APROBAR LAS LECCIONES DE MATE
+
+**Fecha:** 2026-11-28 · **Proyecto:** Método Cantú · **Línea:** B, Lecciones mate · **Origen:** el hilo «Arreglar el flujo de
+votación de la galería» de cuentachris. **Estado: decidida por Chris.**
+
+Chris, después del diagnóstico y del análisis de las dos galerías (`cantu-revisiones/prototipos/galeria-artefacto/galeria/DIAGNOSTICO-FLUJO-2026-11-28.md`):
+*«entonces todo indica que la galeria de claude es la mejor opcion / procede con la galeria y probar el primer boton, pero no
+lo hagas aqui […] si quiero ir con tu recomendacion»*.
+
+### La regla
+
+- **El artefacto de la galería de mate es la única galería donde se vota y se aprueba.** La galería de la PC
+  (`cantu-revisiones/servidor/`) deja de pedir votos y queda como fuente de las páginas compiladas.
+- **Lo primero es probar el botón** que, al mandar feedback, arranca el arreglo sin que Chris avise (capacidad `mcp`,
+  conector «Claude Code Remote», `fire_trigger`, con una vuelta cada hora de respaldo).
+- **Lo construye cuentapato** (trabajo pesado en PowerShell); cuentachris supervisa. El encargo:
+  `cantu-revisiones/prototipos/galeria-artefacto/galeria/ENCARGO-BOTON-ARREGLO.md`.
+- **El candado** (`cantu-revisiones/servidor/candado.mjs`, PR 33) tiene que estar en verde antes de fusionar cada paso.
+
+**Lo que esta decisión NO hace:** no cambia el estado de ninguna línea en `LINEAS.md` (Chris va a repartir las líneas entre
+las dos cuentas aparte), ni decide los cinco estados, la aprobación de Meche o las correcciones sin voto, que siguen
+pendientes de Chris.
+
+**Criterio de borrado:** se reabre si la prueba del botón muestra que una página no puede arrancar la tarea y la vuelta de cada
+hora no basta.

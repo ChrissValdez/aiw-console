@@ -34,13 +34,17 @@ En `{{GENERADOR_PY}}` (y en `{{REVISAR_PY}}`, si existe):
    el contexto termina en dos puntos; ninguna fórmula repite la del paso anterior; los verbos son del
    repertorio de §2.3 más los que este repo ya añadió (`Derivar` en Cálculo, `Completar` en
    Geometría analítica); el techo de 130 palabras; nada de lo prohibido de §2.2.
-4. **Una pregunta de muestra.** Pasa a v1.6 la primera pregunta de la primera lección, regenera
+4. **Lo que el generador borra de la raíz.** Si al regenerar desaparece algo de la raíz que se puso
+   a mano (en Geometría analítica, las líneas `\everydisplay…` del «aire parejo entre bloques»,
+   manual v1.5 §10.5, commit a1631cf), enséñale al generador a escribirlo, para que regenerar no
+   deshaga nada. Compara la raíz de `main` con la regenerada para comprobarlo.
+5. **Una pregunta de muestra.** Pasa a v1.6 la primera pregunta de la primera lección, regenera
    (`{{GENERADOR}}`), compila desde `quizzes/` (`xelatex -shell-escape -interaction=nonstopmode {{RAIZ_TEX}}`)
    y comprueba en el `.tex` que esa pregunta sale en v1.6 y las demás igual que antes.
-5. **Escribe para los bloques**, al final de `quizzes/LEEME.md`, una sección «Retro v1.6 en los
+6. **Escribe para los bloques**, al final de `quizzes/LEEME.md`, una sección «Retro v1.6 en los
    datos» con cómo se escribe una pregunta en v1.6 en este repo: los argumentos, un ejemplo completo
    (la de muestra) y las comprobaciones. Las sesiones de los bloques la leen antes de empezar.
-6. Commit por nombre de lo que cambiaste y de lo regenerado, y `git push -u origin {{RAMA}}`.
+7. Commit por nombre de lo que cambiaste y de lo regenerado, y `git push -u origin {{RAMA}}`.
 
 **Prohibido:** cambiar claves, opciones o enunciados; pasar a v1.6 más preguntas que la de muestra
 (eso es de los bloques); editar la norma, los manuales o los `.sty`; `git push` a `main`, `--force`,

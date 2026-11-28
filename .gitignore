@@ -10,3 +10,6 @@ node_modules/
 # to be re-included — git does not descend into an excluded directory, so a negation on the files
 # inside it alone would never take effect.
 !tests/fixtures/**/.aiw/
+
+# La consola de tandas se arma y se publica como artefacto; no se versiona.
+tandas/consola.html

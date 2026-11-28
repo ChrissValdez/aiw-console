@@ -371,7 +371,8 @@
         "GENERADOR_PY": "herramientas/quizzes/generar.py",
         "REVISAR_PY": "herramientas/quizzes/revisar.py",
         "RAIZ_TEX": "Calculo-Quizzes.tex",
-        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md",
+        "EXTRA": "6b. **Dos correcciones que Chris aprobó el 2026-11-28** (excepción a «no cambiar opciones ni enunciados», solo para estas dos; están en el reporte del cierre de claves, `{{MC}}\\_tandas\\registro\\claves-ij\\cal-cierre.md`):\n   - CAL-07, pregunta 3: el distractor `-|x|` pasa a `x^2`, con el error «se confundió el valor absoluto con el cuadrado; los dos quitan el signo, pero el cuadrado cambia el tamaño».\n   - CAL-19, pregunta 5: el enunciado pasa a \\(y = \\cos\\!\\left(2x - \\tfrac{\\pi}{3}\\right)\\); clave «\\(\\pi\\), \\(\\tfrac{\\pi}{6}\\) a la derecha»; distractores «\\(\\pi\\), \\(\\tfrac{\\pi}{3}\\) a la derecha» (no sacó el factor común), «\\(\\pi\\), \\(\\tfrac{\\pi}{6}\\) a la izquierda» (siguió el signo) y «\\(4\\pi\\), \\(\\tfrac{\\pi}{6}\\) a la derecha» (multiplicó el periodo por el factor). Rehaz sus pasos: \\(2x - \\tfrac{\\pi}{3} = 2\\left(x - \\tfrac{\\pi}{6}\\right)\\), \\(T = \\pi\\), traslado \\(\\tfrac{\\pi}{6}\\) a la derecha. Resuélvela otra vez y comprueba que la clave es la única correcta.\n   Hazlas en los datos con el formato que ya tienen (no las pases a v1.6: eso es de los bloques) y anótalas en tu reporte."
       }
     },
     {
@@ -639,7 +640,8 @@
         "GENERADOR_PY": "herramientas/quizzes/armar_quizzes.py",
         "REVISAR_PY": "(no hay)",
         "RAIZ_TEX": "GeometriaAnalitica-Quizzes.tex",
-        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md",
+        "EXTRA": ""
       }
     },
     {

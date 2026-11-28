@@ -44,6 +44,7 @@ En `{{GENERADOR_PY}}` (y en `{{REVISAR_PY}}`, si existe):
 6. **Escribe para los bloques**, al final de `quizzes/LEEME.md`, una sección «Retro v1.6 en los
    datos» con cómo se escribe una pregunta en v1.6 en este repo: los argumentos, un ejemplo completo
    (la de muestra) y las comprobaciones. Las sesiones de los bloques la leen antes de empezar.
+{{EXTRA}}
 7. Commit por nombre de lo que cambiaste y de lo regenerado, y `git push -u origin {{RAMA}}`.
 
 **Prohibido:** cambiar claves, opciones o enunciados; pasar a v1.6 más preguntas que la de muestra

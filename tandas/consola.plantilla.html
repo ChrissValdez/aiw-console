@@ -75,7 +75,7 @@ const ATN = { UNATTENDED: 'Sin revisión', SEMI_ATTENDED: 'Revisión al final', 
 const LINEAS = { A: 'Dashboard', B: 'Lecciones mate', C: 'Lecciones español', D: 'Landing', E: 'Quizzes', F: 'Revisiones',
   I: 'Cálculo diferencial', J: 'Geometría analítica', K: 'Redes sociales' };
 const LOTES = { 'claves-ij': 'Claves y retro de los quizzes de Cálculo y Geometría analítica',
-  'v16-ij': 'Quizzes de Cálculo y Geometría analítica a v1.6', migracion: 'Migración a un Moodle limpio',
+  'v16-ij': 'Retro v1.6 de los quizzes de Cálculo y Geometría analítica', migracion: 'Migración a un Moodle limpio',
   'lecciones-mate': 'Revisión de lecciones de mate por área', bancos: 'Compilación de los bancos' };
 const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
 const porClave = {}; D.trabajos.forEach(t => porClave[t.lote + '/' + t.id] = t);

@@ -345,96 +345,494 @@
       "nota": "Claude te junta en una sola página las preguntas que no pudo decidir solo; tú eliges en cada una."
     },
     {
-      "id": "cal-v16-generador",
+      "id": "cal-v16-gen",
       "lote": "v16-ij",
       "linea": "I",
-      "titulo": "Pasar el generador de Cálculo diferencial al formato v1.6 (sin errores frecuentes)",
+      "titulo": "Preparar el generador de Cálculo diferencial para escribir la retro en v1.6",
       "tipo": "claude",
       "relacion": "cadena",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-v16-gen",
+      "desde": "tanda/claves-ij/cal-cierre",
       "depende_de": [
         "claves-ij/cal-cierre"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir",
-      "nota": "Espera tu sí: ¿Cálculo y Geometría analítica también van a v1.6, como el Banco PAA?"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-generador.md",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "GENERADOR_PY": "herramientas/quizzes/generar.py",
+        "REVISAR_PY": "herramientas/quizzes/revisar.py",
+        "RAIZ_TEX": "Calculo-Quizzes.tex",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
     },
     {
-      "id": "cal-v16-bloques",
+      "id": "cal-1-v16",
       "lote": "v16-ij",
       "linea": "I",
-      "titulo": "Reescribir la retro de Cálculo diferencial a v1.6, por bloques en paralelo",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-01 a CAL-08",
       "tipo": "claude",
       "relacion": "paralelo",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-1-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
       "depende_de": [
-        "cal-v16-generador"
+        "cal-v16-gen"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-01 a CAL-08",
+        "ARCHIVO": "herramientas/quizzes/datos/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-2-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-09 a CAL-14",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-2-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-09 a CAL-14",
+        "ARCHIVO": "herramientas/quizzes/datos/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-3-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-15 a CAL-19",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-3-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-15 a CAL-19",
+        "ARCHIVO": "herramientas/quizzes/datos/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-4-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-20 a CAL-25",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-4-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-20 a CAL-25",
+        "ARCHIVO": "herramientas/quizzes/datos/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-5-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-26 a CAL-30",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-5-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-26 a CAL-30",
+        "ARCHIVO": "herramientas/quizzes/datos/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-6-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-31 a CAL-37",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-6-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-31 a CAL-37",
+        "ARCHIVO": "herramientas/quizzes/datos/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "cal-7-v16",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Retro de Cálculo diferencial a v1.6, CAL-38 a CAL-45",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-7-v16",
+      "desde": "tanda/v16-ij/cal-v16-gen",
+      "depende_de": [
+        "cal-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-38 a CAL-45",
+        "ARCHIVO": "herramientas/quizzes/datos/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
     },
     {
       "id": "cal-v16-cierre",
       "lote": "v16-ij",
       "linea": "I",
-      "titulo": "Juntar, compilar y subir Cálculo diferencial en v1.6",
+      "titulo": "Juntar los bloques de Cálculo diferencial en v1.6, compilar y subir la rama",
       "tipo": "claude",
       "relacion": "cadena",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-calculo",
+      "rama": "tanda/v16-ij/cal-v16-cierre",
+      "desde": "tanda/v16-ij/cal-v16-gen",
       "depende_de": [
-        "cal-v16-bloques"
+        "cal-1-v16",
+        "cal-2-v16",
+        "cal-3-v16",
+        "cal-4-v16",
+        "cal-5-v16",
+        "cal-6-v16",
+        "cal-7-v16"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-cierre.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "RAIZ_TEX": "Calculo-Quizzes.tex",
+        "REVISAR": "python herramientas/quizzes/revisar.py (tiene que decir sin problemas)",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
     },
     {
-      "id": "gan-v16-generador",
+      "id": "gan-v16-gen",
       "lote": "v16-ij",
       "linea": "J",
-      "titulo": "Pasar el generador de Geometría analítica al formato v1.6 (sin errores frecuentes)",
+      "titulo": "Preparar el generador de Geometría analítica para escribir la retro en v1.6",
       "tipo": "claude",
       "relacion": "cadena",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-v16-gen",
+      "desde": "tanda/claves-ij/gan-cierre",
       "depende_de": [
         "claves-ij/gan-cierre"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir",
-      "nota": "Espera tu sí: ¿Cálculo y Geometría analítica también van a v1.6, como el Banco PAA?"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-generador.md",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "GENERADOR_PY": "herramientas/quizzes/armar_quizzes.py",
+        "REVISAR_PY": "(no hay)",
+        "RAIZ_TEX": "GeometriaAnalitica-Quizzes.tex",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
     },
     {
-      "id": "gan-v16-bloques",
+      "id": "gan-1-v16",
       "lote": "v16-ij",
       "linea": "J",
-      "titulo": "Reescribir la retro de Geometría analítica a v1.6, por bloques en paralelo",
+      "titulo": "Retro de Geometría analítica a v1.6, GAN-01 a GAN-08",
       "tipo": "claude",
       "relacion": "paralelo",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-1-v16",
+      "desde": "tanda/v16-ij/gan-v16-gen",
       "depende_de": [
-        "gan-v16-generador"
+        "gan-v16-gen"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-01 a GAN-08",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "gan-2-v16",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Retro de Geometría analítica a v1.6, GAN-09 a GAN-15",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-2-v16",
+      "desde": "tanda/v16-ij/gan-v16-gen",
+      "depende_de": [
+        "gan-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-09 a GAN-15",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "gan-3-v16",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Retro de Geometría analítica a v1.6, GAN-16 a GAN-22",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-3-v16",
+      "desde": "tanda/v16-ij/gan-v16-gen",
+      "depende_de": [
+        "gan-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-16 a GAN-22",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "gan-4-v16",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Retro de Geometría analítica a v1.6, GAN-23 a GAN-29",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-4-v16",
+      "desde": "tanda/v16-ij/gan-v16-gen",
+      "depende_de": [
+        "gan-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-23 a GAN-29",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "gan-5-v16",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Retro de Geometría analítica a v1.6, GAN-30 a GAN-35",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-5-v16",
+      "desde": "tanda/v16-ij/gan-v16-gen",
+      "depende_de": [
+        "gan-v16-gen"
+      ],
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 20,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-30 a GAN-35",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase3.py y herramientas/quizzes/preguntas/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
     },
     {
       "id": "gan-v16-cierre",
       "lote": "v16-ij",
       "linea": "J",
-      "titulo": "Juntar, compilar y subir Geometría analítica en v1.6",
+      "titulo": "Juntar los bloques de Geometría analítica en v1.6, compilar y subir la rama",
       "tipo": "claude",
       "relacion": "cadena",
       "atencion": "SEMI_ATTENDED",
       "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/v16-ij/gan-v16-cierre",
+      "desde": "tanda/v16-ij/gan-v16-gen",
       "depende_de": [
-        "gan-v16-bloques"
+        "gan-1-v16",
+        "gan-2-v16",
+        "gan-3-v16",
+        "gan-4-v16",
+        "gan-5-v16"
       ],
-      "aprobado": false,
-      "estado_cola": "por-escribir"
+      "dirs_extra": [
+        "cantu-quizzes-latex/PAA/revision-v1.6"
+      ],
+      "instrucciones": "instrucciones/v16-ij-cierre.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "RAIZ_TEX": "GeometriaAnalitica-Quizzes.tex",
+        "REVISAR": "el generador ya revisa cada pregunta",
+        "ESPEC": "{{MC}}\\cantu-quizzes-latex\\PAA\\revision-v1.6\\INSTRUCCIONES-REVISION.md"
+      }
+    },
+    {
+      "id": "v16-ij-ronda",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Tu ronda de correcciones de la retro v1.6 de Cálculo y Geometría analítica",
+      "tipo": "humano",
+      "relacion": "cadena",
+      "atencion": "ATTENDED",
+      "depende_de": [
+        "cal-v16-cierre",
+        "gan-v16-cierre"
+      ],
+      "nota": "Claude te arma la galería con una muestra por lección para que des tus correcciones en una sola ronda."
     },
     {
       "id": "mig-tanda1",

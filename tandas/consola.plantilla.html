@@ -1,0 +1,159 @@
+<title>Cola de tandas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: resumen arriba (qué espera de ti, cuentas por atención), luego un carril por lote con sus olas en orden. */
+:root {
+  --bg: #f5f6f8; --panel: #ffffff; --fg: #1b2330; --muted: #5d6878; --line: #dde1e7; --accent: #2f5d8a;
+  --ok: #1f7a4a; --ok-bg: #e4f3ea; --bad: #b3261e; --bad-bg: #fbe7e5; --wait: #6b7280; --wait-bg: #eef0f3;
+  --run: #2f5d8a; --run-bg: #e3edf7; --rev: #8a5a00; --rev-bg: #fbf0d9;
+  --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161c; --panel: #1a2028; --fg: #e4e8ee; --muted: #9aa4b2; --line: #2a323d; --accent: #8db8e3;
+  --ok: #6fd39a; --ok-bg: #173226; --bad: #f28b82; --bad-bg: #3a1d1b; --wait: #a3abb7; --wait-bg: #232a34;
+  --run: #8db8e3; --run-bg: #1c2d40; --rev: #f0c060; --rev-bg: #3a2e14; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #12161c; --panel: #1a2028; --fg: #e4e8ee; --muted: #9aa4b2; --line: #2a323d; --accent: #8db8e3;
+  --ok: #6fd39a; --ok-bg: #173226; --bad: #f28b82; --bad-bg: #3a1d1b; --wait: #a3abb7; --wait-bg: #232a34;
+  --run: #8db8e3; --run-bg: #1c2d40; --rev: #f0c060; --rev-bg: #3a2e14; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 28px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.05rem; font-weight: 600; margin: 0; }
+.sub { color: var(--muted); font-size: .85rem; font-family: var(--mono); margin-top: 4px; }
+.cuentas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.cuenta { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; }
+.cuenta b { font-size: 1.5rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+.cuenta span { color: var(--muted); font-size: .85rem; }
+.cuenta .k { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--fg); font-weight: 600; }
+.ti { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--rev); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; }
+.ti ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.lote { display: grid; gap: 10px; }
+.lote header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; }
+.lote header code { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+.ola { display: grid; gap: 6px; }
+.ola-t { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.fila { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px;
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: start; }
+.fila .t { min-width: 0; }
+.fila .id { font-family: var(--mono); font-size: .78rem; color: var(--muted); }
+.fila .res { grid-column: 1 / -1; font-size: .82rem; color: var(--muted); min-width: 0; overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.chip { font-size: .74rem; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid var(--line); color: var(--muted); }
+.e-ok { background: var(--ok-bg); color: var(--ok); border-color: transparent; }
+.e-bad { background: var(--bad-bg); color: var(--bad); border-color: transparent; }
+.e-wait { background: var(--wait-bg); color: var(--wait); border-color: transparent; }
+.e-run { background: var(--run-bg); color: var(--run); border-color: transparent; }
+.e-rev { background: var(--rev-bg); color: var(--rev); border-color: transparent; }
+.leyenda { color: var(--muted); font-size: .85rem; display: grid; gap: 2px; }
+@media (max-width: 560px) { .fila { grid-template-columns: 1fr; } .chips { justify-content: flex-start; } }
+</style>
+
+<div class="wrap">
+  <div>
+    <h1>Cola de tandas</h1>
+    <div class="sub" id="sub"></div>
+  </div>
+  <section class="ti" id="ti"></section>
+  <section class="cuentas" id="cuentas"></section>
+  <div id="lotes" style="display:grid;gap:28px"></div>
+  <div class="leyenda">
+    <div><b>Sin revisión</b>: corre sola y nadie la revisa.</div>
+    <div><b>Revisión al final</b>: corre sola y tú la revisas cuando termina.</div>
+    <div><b>Contigo</b>: no empieza sin ti.</div>
+    <div>Esta página sale de <code>aiw-console/tandas/cola.json</code> y del registro del lanzador en tu PC; no guarda nada propio.</div>
+  </div>
+</div>
+
+<script>
+const D = /*DATOS*/null;
+const ATN = { UNATTENDED: 'Sin revisión', SEMI_ATTENDED: 'Revisión al final', ATTENDED: 'Contigo' };
+const LINEAS = { A: 'Dashboard', B: 'Lecciones mate', C: 'Lecciones español', D: 'Landing', E: 'Quizzes', F: 'Revisiones',
+  I: 'Cálculo diferencial', J: 'Geometría analítica', K: 'Redes sociales' };
+const LOTES = { 'claves-ij': 'Claves y retro de los quizzes de Cálculo y Geometría analítica',
+  'v16-ij': 'Quizzes de Cálculo y Geometría analítica a v1.6', migracion: 'Migración a un Moodle limpio',
+  'lecciones-mate': 'Revisión de lecciones de mate por área', bancos: 'Compilación de los bancos' };
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
+const porClave = {}; D.trabajos.forEach(t => porClave[t.lote + '/' + t.id] = t);
+const dep = (t, d) => porClave[d.includes('/') ? d : t.lote + '/' + d];
+
+function estado(t) {
+  const r = t.run && t.run.estado;
+  if (r && r !== 'pendiente') {
+    const m = { 'listo': ['Listo', 'e-ok'], 'listo-por-revisar': ['Listo, por revisar', 'e-rev'], 'corriendo': ['Corriendo', 'e-run'],
+      'detenido': ['Detenido', 'e-bad'], 'fallo': ['Falló', 'e-bad'], 'limite': ['Sin cuenta (límite)', 'e-bad'], 'bloqueado': ['Bloqueado', 'e-bad'] };
+    return m[r] || [r, 'e-wait'];
+  }
+  if (t.tipo === 'humano') return ['Te toca', 'e-rev'];
+  if (t.aprobado === false) return ['Espera tu sí', 'e-rev'];
+  if (t.estado_cola === 'por-escribir') return ['Por escribir', 'e-wait'];
+  if (t.tipo === 'externo') return ['Otro lanzador', 'e-wait'];
+  const faltan = (t.depende_de || []).filter(d => { const x = dep(t, d); return !(x && x.run && /^listo/.test(x.run.estado)); });
+  return faltan.length ? ['Espera a ' + faltan.length, 'e-wait'] : ['Lista para lanzar', 'e-wait'];
+}
+function olas(ts) {
+  const hecho = new Set(), res = []; let quedan = ts.slice();
+  while (quedan.length) {
+    const ola = quedan.filter(t => (t.depende_de || []).every(d => d.includes('/') || hecho.has(d)));
+    if (!ola.length) { res.push(quedan); break; }
+    res.push(ola); ola.forEach(t => hecho.add(t.id)); quedan = quedan.filter(t => !hecho.has(t.id));
+  }
+  return res;
+}
+
+document.getElementById('sub').textContent = 'Armada ' + D.generado.slice(0, 16).replace('T', ' ') + ' UTC' +
+  (D.actualizado ? ' · registro de la PC al ' + D.actualizado.replace('T', ' ').slice(0, 16) : ' · sin registro de la PC todavía');
+
+const listas = t => (t.depende_de || []).every(d => { const x = dep(t, d); return x && x.run && /^listo/.test(x.run.estado); });
+const ti = D.trabajos.filter(t => {
+  const [, c] = estado(t);
+  if (c === 'e-bad') return true;
+  if (c !== 'e-rev') return false;
+  if (t.run) return true;                       // terminó y espera tu revisión
+  if (t.aprobado === false) return !(t.depende_de || []).some(d => !d.includes('/'));  // el primero de su cadena
+  return listas(t);                             // tu paso, cuando ya le toca
+});
+const tiEl = document.getElementById('ti');
+tiEl.appendChild(el('h2', '', 'Qué espera de ti'));
+if (!ti.length) tiEl.appendChild(el('div', '', 'Nada por ahora.'));
+else { const ol = el('ol'); ti.forEach(t => { const li = el('li', '', estado(t)[0] + ': ' + t.titulo + ' (Línea ' + t.linea + ', ' + (LINEAS[t.linea] || '') + ')'); ol.appendChild(li); }); tiEl.appendChild(ol); }
+
+const cu = document.getElementById('cuentas');
+['UNATTENDED', 'SEMI_ATTENDED', 'ATTENDED'].forEach(a => {
+  const ts = D.trabajos.filter(t => t.atencion === a), ok = ts.filter(t => /^listo/.test((t.run || {}).estado || '')).length;
+  const c = el('div', 'cuenta'); c.appendChild(el('div', 'k', ATN[a])); c.appendChild(el('b', '', ts.length));
+  c.appendChild(el('span', '', ok + ' terminados')); cu.appendChild(c);
+});
+const cor = D.trabajos.filter(t => (t.run || {}).estado === 'corriendo').length;
+const c2 = el('div', 'cuenta'); c2.appendChild(el('div', 'k', 'Corriendo ahora')); c2.appendChild(el('b', '', cor));
+c2.appendChild(el('span', '', 'sesiones en la PC')); cu.appendChild(c2);
+
+const lotesEl = document.getElementById('lotes');
+[...new Set(D.trabajos.map(t => t.lote))].forEach(l => {
+  const ts = D.trabajos.filter(t => t.lote === l), s = el('section', 'lote'), h = el('header');
+  h.appendChild(el('h2', '', LOTES[l] || l)); h.appendChild(el('code', '', '-Lote ' + l)); s.appendChild(h);
+  olas(ts).forEach((ola, i) => {
+    const o = el('div', 'ola');
+    o.appendChild(el('div', 'ola-t', 'Paso ' + (i + 1) + (ola.length > 1 ? ' · ' + ola.length + ' en paralelo' : '')));
+    ola.forEach(t => {
+      const f = el('div', 'fila'), tx = el('div', 't');
+      tx.appendChild(el('div', '', t.titulo));
+      tx.appendChild(el('div', 'id', t.id + ' · Línea ' + t.linea + ', ' + (LINEAS[t.linea] || '') + (t.repo ? ' · ' + t.repo : '')));
+      f.appendChild(tx);
+      const ch = el('div', 'chips'), [et, ec] = estado(t);
+      ch.appendChild(el('span', 'chip ' + ec, et)); ch.appendChild(el('span', 'chip', ATN[t.atencion] || ''));
+      f.appendChild(ch);
+      const r = (t.run && t.run.resultado) ? t.run.resultado.replace('RESULTADO: ', '') : (t.nota || '');
+      const min = t.run && t.run.minutos ? ' · ' + t.run.minutos + ' min' : '';
+      if (r || min) f.appendChild(el('div', 'res', r + min));
+      o.appendChild(f);
+    });
+    s.appendChild(o);
+  });
+  lotesEl.appendChild(s);
+});
+</script>

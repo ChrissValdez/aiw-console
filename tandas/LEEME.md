@@ -1,0 +1,57 @@
+# Tandas en paralelo
+
+> **v0 · 2026-11-28.** Lo armó un hilo de `cuentachris` a pedido de Chris: quitar tiempos muertos y gastar de verdad
+> las dos suscripciones. Una sola ventana de Claude Code gasta ~1 % por hora de la cuenta; diez sesiones a la vez gastan
+> diez veces eso y terminan diez veces antes.
+
+## La idea
+
+- **Lo secuencial se programa en cadena; lo paralelo se lanza en paralelo.** Es la doctrina de
+  `context/CLASIFICACION-DE-RUNS.md`: el cierre de cada trabajo (§2), la relación entre trabajos (§10) y a qué vehículo va
+  (§11). Aquí se aplica a la semana de trabajo de Método Cantú.
+- **Cada trabajo dice qué atención necesita**, con los tres modos de siempre:
+  - `UNATTENDED`, **sin revisión**: corre sola y nadie la revisa;
+  - `SEMI_ATTENDED`, **revisión al final**: corre sola y Chris la revisa cuando termina;
+  - `ATTENDED`, **contigo**: no empieza sin Chris (por ejemplo, correcciones de UX que él tiene que dar primero).
+- **El patrón que mejor ha funcionado:** revisiones sin atención en paralelo, una revisión al final de lo que se
+  implementó, y una sola ronda de correcciones con Chris al cierre del lote.
+
+## Los archivos
+
+| Archivo | Qué es |
+|---|---|
+| `cola.json` | **La única fuente de la cola.** Cada trabajo: lote, línea, atención, relación, dependencias, repo, rama, instrucciones. |
+| `instrucciones/*.md` | Lo que lee cada sesión. Lleva `{{VARIABLES}}` que el lanzador llena (`ID`, `RAMA`, `REPO`, `REPORTE`, `HOY`, `DEPS_RAMAS`, `DEPS_REPORTES` y las `vars` del trabajo). |
+| `tandas.ps1` | El lanzador, en la PC de Chris. |
+| `consola.mjs` + `consola.plantilla.html` | Arman la consola (una página) desde `cola.json` y el registro del lanzador. No guarda estado propio. |
+
+## Cómo corre un lote
+
+1. Para cada trabajo crea un **git worktree propio** en `Metodo_Cantu\_tandas\<lote>\<id>`, en la rama del trabajo,
+   desde `origin/main`. Las sesiones no chocan entre sí ni con la carpeta normal del repo (la que usa la migración).
+2. Arranca hasta `-Max` sesiones a la vez (`claude -p`, con la suscripción de la cuenta elegida; quita la llave de API
+   de la ventana). Un trabajo arranca solo cuando todo su `depende_de` dijo LISTO.
+3. Cada sesión escribe su reporte en `Metodo_Cantu\_tandas\registro\<lote>\<id>.md`; su primer renglón es
+   `RESULTADO: LISTO`, `EN CURSO` o `DETENIDO — <por qué>`. Hace commit solo de sus archivos y sube su rama `tanda/...`.
+   Nunca a `main`.
+4. El estado de cada trabajo queda en `registro\<lote>\estado.json` (lo leen `-Estado` y la consola), y cada cosa que
+   pasa en `avance.log`.
+5. Si la cuenta llega a su límite, deja de arrancar trabajos, espera a los que corren y dice el comando para seguir con
+   la otra cuenta (`-Cuenta chris -Continuar`).
+6. Al terminar, un hilo lee los reportes, abre el PR de cada rama de cierre y lo fusiona.
+
+**No corre** los trabajos `ATTENDED`, los `humano` (son de Chris), los `externo` (los lleva otro lanzador, como la
+migración), los que tienen `aprobado: false` ni los que tienen `estado_cola: por-escribir`.
+
+## Agregar un lote
+
+1. Escribe sus instrucciones en `instrucciones/<lote>-*.md`.
+2. Agrega sus trabajos a `cola.json`. Dos trabajos van en paralelo solo si **escriben en archivos distintos**, o en partes
+   distintas del mismo archivo que un cierre junta después; si no, uno depende del otro.
+3. Pruébalo sin gastar: `tandas.ps1 -Lote <lote> -Probar` enseña las olas en orden.
+
+## Lo que todavía no hace
+
+- La consola no se actualiza sola: un hilo la vuelve a armar leyendo el registro de la PC y la republica en la misma liga.
+- No borra worktrees. Cuando un lote está fusionado, sus carpetas de `_tandas\<lote>` se quitan con `git worktree remove`,
+  con el sí de Chris.

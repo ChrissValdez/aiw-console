@@ -1,0 +1,515 @@
+{
+  "version": 0,
+  "actualizada": "2026-11-28",
+  "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
+  "atencion": {
+    "UNATTENDED": "corre sola y nadie la revisa",
+    "SEMI_ATTENDED": "corre sola y tú revisas al final",
+    "ATTENDED": "no empieza sin ti"
+  },
+  "trabajos": [
+    {
+      "id": "cal-1",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-01 a CAL-08 (40 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-1",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-01 a CAL-08",
+        "ARCHIVO": "herramientas/quizzes/datos/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-2",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-09 a CAL-14 (30 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-2",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-09 a CAL-14",
+        "ARCHIVO": "herramientas/quizzes/datos/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-3",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-15 a CAL-19 (25 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-3",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-15 a CAL-19",
+        "ARCHIVO": "herramientas/quizzes/datos/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-4",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-20 a CAL-25 (30 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-4",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-20 a CAL-25",
+        "ARCHIVO": "herramientas/quizzes/datos/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-5",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-26 a CAL-30 (25 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-5",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-26 a CAL-30",
+        "ARCHIVO": "herramientas/quizzes/datos/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-6",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-31 a CAL-37 (35 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-6",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-31 a CAL-37",
+        "ARCHIVO": "herramientas/quizzes/datos/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "cal-7",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Claves y retro de Cálculo diferencial, CAL-38 a CAL-45 (40 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-7",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "CODIGOS": "CAL-38 a CAL-45",
+        "ARCHIVO": "herramientas/quizzes/datos/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/generar.py"
+      }
+    },
+    {
+      "id": "gan-1",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Claves y retro de Geometría analítica, GAN-01 a GAN-08 (40 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-1",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-01 a GAN-08",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py"
+      }
+    },
+    {
+      "id": "gan-2",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Claves y retro de Geometría analítica, GAN-09 a GAN-15 (35 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-2",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-09 a GAN-15",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase1.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py"
+      }
+    },
+    {
+      "id": "gan-3",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Claves y retro de Geometría analítica, GAN-16 a GAN-22 (35 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-3",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-16 a GAN-22",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase2.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py"
+      }
+    },
+    {
+      "id": "gan-4",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Claves y retro de Geometría analítica, GAN-23 a GAN-29 (35 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-4",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-23 a GAN-29",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase3.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py"
+      }
+    },
+    {
+      "id": "gan-5",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Claves y retro de Geometría analítica, GAN-30 a GAN-35 (30 preguntas)",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-5",
+      "depende_de": [],
+      "instrucciones": "instrucciones/claves-ij-bloque.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 15,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "CODIGOS": "GAN-30 a GAN-35",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase3.py y herramientas/quizzes/preguntas/fase4.py",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py"
+      }
+    },
+    {
+      "id": "cal-cierre",
+      "lote": "claves-ij",
+      "linea": "I",
+      "titulo": "Juntar los 7 bloques de Cálculo, regenerar, compilar y subir la rama",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/claves-ij/cal-cierre",
+      "depende_de": [
+        "cal-1",
+        "cal-2",
+        "cal-3",
+        "cal-4",
+        "cal-5",
+        "cal-6",
+        "cal-7"
+      ],
+      "instrucciones": "instrucciones/claves-ij-cierre.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 12,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "GENERADOR": "python herramientas/quizzes/generar.py",
+        "RAIZ_TEX": "Calculo-Quizzes.tex",
+        "REVISAR": "python herramientas/quizzes/revisar.py"
+      }
+    },
+    {
+      "id": "gan-cierre",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Juntar los 5 bloques de Geometría analítica, regenerar, compilar y subir la rama",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/claves-ij/gan-cierre",
+      "depende_de": [
+        "gan-1",
+        "gan-2",
+        "gan-3",
+        "gan-4",
+        "gan-5"
+      ],
+      "instrucciones": "instrucciones/claves-ij-cierre.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 12,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "GENERADOR": "python herramientas/quizzes/armar_quizzes.py",
+        "RAIZ_TEX": "GeometriaAnalitica-Quizzes.tex",
+        "REVISAR": "(no hay revisar.py en este repo: el generador ya revisa cada pregunta)"
+      }
+    },
+    {
+      "id": "claves-ij-ronda",
+      "lote": "claves-ij",
+      "linea": "J",
+      "titulo": "Tu ronda de correcciones: las preguntas BLOQUEADAS y las dudas de los dos cierres",
+      "tipo": "humano",
+      "relacion": "cadena",
+      "atencion": "ATTENDED",
+      "depende_de": [
+        "cal-cierre",
+        "gan-cierre"
+      ],
+      "nota": "Claude te junta en una sola página las preguntas que no pudo decidir solo; tú eliges en cada una."
+    },
+    {
+      "id": "cal-v16-generador",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Pasar el generador de Cálculo diferencial al formato v1.6 (sin errores frecuentes)",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "depende_de": [
+        "claves-ij/cal-cierre"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir",
+      "nota": "Espera tu sí: ¿Cálculo y Geometría analítica también van a v1.6, como el Banco PAA?"
+    },
+    {
+      "id": "cal-v16-bloques",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Reescribir la retro de Cálculo diferencial a v1.6, por bloques en paralelo",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "depende_de": [
+        "cal-v16-generador"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir"
+    },
+    {
+      "id": "cal-v16-cierre",
+      "lote": "v16-ij",
+      "linea": "I",
+      "titulo": "Juntar, compilar y subir Cálculo diferencial en v1.6",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "depende_de": [
+        "cal-v16-bloques"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir"
+    },
+    {
+      "id": "gan-v16-generador",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Pasar el generador de Geometría analítica al formato v1.6 (sin errores frecuentes)",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "depende_de": [
+        "claves-ij/gan-cierre"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir",
+      "nota": "Espera tu sí: ¿Cálculo y Geometría analítica también van a v1.6, como el Banco PAA?"
+    },
+    {
+      "id": "gan-v16-bloques",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Reescribir la retro de Geometría analítica a v1.6, por bloques en paralelo",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "depende_de": [
+        "gan-v16-generador"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir"
+    },
+    {
+      "id": "gan-v16-cierre",
+      "lote": "v16-ij",
+      "linea": "J",
+      "titulo": "Juntar, compilar y subir Geometría analítica en v1.6",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-geometria-analitica",
+      "depende_de": [
+        "gan-v16-bloques"
+      ],
+      "aprobado": false,
+      "estado_cola": "por-escribir"
+    },
+    {
+      "id": "mig-tanda1",
+      "lote": "migracion",
+      "linea": "A",
+      "titulo": "Migración, tanda 1: etapas 1 a 8 (corriendo hoy; va en la etapa 6)",
+      "tipo": "externo",
+      "relacion": "cadena",
+      "atencion": "UNATTENDED",
+      "depende_de": [],
+      "comando": "moodle\\migracion\\correr.ps1 -Etapa 6-8 -Suscripcion -Continuar",
+      "nota": "La lleva su propio lanzador; este no la toca."
+    },
+    {
+      "id": "mig-revision1",
+      "lote": "migracion",
+      "linea": "A",
+      "titulo": "Tu revisión 1 del sitio nuevo, y la llave del tutor y el correo saliente",
+      "tipo": "humano",
+      "relacion": "cadena",
+      "atencion": "ATTENDED",
+      "depende_de": [
+        "mig-tanda1"
+      ]
+    },
+    {
+      "id": "mig-tanda2",
+      "lote": "migracion",
+      "linea": "A",
+      "titulo": "Migración, tanda 2: etapas 9 a 15, de noche",
+      "tipo": "externo",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [
+        "mig-revision1"
+      ],
+      "comando": "moodle\\migracion\\correr.ps1 -Etapa 9-15 -Suscripcion"
+    },
+    {
+      "id": "mig-revision2",
+      "lote": "migracion",
+      "linea": "A",
+      "titulo": "Tu revisión 2 y el cambio de dominio (etapa 16, contigo despierto)",
+      "tipo": "humano",
+      "relacion": "cadena",
+      "atencion": "ATTENDED",
+      "depende_de": [
+        "mig-tanda2"
+      ]
+    },
+    {
+      "id": "lecciones-mate-area",
+      "lote": "lecciones-mate",
+      "linea": "B",
+      "titulo": "Revisión de las lecciones de mate, una sesión por área en paralelo",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "cantu-lessons",
+      "depende_de": [],
+      "estado_cola": "por-escribir",
+      "nota": "La escribe el hilo de la Línea B con su criterio de revisión vigente; aquí solo queda en la cola."
+    },
+    {
+      "id": "bancos-compilar",
+      "lote": "bancos",
+      "linea": "E",
+      "titulo": "Compilar los bancos (Matemáticas, Español, Simulador, Diagnóstico) en paralelo, uno por carpeta",
+      "tipo": "comando",
+      "relacion": "paralelo",
+      "atencion": "UNATTENDED",
+      "repo": "cantu-quizzes-latex",
+      "depende_de": [],
+      "estado_cola": "por-escribir",
+      "nota": "Es XeLaTeX, no gasta tokens; se escribe cuando haya cambios en el banco que compilar."
+    }
+  ]
+}

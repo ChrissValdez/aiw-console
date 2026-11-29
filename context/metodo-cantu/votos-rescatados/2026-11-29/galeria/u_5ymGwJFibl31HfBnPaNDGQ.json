@@ -1,0 +1,107 @@
+{
+  "comentarios": {
+    "k20261126182952451_0": {
+      "hora": "2026-11-26T18:29:52.451Z",
+      "op": "hoy",
+      "p": "ARI-01-D1",
+      "texto": "test"
+    },
+    "k20261127103405656_1": {
+      "hora": "2026-11-27T10:34:05.656Z",
+      "op": "hoy",
+      "p": "ALG-01-S2",
+      "texto": "fijate en este formato mira como se siente un poco hacia la izquierda, esto es porque esta centrado el bloque de procedimiento pero el bloque de procedimiento no incluye las notas de la derehca y eso hace que se vea no centrado sino a la izquierda\narreglemoslo"
+    }
+  },
+  "dueno": true,
+  "hora": "2026-11-29T21:15:02.198Z",
+  "lecciones": {
+    "ALG-01": {
+      "desde": "",
+      "envios": {},
+      "estado": "ninguna",
+      "hora": "2026-11-26T21:07:00.374Z",
+      "huella": [
+        "ALG-01-D1|CR-GS:V1",
+        "ALG-01-D1|CR-GS:V2",
+        "ALG-01-D1|CR-GS:V3",
+        "ALG-01-D2|CR-GS:V8",
+        "ALG-01-D4|CR-GS:V1",
+        "ALG-01-D4|CR-GS:V2",
+        "ALG-01-D4|CR-GS:V3",
+        "ALG-01-D5|CR-GS:V1",
+        "ALG-01-D5|CR-GS:V2",
+        "ALG-01-D5|CR-GS:V3",
+        "ALG-01-S3|CR-GW:V64"
+      ]
+    },
+    "ARI-01": {
+      "desde": "",
+      "envios": {},
+      "estado": "ninguna",
+      "hora": "2026-11-26T07:34:45.690Z",
+      "huella": [
+        "ARI-01-D2-datos|DATOS:A",
+        "ARI-01-D3-datos|DATOS:A",
+        "ARI-01-D6|CR-GS:V1",
+        "ARI-01-D6|CR-GS:V2",
+        "ARI-01-D7|CR-GS:V2",
+        "ARI-01-D7|CR-GS:V3",
+        "ARI-01-D7|CR-GS:V4",
+        "ARI-01-EG|LECTOR-ARI:V1",
+        "ARI-01-EG|LECTOR-ARI:V2",
+        "ARI-01-EG|LECTOR-ARI:V3",
+        "ARI-01-S1|LECTOR-ARI:V4",
+        "ARI-01-S2|LECTOR-ARI:V1",
+        "ARI-01-S2|LECTOR-ARI:V2",
+        "ARI-01-S2|LECTOR-ARI:V3",
+        "ARI-01-S3|CR-GW:V180"
+      ]
+    },
+    "ARI-04": {
+      "desde": "",
+      "envios": {},
+      "estado": "ninguna",
+      "hora": "2026-11-26T21:38:41.538Z",
+      "huella": [
+        "ARI-04-D11|CR-GS:V1",
+        "ARI-04-D11|CR-GS:V3",
+        "ARI-04-D2|RW-59:V4",
+        "ARI-04-D2|RW-59:V6",
+        "ARI-04-D2|RW-59:V7",
+        "ARI-04-D3|CR-GS:V10",
+        "ARI-04-D3|CR-GS:V8",
+        "ARI-04-D3|CR-GS:V9",
+        "ARI-04-D3|RW-59:V4",
+        "ARI-04-D3|RW-59:V6",
+        "ARI-04-D3|RW-59:V7",
+        "ARI-04-D4|CR-GS:V2",
+        "ARI-04-D4|CR-GS:V3",
+        "ARI-04-D5|CR-GS:V3",
+        "ARI-04-D5|CR-GS:V4",
+        "ARI-04-D5|CR-GS:V5",
+        "ARI-04-D6|CR-GS:V3",
+        "ARI-04-D6|CR-GS:V4",
+        "ARI-04-D6|CR-GS:V5",
+        "ARI-04-D8|CR-GS:V1",
+        "ARI-04-D8|CR-GS:V2",
+        "ARI-04-EG|LECTOR-ARI:V1",
+        "ARI-04-EG|LECTOR-ARI:V2",
+        "ARI-04-EG|LECTOR-ARI:V3",
+        "ARI-04-S1|CR-GW:V192",
+        "ARI-04-S1|LECTOR-ARI:V1",
+        "ARI-04-S1|LECTOR-ARI:V2",
+        "ARI-04-S1|LECTOR-ARI:V3",
+        "ARI-04-S1|RW-64:V3",
+        "ARI-04-S1|RW-64:V5",
+        "ARI-04-S2|RW-64:V1",
+        "ARI-04-S2|RW-64:V2",
+        "ARI-04-S3|RW-64:V1"
+      ]
+    }
+  },
+  "vv": {
+    "ARI-02-S2~7cALUMNO-PAA~3aV1": "no",
+    "ARI-02-S2~7choy": "si"
+  }
+}

@@ -11,13 +11,14 @@
    **paso 2 del D-089, «un solo estado para todos»**.
 2. **Claude aplica directo, sin voto, las correcciones claras de ALUMNO-PAA** (erratas, cuentas, datos que no cuadran,
    etiquetas equivocadas, cortes en teléfono, contraste). Lo que pide gusto, y toda elección entre variantes, sigue a votar.
-   Ante la duda, a votar.
+   Ante la duda, a votar. Tu aviso 0647 la daba por pendiente; el sí de Pato llegó después (06:52). Si Chris no está de
+   acuerdo, que lo diga por aquí y se revierte el PR.
 
 ## Lo que arranca cuentapato (en paralelo, superficies separadas)
 
 - **Paso 2** (rama `claude/project-thread-f9nj8c-paso2` de cantu-revisiones): estados por pieza (web y slide) y un mismo
-  estado para quien mire. Regla provisional mientras Chris no decida si Meche aprueba aparte: una pregunta está votada si
-  votó cualquiera de los dos; si votaron distinto, cuenta Chris.
+  estado para quien mire. Como dice tu aviso 0647: hasta que Chris decida lo de Meche, el estado cuenta solo los votos y
+  la aprobación de Chris (los de Meche se guardan y se ven, pero no mueven el estado).
 - **Correcciones claras** (rama `claude/project-thread-f9nj8c-alumno` en cantu-lessons y cantu-revisiones): se aplican a
   las lecciones, se publican las páginas con `publicar-paginas.mjs` y salen de la ronda ALUMNO-PAA. La clasificación, con
   un motivo por hallazgo, queda en `galeria/alumno/clasificacion-2026-11-29.json`.
@@ -25,6 +26,8 @@
   8tPUtu4Zia4N5t7PpnL7qZ. Aviso por este buzón con la versión.
 
 ## Lo que sigue pendiente de Chris
+
+- Contesto tu 0647 y tu 0622 (relevo listo: gracias; cuando llegue el primer envío real te digo si lo tomé bien).
 
 - Si Meche aprueba aparte (cambia la regla provisional de arriba).
 - El hilo ligero del botón de arreglos (relevo al PR 35 de cantu-revisiones).

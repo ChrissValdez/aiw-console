@@ -1,0 +1,729 @@
+{
+  "rondas": {
+    "maestro-15": {
+      "actualizado": "2026-11-26T04:55:54.246Z",
+      "enviado": true,
+      "enviadoEn": "2026-11-26T04:55:54.246Z",
+      "general": "",
+      "generalActualizado": null,
+      "prototipo": "MAESTRO-15",
+      "ronda": "MAESTRO-15",
+      "secciones": {
+        "maestro/s10": {
+          "actualizado": "2026-11-26T04:55:52.518Z",
+          "comentario": "",
+          "etiqueta": "P",
+          "n": 10,
+          "nombre": "El detalle del quiz: el espacio de «El grupo, semana a semana»",
+          "pagina": "maestro",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "si"
+          }
+        }
+      }
+    },
+    "piezas-28": {
+      "actualizado": "2026-11-29T03:51:44.009Z",
+      "enviado": true,
+      "enviadoEn": "2026-11-29T03:04:46.478Z",
+      "general": "en retroalimetnacion no me termian de convencer creo que ncesitamso poner todas las expliacionces colapsadas \nY y los pasajes colapsados ",
+      "generalActualizado": "2026-11-27T13:18:39.688Z",
+      "prototipo": "PIEZAS-28",
+      "ronda": "PIEZAS-28",
+      "secciones": {
+        "leccion/s32": {
+          "actualizado": "2026-11-29T03:04:25.028Z",
+          "comentario": "",
+          "etiqueta": "32",
+          "n": 32,
+          "nombre": "El tutor en la lección",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "si",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "leccion/s40": {
+          "actualizado": "2026-11-27T11:15:44.271Z",
+          "comentario": "la unica rescatable es la opcion 4 y no mas no termina de gustarme \ntramee mas variantes si se te ocurre una solucion porque no mas no se ve mejor que claro ni tantito cerca \n",
+          "etiqueta": "40",
+          "n": 40,
+          "nombre": "La lección con el tema oscuro",
+          "pagina": "leccion",
+          "vista": "4",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "tal"
+          }
+        },
+        "leccion/s55": {
+          "actualizado": "2026-11-27T11:46:54.790Z",
+          "comentario": "descarta el modo socuro, simplente genera amsprobelmas de lo que aporta\n\n",
+          "etiqueta": "55",
+          "n": 55,
+          "nombre": "La lección con el tema oscuro (antes §40)",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "no"
+          }
+        },
+        "leccion/s68": {
+          "actualizado": "2026-11-29T03:04:28.296Z",
+          "comentario": "",
+          "etiqueta": "68",
+          "n": 68,
+          "nombre": "La figura del tutor",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "si"
+          }
+        },
+        "revision/s37": {
+          "actualizado": "2026-11-27T07:14:45.149Z",
+          "comentario": "la opcion 3 es de las mejorcitas, pero peude mejorar \nla opcion 1 me gusta su simplesa\nme gusta mucho lo de los pasos como en linea tempora\n\nErorres frecuentse no me gusta el formato en generla \n\ncreo que la idea clave podria venir abajo del procedimiento y antes de errores frecuentes, pero acepto sugerencias trame variatnes de ambas ",
+          "etiqueta": "37",
+          "n": 37,
+          "nombre": "La corrección de cada pregunta del quiz",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "2": "tal",
+            "3": "tal"
+          }
+        },
+        "revision/s39": {
+          "actualizado": "2026-11-27T07:17:07.647Z",
+          "comentario": "la opcion 1 esta meh ",
+          "etiqueta": "39",
+          "n": 39,
+          "nombre": "La corrección de cada pregunta del simulacro",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s41": {
+          "actualizado": "2026-11-27T08:24:35.867Z",
+          "comentario": "ninguno me gusta qui trae ams variantes\n",
+          "etiqueta": "41",
+          "n": 41,
+          "nombre": "Los errores frecuentes",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "tal",
+            "3": "tal"
+          }
+        },
+        "revision/s42": {
+          "actualizado": "2026-11-27T09:24:38.057Z",
+          "comentario": "la idea clave no es tan imporatnte y es lo que mas llama la atencion, ademas no me encanta como explica los erroes frecuentes\n\nlo mas imporaante es el paso a paso \nY la respuesta correcta es, podria estar un poco mejor visualmente, no demasiado epso visuall pero un poco mas ",
+          "etiqueta": "42",
+          "n": 42,
+          "nombre": "La retroalimentación de cada pregunta",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "revision/s43": {
+          "actualizado": "2026-11-27T09:26:40.966Z",
+          "comentario": "la opcion 3 masomenos, no se ve bien pero el concepto no esta tan mal, traeme mas variatnes \n",
+          "etiqueta": "43",
+          "n": 43,
+          "nombre": "Los errores frecuentes",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "revision/s44": {
+          "actualizado": "2026-11-27T09:31:39.861Z",
+          "comentario": "la opcion 2 y 3 son buenas, sobre todo la 2 pero que no se abra las incorrectas que se cierren todas y tu vas y le das click a la que quieres ver\n\nAdmeas.. que tengan mas espacciado entre preguntas creo que el diseño puede mejorar en general pero es una buena direccion ",
+          "etiqueta": "44",
+          "n": 44,
+          "nombre": "Las 55 preguntas del simulacro",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "tal",
+            "3": "tal"
+          }
+        },
+        "revision/s46": {
+          "actualizado": "2026-11-27T10:30:00.703Z",
+          "comentario": "la opcion 3 es la mejor ",
+          "etiqueta": "46",
+          "n": 46,
+          "nombre": "La retroalimentación de cada pregunta",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "revision/s47": {
+          "actualizado": "2026-11-27T10:27:25.602Z",
+          "comentario": "La opcion 2 es la mejorcita pero no me convence ",
+          "etiqueta": "47",
+          "n": 47,
+          "nombre": "Los errores frecuentes",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "tal",
+            "3": "no"
+          }
+        },
+        "revision/s48": {
+          "actualizado": "2026-11-27T10:25:57.430Z",
+          "comentario": "",
+          "etiqueta": "48",
+          "n": 48,
+          "nombre": "Las 55 preguntas del simulacro",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s49": {
+          "actualizado": "2026-11-27T10:25:01.389Z",
+          "comentario": "ninugno me encanta, falta el filtro",
+          "etiqueta": "49",
+          "n": 49,
+          "nombre": "El filtro de las preguntas",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "si",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s50": {
+          "actualizado": "2026-11-27T11:16:58.242Z",
+          "comentario": "",
+          "etiqueta": "50",
+          "n": 50,
+          "nombre": "El filtro de las preguntas",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "si",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s51": {
+          "actualizado": "2026-11-27T11:16:23.683Z",
+          "comentario": "",
+          "etiqueta": "51",
+          "n": 51,
+          "nombre": "El renglón de cada pregunta",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "si",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s52": {
+          "actualizado": "2026-11-27T11:16:46.544Z",
+          "comentario": "",
+          "etiqueta": "52",
+          "n": 52,
+          "nombre": "La idea clave",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "revision/s56": {
+          "actualizado": "2026-11-27T11:47:42.735Z",
+          "comentario": "No me termina de gustar ninguno y no se porque \ncreo que es por el texto abajo de los proceidmientos y en comprobacion mismo problema \nno se no temrina de convencerme el formaot \nESpecialmente en españo siento que empero quiso adoptar un formato mas aplicable a matematiacs que español y empeoro ",
+          "etiqueta": "56",
+          "n": 56,
+          "nombre": "La retro nueva (manual v1.6; antes §54)",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "tal",
+            "2": "tal"
+          }
+        },
+        "revision/s57": {
+          "actualizado": "2026-11-27T12:07:10.774Z",
+          "comentario": "",
+          "etiqueta": "57",
+          "n": 57,
+          "nombre": "La retro nueva, en tres direcciones (antes §56)",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s58": {
+          "actualizado": "2026-11-27T12:29:20.524Z",
+          "comentario": "",
+          "etiqueta": "58",
+          "n": 58,
+          "nombre": "El resultado final",
+          "pagina": "revision",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "revision/s59": {
+          "actualizado": "2026-11-27T12:29:57.895Z",
+          "comentario": "",
+          "etiqueta": "59",
+          "n": 59,
+          "nombre": "La retro abierta o plegada",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "si",
+            "3": "no"
+          }
+        },
+        "revision/s60": {
+          "actualizado": "2026-11-27T12:31:29.718Z",
+          "comentario": "el mejro es la opcion 1, me gsuta que las operaciones esten en el recuadro gris, pero la separacion de como esta la pregunta y la retroalimetnacion me causa ruido tiene jerarquia visual epro temrian con mucho, cuadro adentor de cuadro adentro decuado ",
+          "etiqueta": "60",
+          "n": 60,
+          "nombre": "El contenedor de la retro",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no",
+            "4": "no"
+          }
+        },
+        "revision/s61": {
+          "actualizado": "2026-11-27T12:32:40.033Z",
+          "comentario": "no termina de convnecerme, pero la opcion 1 es de las mejores \ntraeme mas variatnes de como explicarias el feedback de español ",
+          "etiqueta": "61",
+          "n": 61,
+          "nombre": "La retro de Español, desde cero",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s62": {
+          "actualizado": "2026-11-27T12:42:47.173Z",
+          "comentario": "el que mas me llamo la atencion es la opcion 2 \n\npero solo se ve bien en mate, en español se ve horrible al retro con esta version la anterior ronda se veia mjoer en españo l",
+          "etiqueta": "62",
+          "n": 62,
+          "nombre": "El contenedor, sin cuadro dentro de cuadro",
+          "pagina": "revision",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "tal",
+            "3": "tal"
+          }
+        },
+        "revision/s63": {
+          "actualizado": "2026-11-27T12:43:41.183Z",
+          "comentario": "visualmente todos se ven horrivle pero la opcion 1 es la que mejro organiza la infromacion, de la opcion 4 me gusta como tiene una badge de informaicon explicita,  bonito y visual pero el diseño en genral deja mucho que desar ",
+          "etiqueta": "63",
+          "n": 63,
+          "nombre": "Cómo explicar la retro de Español",
+          "pagina": "revision",
+          "vista": "4",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no",
+            "4": "no"
+          }
+        },
+        "revision/s64": {
+          "actualizado": "2026-11-27T12:57:24.252Z",
+          "comentario": "sigue sin gustarem ",
+          "etiqueta": "64",
+          "n": 64,
+          "nombre": "Español con la misma gramática que Matemáticas",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "tal"
+          }
+        },
+        "revision/s65": {
+          "actualizado": "2026-11-27T13:02:06.760Z",
+          "comentario": "ME gusta pero no me gusta el formato del pasaje ni que diga 41 lineas\ncreo que puede verse mejor \n",
+          "etiqueta": "65",
+          "n": 65,
+          "nombre": "Español, otra dirección",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "no"
+          }
+        },
+        "revision/s66": {
+          "actualizado": "2026-11-27T13:21:29.253Z",
+          "comentario": "no me termina de convencer, la opcion 1 podria se bbuena opcio pero no me gusta ncomo tiene pasaje, y luego la primera linea cortada, quizas el pasaje, y el titulo o si no tiene titulo \n\ntrame ams variatnes, vamos en buena direccion \n",
+          "etiqueta": "66",
+          "n": 66,
+          "nombre": "El pasaje en la pregunta",
+          "pagina": "revision",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "tal"
+          }
+        },
+        "revision/s67": {
+          "actualizado": "2026-11-28T00:38:13.667Z",
+          "comentario": "estoy ente opcion 3 y  4 \n",
+          "etiqueta": "67",
+          "n": 67,
+          "nombre": "El renglón del pasaje (siempre plegado)",
+          "pagina": "revision",
+          "vista": "4",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "si"
+          }
+        }
+      }
+    },
+    "piezas-28-v68": {
+      "actualizado": "2026-11-29T07:26:48.717Z",
+      "enviado": true,
+      "enviadoEn": "2026-11-29T06:17:05.559Z",
+      "general": "",
+      "generalActualizado": null,
+      "prototipo": "PIEZAS-28-V68",
+      "ronda": "PIEZAS-28-V68",
+      "secciones": {
+        "curso/s70": {
+          "actualizado": "2026-11-29T06:17:03.770Z",
+          "comentario": "tdoas se ven mal por que es demasiado  texto ",
+          "etiqueta": "70",
+          "n": 70,
+          "nombre": "El coach con iniciativa: el momento",
+          "pagina": "curso",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "no",
+            "5": "no"
+          }
+        },
+        "leccion/s32": {
+          "actualizado": "2026-11-29T07:21:08.384Z",
+          "comentario": "coli ya no esta en la derecha que do en la izquierda ",
+          "etiqueta": "32",
+          "n": 32,
+          "nombre": "Cómo vive Coli en la plática (con Coli a la derecha)",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": "tal",
+            "3": "no"
+          }
+        },
+        "leccion/s68": {
+          "actualizado": "2026-11-29T05:51:58.827Z",
+          "comentario": "deja solo los tamaños de la opcion 2 y 3 ",
+          "etiqueta": "68",
+          "n": 68,
+          "nombre": "El tamaño de Coli",
+          "pagina": "leccion",
+          "vista": "3",
+          "votos": {
+            "1": "no",
+            "2": null,
+            "4": "no"
+          }
+        },
+        "leccion/s69": {
+          "actualizado": "2026-11-29T05:52:15.987Z",
+          "comentario": "",
+          "etiqueta": "69",
+          "n": 69,
+          "nombre": "Cuándo te habla solo",
+          "pagina": "leccion",
+          "vista": "2",
+          "votos": {}
+        },
+        "leccion/s71": {
+          "actualizado": "2026-11-29T05:54:20.036Z",
+          "comentario": "",
+          "etiqueta": "71",
+          "n": 71,
+          "nombre": "De qué lado vive Coli",
+          "pagina": "leccion",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "si"
+          }
+        },
+        "leccion/s72": {
+          "actualizado": "2026-11-29T05:00:18.285Z",
+          "comentario": "la opcion 1 jala, dejemosla ia, pero creo que ale la pena trabajar en la opcion 3, me gusto como se esconde, pero mas que cambiar el diseño del coli y mostrarlo asomado solo lo muee y parece que se le corta la cabeza",
+          "etiqueta": "72",
+          "n": 72,
+          "nombre": "Cómo se esconde Coli al abrir el temario (con Coli a la izquierda)",
+          "pagina": "leccion",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "2": "no",
+            "3": "tal"
+          }
+        },
+        "leccion/s73": {
+          "actualizado": "2026-11-29T06:13:59.564Z",
+          "comentario": "",
+          "etiqueta": "73",
+          "n": 73,
+          "nombre": "Dónde van los botones de Coli (empezar de nuevo, ajustes, ocultar)",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "2": "no"
+          }
+        },
+        "leccion/s74": {
+          "actualizado": "2026-11-29T06:14:27.991Z",
+          "comentario": "el alumno elije \n",
+          "etiqueta": "74",
+          "n": 74,
+          "nombre": "El color de tus mensajes",
+          "pagina": "leccion",
+          "vista": "4",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "no",
+            "5": "no"
+          }
+        },
+        "leccion/s75": {
+          "actualizado": "2026-11-29T06:14:20.490Z",
+          "comentario": "",
+          "etiqueta": "75",
+          "n": 75,
+          "nombre": "Que el alumno elija el color de sus mensajes",
+          "pagina": "leccion",
+          "vista": "2",
+          "votos": {
+            "1": "no"
+          }
+        },
+        "leccion/s76": {
+          "actualizado": "2026-11-29T06:14:38.812Z",
+          "comentario": "",
+          "etiqueta": "76",
+          "n": 76,
+          "nombre": "El menú del curso: barra izquierda o barra de arriba",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "2": "no"
+          }
+        }
+      }
+    },
+    "piezas-28-v76": {
+      "actualizado": "2026-11-29T21:05:58.184Z",
+      "enviado": true,
+      "enviadoEn": "2026-11-29T21:05:58.184Z",
+      "general": "",
+      "generalActualizado": null,
+      "prototipo": "PIEZAS-28-V76",
+      "ronda": "PIEZAS-28-V76",
+      "secciones": {
+        "leccion/s32": {
+          "actualizado": "2026-11-29T07:46:36.872Z",
+          "comentario": "",
+          "etiqueta": "32",
+          "n": 32,
+          "nombre": "Cómo vive Coli en la plática (con Coli a la derecha)",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "tal",
+            "2": null
+          }
+        },
+        "leccion/s68": {
+          "actualizado": "2026-11-29T08:34:03.073Z",
+          "comentario": "",
+          "etiqueta": "68",
+          "n": 68,
+          "nombre": "El tamaño de Coli",
+          "pagina": "leccion",
+          "vista": "3",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "si",
+            "4": "no"
+          }
+        },
+        "leccion/s69": {
+          "actualizado": "2026-11-29T08:34:33.235Z",
+          "comentario": "",
+          "etiqueta": "69",
+          "n": 69,
+          "nombre": "Cuándo te habla solo",
+          "pagina": "leccion",
+          "vista": "2",
+          "votos": {
+            "1": "no",
+            "2": "si"
+          }
+        },
+        "leccion/s71": {
+          "actualizado": "2026-11-29T08:35:00.158Z",
+          "comentario": "",
+          "etiqueta": "71",
+          "n": 71,
+          "nombre": "De qué lado vive Coli",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "si",
+            "2": "si",
+            "3": "si"
+          }
+        },
+        "leccion/s72": {
+          "actualizado": "2026-11-29T05:00:18.285Z",
+          "comentario": "",
+          "etiqueta": "72",
+          "n": 72,
+          "nombre": "Cómo se esconde Coli al abrir el temario (con Coli a la izquierda)",
+          "pagina": "leccion",
+          "vista": "3",
+          "votos": {
+            "1": "tal",
+            "3": "tal"
+          }
+        },
+        "leccion/s73": {
+          "actualizado": "2026-11-29T08:35:52.751Z",
+          "comentario": "",
+          "etiqueta": "73",
+          "n": 73,
+          "nombre": "Dónde van los botones de Coli (empezar de nuevo, ajustes, ocultar)",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "si",
+            "2": "no"
+          }
+        },
+        "leccion/s74": {
+          "actualizado": "2026-11-29T08:01:03.670Z",
+          "comentario": "si le pico a variante no cambian, pero decidimos que eso fuera configurable por el usuario ",
+          "etiqueta": "74",
+          "n": 74,
+          "nombre": "El color de tus mensajes",
+          "pagina": "leccion",
+          "vista": "5",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "no",
+            "5": "no"
+          }
+        },
+        "leccion/s75": {
+          "actualizado": "2026-11-29T08:36:09.122Z",
+          "comentario": "",
+          "etiqueta": "75",
+          "n": 75,
+          "nombre": "Que el alumno elija el color de sus mensajes",
+          "pagina": "leccion",
+          "vista": "1",
+          "votos": {
+            "1": "no",
+            "2": "si"
+          }
+        },
+        "leccion/s77": {
+          "actualizado": "2026-11-29T08:38:03.249Z",
+          "comentario": "opcion 5 y 6 ambas me gustan estoy indceiso, deja ambas opciones en la configuracion del coli \n",
+          "etiqueta": "77",
+          "n": 77,
+          "nombre": "La plática en el celular",
+          "pagina": "leccion",
+          "vista": "6",
+          "votos": {
+            "1": "no",
+            "2": "no",
+            "3": "no",
+            "4": "no",
+            "5": "si",
+            "6": "si"
+          }
+        }
+      }
+    }
+  }
+}

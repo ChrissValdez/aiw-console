@@ -1,0 +1,50 @@
+{
+  "comentarios": {
+    "k20261127222448479_0": {
+      "hora": "2026-11-27T22:24:48.479Z",
+      "op": "hoy",
+      "p": "ARI-06-S1",
+      "texto": "n se que paso en \n¿Cómo se resta con decimales?\nque imprime todo en vez de poner siguiente y atnerior como en \n¿Cómo se suma con decimales?\n\n\nahi hay un erro con eso"
+    }
+  },
+  "hora": "2026-11-27T22:27:03.742Z",
+  "lecciones": {},
+  "vv": {
+    "ARI-01-EG~7cALUMNO-PAA~3aV1": "si",
+    "ARI-02-EG~7cALUMNO-PAA~3aV1": "si",
+    "ARI-02-EG~7choy": "no",
+    "ARI-02-S2~7cALUMNO-PAA~3aV1": "no",
+    "ARI-02-S2~7choy": "si",
+    "ARI-02-S3~7cALUMNO-PAA~3aV1": "si",
+    "ARI-03-S1~7cALUMNO-PAA~3aV1": "no",
+    "ARI-03-S1~7choy": "si",
+    "ARI-03-S2~7cREVISION-EXTRA~3aAL1": "no",
+    "ARI-03-S2~7cREVISION-EXTRA~3aV1": "si",
+    "ARI-03-S2~7choy": "no",
+    "ARI-04-S3~7cALUMNO-PAA~3aV1": "si",
+    "ARI-04-S3~7choy": "no",
+    "ARI-05-S1~7cREVISION-EXTRA~3aAL1": "no",
+    "ARI-05-S1~7cREVISION-EXTRA~3aV1": "no",
+    "ARI-05-S1~7choy": "si",
+    "ARI-05-S2~7cREVISION-EXTRA~3aAL1": "no",
+    "ARI-05-S2~7cREVISION-EXTRA~3aV1": "no",
+    "ARI-05-S2~7choy": "si",
+    "ARI-05-S3~7cREVISION-EXTRA~3aV1": "si",
+    "ARI-05-S3~7choy": "no",
+    "ARI-05-S4~7cALUMNO-PAA~3aV1": "si",
+    "ARI-05-S4~7cALUMNO-PAA~3aV2": "no",
+    "ARI-05-S4~7choy": "no",
+    "ARI-06-S1~7cALUMNO-PAA~3aV1": "no",
+    "ARI-06-S1~7cALUMNO-PAA~3aV2": "no",
+    "ARI-06-S1~7choy": "si",
+    "ARI-07-S2~7cALUMNO-PAA~3aV1": "si",
+    "ARI-07-S2~7choy": "no",
+    "ARI-08-EG~7cALUMNO-PAA~3aV1": "si",
+    "ARI-08-S3~7cALUMNO-PAA~3aV1": "si",
+    "ARI-08-S3~7choy": "no",
+    "ARI-09-S1~7cREVISION-EXTRA~3aAL1": "no",
+    "ARI-09-S1~7cREVISION-EXTRA~3aV1": "si",
+    "ARI-09-S3~7cALUMNO-PAA~3aV1": "si",
+    "ARI-09-S3~7choy": "no"
+  }
+}

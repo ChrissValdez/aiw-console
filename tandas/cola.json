@@ -837,6 +837,23 @@
       "nota": "Claude te arma la galería con una muestra por lección para que des tus correcciones en una sola ronda."
     },
     {
+      "id": "cal-arreglo",
+      "lote": "arreglo-cal",
+      "linea": "I",
+      "titulo": "Regenerar y compilar Cálculo con las correcciones de CAL-07 y CAL-19",
+      "tipo": "claude",
+      "relacion": "cadena",
+      "atencion": "SEMI_ATTENDED",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/arreglo-cal/cal-arreglo",
+      "desde": "origin/claude/project-thread-3d67jx",
+      "depende_de": [],
+      "instrucciones": "instrucciones/arreglo-cal.md",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "tope_usd": 8
+    },
+    {
       "id": "mig-tanda1",
       "lote": "migracion",
       "linea": "A",

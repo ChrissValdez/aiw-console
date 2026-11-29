@@ -155,46 +155,82 @@ en PC-Chris puede hacerlo.
 **Esto enmienda D-086 (D-087):** §3.1 queda para las áreas de cuentachris; las de cuentapato viven en sus hilos fijos. Las tablas de
 §3.1, §5 y §6 ya lo dicen.
 
-### 3.3 Los artefactos de trabajo son de la cuenta activa (29-nov)
+### 3.3 Los artefactos de trabajo son de la cuenta que los trabaja (29-nov)
 
-**La regla:** cada artefacto en el que se trabaja y se vota (prototipo del dashboard, galería de mate y los que vengan) es
-**propiedad de la cuenta activa** y se comparte con la otra cuenta como **Editor**. **Hoy la cuenta activa es Cuenta Pato, fijo.**
-Palabras del operador (Pato, 2026-11-29): *«deacuerdo vamos con opcion A […] pero ahora dejemos fijo que se trabaje con tu cuenta»*.
+**La regla:** cada artefacto en el que se trabaja y se vota es **propiedad de la cuenta que lo trabaja** y se comparte con la otra
+cuenta como **Editor**. **Hoy la cuenta activa es Cuenta Pato, fijo**, salvo el tablero de quizzes, que lleva Cuenta Chris.
+Palabras del operador (Pato, 2026-11-29): *«deacuerdo vamos con opcion A […] pero ahora dejemos fijo que se trabaje con tu cuenta»*
+y *«cuando queramos cambiar de cuenta […] mandas las actualizaciones a cuentaChris y en su propio proto lo edita y viceversa […]
+anota todo ese protocolo y que se tiene que hacer»*.
 
 **Por qué:** un invitado de otra organización puede publicar, pero no lee la base del artefacto (los votos), y `sendToClaude`
 solo se ofrece si la versión la publicó la organización dueña. Con el artefacto a nombre de la cuenta que trabaja, sus sesiones
 leen los votos directo con `ArtifactData` y no hace falta «Copiar mis votos» ni republicar desde la otra cuenta.
 
-**Cómo se trabaja:**
-1. Se publica siempre en la liga de la cuenta activa. Las ligas vigentes (Cuenta Pato, desde 2026-11-29):
+#### El registro de artefactos (se pone al día en cada traspaso)
 
-   | Artefacto | Liga vigente (Cuenta Pato) | Liga vieja (Cuenta Chris, archivo) |
-   |---|---|---|
-   | Prototipo del dashboard | https://claude.ai/artifact/Xk6e6djdQ8c7Pxg4NYfQrd (copia de la v82) | https://claude.ai/artifact/JLDqDNMqEVUPe1X2aMMhTq |
-   | Galería de mate | https://claude.ai/artifact/8YBcmuHknvBCkcxNUuMnUn (copia de la v87) | https://claude.ai/artifact/8tPUtu4Zia4N5t7PpnL7qZ |
+| Artefacto | Liga vigente | Dueña | La trabaja | Votos (base `votos`) | Liga vieja (archivo) |
+|---|---|---|---|---|---|
+| Prototipo del dashboard | https://claude.ai/artifact/Xk6e6djdQ8c7Pxg4NYfQrd (copia de la v82) | Cuenta Pato | Cuenta Pato | sí | https://claude.ai/artifact/JLDqDNMqEVUPe1X2aMMhTq (Chris) |
+| Galería de mate | https://claude.ai/artifact/8YBcmuHknvBCkcxNUuMnUn (copia de la v87) | Cuenta Pato | Cuenta Pato | sí | https://claude.ai/artifact/8tPUtu4Zia4N5t7PpnL7qZ (Chris) |
+| Galería de Español | https://claude.ai/artifact/1Q9L39xwANcdZeHg9kPnwN | Cuenta Pato | Cuenta Pato | según versión | — |
+| Biblioteca de Redes | https://claude.ai/artifact/E6q7vqhro8xJosppQjDkaG | Cuenta Pato | Cuenta Pato | sí | — |
+| Landing | https://claude.ai/artifact/4ybzDrqAzNXRuidpqEb4pu (y propuestas https://claude.ai/artifact/LM452jLFvRdJrSUuhk7EBn) | Cuenta Pato | Cuenta Pato | según versión | — |
+| Formato de lección (demo) | https://claude.ai/artifact/5DVv2Zp3cMzrkizdEQAyxT | Cuenta Pato | Cuenta Pato | según versión | — |
+| Tablero de quizzes | https://claude.ai/artifact/DWYMW5XrP5kHSkDJbx7myk | Cuenta Pato | **Cuenta Chris** | no (solo muestra) | — |
+| Personajes (Coli) | https://claude.ai/artifact/XztCcuDa3QUT2t5FjdpmbN | Cuenta Chris | Cuenta Pato | **no** (sin base): no hace falta pasarlo | — |
 
-   Las ligas viejas ya no se publican; se quedan como archivo y para rescatar los votos que ya tienen.
-   **Ojo en la galería:** `estado.js` y `comun.js` reconocen a Chris como el *dueño* del artefacto (`user.isOwner()`). En la
-   liga de Cuenta Pato el dueño es Pato, así que hay que cambiar esa regla (Chris = el invitado de otra organización) antes de
-   pedir votos ahí.
+Un artefacto **sin votos** puede quedarse en la cuenta que sea: la otra lo publica como Editor sin perder nada. Solo los que guardan
+votos (o cualquier dato en su base) tienen que ser de la cuenta que los trabaja. El tablero de quizzes no guarda votos, por eso
+Cuenta Chris lo sigue publicando aunque sea de Cuenta Pato.
+
+#### Cómo se trabaja cada día
+
+1. Se publica siempre en la **liga vigente** del registro. Una liga vieja ya no se publica; queda de archivo y para rescatar votos.
 2. Los votos se leen con `ArtifactData` (`list` de la colección `votos`) y **se congelan en el repo** de la línea en cada ronda
-   (`votos/<ronda>.json` en metodo-cantu-dashboard, `votos-congelados/` en cantu-revisiones). El repo es la copia que sobrevive a
-   cualquier cambio de cuenta.
+   (`votos/<ronda>.json` en metodo-cantu-dashboard, `votos-congelados/` en cantu-revisiones, el equivalente en cada repo). El repo
+   es la copia que sobrevive a cualquier cambio de cuenta.
 3. Todos los ficheros del artefacto salen del repo (armador o carpeta `prototipo/`); nada vive solo en el artefacto.
+4. **Quién es quién en la página:** una página que distingue a Chris de Pato **no** lo hace con `user.isOwner()` (el dueño cambia
+   con cada traspaso), sino con una lista de ids guardada en el repo (en la galería, `galeria/personas.json`). Los ids de persona
+   cambian de un dueño a otro, así que esa lista se rehace después de cada traspaso con el primer voto de cada quien.
 
-**Protocolo de traspaso (si se cambia la cuenta activa a Cuenta Chris):**
-1. **Congelar:** la cuenta que sale lee los votos de cada artefacto con `ArtifactData`, los guarda en el repo y empuja. Ningún voto
-   se queda solo en la base del artefacto.
-2. **Avisar por el buzón** con la lista de artefactos, la versión publicada de cada uno, el commit del repo que la arma y la ruta
-   de los votos congelados.
-3. **Crear las copias:** una sesión de la cuenta que entra publica cada artefacto **como nuevo** (sin `url`) desde el repo,
-   o copiando los ficheros del artefacto viejo con `files: {ruta: {artifact, path}}` (los HTML se leen con `read` + `paths` y se
-   publican como ficheros propios). Mismas `capabilities` que el original.
-4. **Cargar los votos** si se quiere que sigan visibles: con `ArtifactData` `batch` desde los JSON congelados (los ids de persona no
-   valen entre dueños distintos, así que se cargan como referencia; el voto original sigue en el repo).
-5. **Compartir:** el operador comparte cada liga nueva con la cuenta que sale como Editor (el servidor no puede compartir).
-6. **Cambiar las ligas** en `ASIGNACIONES.md`, en la memoria del proyecto y en los hilos de cada línea; la cuenta activa cambia aquí.
-7. **Dejar las ligas viejas** como archivo, sin borrarlas.
+#### Protocolo de cambio de cuenta (sirve en los dos sentidos: Pato → Chris y Chris → Pato)
+
+«La que sale» es la cuenta que deja de trabajar el artefacto; «la que entra», la que lo toma.
+
+**Antes (lo hace la que sale):**
+1. **Congelar los votos:** lee con `ArtifactData` la colección `votos` (y cualquier otra colección) de cada artefacto del registro
+   que pase, los guarda en el repo de la línea y empuja. Ningún voto se queda solo en la base del artefacto.
+2. **Dejar el repo al día:** la versión publicada tiene que salir de un commit en `main`; si no, se sube antes.
+3. **Avisar por el buzón** (`mensajes/`, un aviso por traspaso) con, por artefacto: liga, versión publicada, commit que la arma,
+   `capabilities` que declara, ruta de los votos congelados y las pruebas que deben quedar en 0 (galería: `recorrido.cjs` y
+   `visual.cjs` en las 219). El aviso cita las palabras del operador que piden el cambio.
+
+**El cambio (lo hace la que entra):**
+4. **Crear la copia nueva** a su nombre, publicando **sin `url`** (eso hace un artefacto nuevo). Dos caminos:
+   - desde el repo, con el armador de la línea; o
+   - copiando el artefacto vigente del lado del servidor: `Artifact list scope:"files"` del artefacto viejo, `read` con `paths`
+     para bajar los HTML (no se pueden copiar) y `publish` con `files: {ruta: {artifact: <liga vieja>, path: ruta}}` para todo lo
+     demás y los HTML como ficheros propios. Hasta 255 ficheros por publicación: si son más, se sube en tandas a la misma liga.
+   Mismas `capabilities` que el original (`comments`, `db` con las mismas reglas, `user`...). Se revisa con `list scope:"files"`
+   que el número de ficheros y sus sha coincidan.
+5. **Comprobar la base:** `ArtifactData list votos` en la liga nueva debe contestar (vacía), no negar el acceso.
+6. **Ajustar «quién es quién»** (paso 4 de arriba) y correr las pruebas de la línea antes de pedir votos.
+7. **Cargar los votos viejos**, si se quiere verlos en la página nueva: `ArtifactData batch` desde los JSON congelados, como
+   referencia (los ids no valen entre dueños distintos; el original sigue en el repo).
+
+**Después:**
+8. **Compartir:** el operador comparte cada liga nueva con la cuenta que sale como **Editor**, desde el menú Compartir de la página
+   (el servidor no puede compartir). La que entra le da la lista exacta de ligas.
+9. **Cambiar las ligas** en el registro de arriba (esta sección), en `ASIGNACIONES.md` si cambia la línea, en la memoria del
+   proyecto y en los hilos de cada línea. Se avisa por el buzón a la otra cuenta.
+10. **Rescatar los votos de la liga vieja** que hayan llegado después del congelado: los lee la cuenta **dueña** de la liga vieja
+    (es la única que puede) y los sube a `context/metodo-cantu/votos-rescatados/<fecha>/<artefacto>/`.
+11. **Dejar la liga vieja** como archivo, sin borrarla y sin publicarle más versiones.
+
+**Hecho el 29-nov (Chris → Pato):** prototipo y galería de mate, con los pasos 4, 5 y 9; el 6 lo hace el hilo de la galería
+(rama `claude/project-thread-f9nj8c-dueno` de cantu-revisiones); el 10 está pedido a Cuenta Chris (aviso 2134).
 
 ## 4. Las reglas del operador para todas las áreas
 

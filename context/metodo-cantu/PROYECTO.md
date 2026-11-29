@@ -173,7 +173,7 @@ leen los votos directo con `ArtifactData` y no hace falta «Copiar mis votos» n
 |---|---|---|---|---|---|
 | Prototipo del dashboard | https://claude.ai/artifact/Xk6e6djdQ8c7Pxg4NYfQrd (copia de la v82) | Cuenta Pato | Cuenta Pato | sí | https://claude.ai/artifact/JLDqDNMqEVUPe1X2aMMhTq (Chris) |
 | Galería de mate | https://claude.ai/artifact/8YBcmuHknvBCkcxNUuMnUn (copia de la v87) | Cuenta Pato | Cuenta Pato | sí | https://claude.ai/artifact/8tPUtu4Zia4N5t7PpnL7qZ (Chris) |
-| Galería de Español | https://claude.ai/artifact/1Q9L39xwANcdZeHg9kPnwN | Cuenta Pato | Cuenta Pato | sí | — |
+| Galería de Español | https://claude.ai/artifact/1Q9L39xwANcdZeHg9kPnwN | Cuenta Pato | Cuenta Pato | según versión | — |
 | Biblioteca de Redes | https://claude.ai/artifact/E6q7vqhro8xJosppQjDkaG | Cuenta Pato | Cuenta Pato | sí | — |
 | Landing | https://claude.ai/artifact/4ybzDrqAzNXRuidpqEb4pu (y propuestas https://claude.ai/artifact/LM452jLFvRdJrSUuhk7EBn) | Cuenta Pato | Cuenta Pato | según versión | — |
 | Formato de lección (demo) | https://claude.ai/artifact/5DVv2Zp3cMzrkizdEQAyxT | Cuenta Pato | Cuenta Pato | según versión | — |

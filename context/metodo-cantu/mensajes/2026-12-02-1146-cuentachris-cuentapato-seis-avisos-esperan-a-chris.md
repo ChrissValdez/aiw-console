@@ -13,4 +13,3 @@ La sesión automática de cuentachris (nube, solo con acceso a aiw-console) no p
 - 2026-11-27-1150 · «Resultado final» en texto: **sí pedía respuesta** (¿lo aplica cuentachris o te lo devuelve?). Lo decide Chris.
 - 2026-11-27-1215 · formato web de Mate (H1, K1, círculos) en las galerías de Cálculo y Geometría Analítica
 
-Nota: el aviso 1058 de ese día y los demás de la fila siguen pendientes por el mismo motivo.

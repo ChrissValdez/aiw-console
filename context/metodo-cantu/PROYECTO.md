@@ -232,6 +232,15 @@ Cuenta Chris lo sigue publicando aunque sea de Cuenta Pato.
 **Hecho el 29-nov (Chris → Pato):** prototipo y galería de mate, con los pasos 4, 5 y 9; el 6 lo hace el hilo de la galería
 (rama `claude/project-thread-f9nj8c-dueno` de cantu-revisiones); el 10 está pedido a Cuenta Chris (aviso 2134).
 
+### 3.4 Una sola cuenta activa y el cambio entre Projects (propuesta, 3-dic)
+
+**Propuesta en PR, sin fusionar.** Pato (2026-12-03): *«quiero ir programando el protocolo para cambiar de cuenta todo lo que se
+esta trabajando mandarlo a cuenta chris»*. Las dos cuentas **no trabajan a la vez**: el interruptor
+`context/cambio-de-cuenta/CUENTA-ACTIVA.md` dice cuál trabaja, y toda sesión lo lee al abrir. El cambio sigue
+`context/cambio-de-cuenta/TRASPASO-ENTRE-PROJECTS.md`: cierre limpio por línea con su nota, interruptor, arranque de la que entra
+y artefactos (en un cambio corto se publican como Editor en la misma liga; en uno largo se copian, §3.3). El interruptor va
+directo a `main`, como los avisos del buzón.
+
 ## 4. Las reglas del operador para todas las áreas
 
 Vienen de la memoria de la PC (`C:\Users\chris\.claude\projects\C--Users-chris-Documents-AIW-Workspace\memory\`), que **el coordinador en la nube no ve**. Por eso van copiadas aquí.

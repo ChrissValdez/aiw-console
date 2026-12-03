@@ -15,8 +15,9 @@
   - la **16** (el dominio) ya corrió: **LISTO** el 3 dic, 05:38 a 06:36 UTC (Cuenta Chris, antes de la revisión 2,
     por decisión de Chris). https://metodocantu.com es el sitio nuevo (164.92.64.47; `www` y `nuevo` llevan ahí con 301)
     y https://viejo.metodocantu.com el viejo (134.199.211.0, sin correos). Reporte: `reportes/etapa-16.md` en `migracion`.
-    Chris quiere borrar pronto el servidor viejo: primero su respaldo a la PC (`respaldos-moodle/final-viejo`) y un
-    snapshot final; borrar el droplet y el registro `viejo` solo con su sí (hilo «Mudar el dominio a metodocantu.com»);
+    **El servidor viejo ya no existe:** Chris lo borró el 3 dic (06:57 UTC), con su copia completa en la PC
+    (`respaldos-moodle/final-viejo`, 205 MB, sha256 comprobados). Nada se lee ni se copia de él (REGLAS §2, PR 287 del
+    dashboard). Si todavía está, falta borrar el registro A `viejo` del dominio;
   - llenar la caché de la voz (~11 USD): cuando Pato elija la voz final de Coli;
   - la v159 (los pasos de «Explícame» de las 219): con la etapa que ponga las lecciones al día en Moodle;
   - el correo saliente (Brevo) y la revisión 2 de Chris.

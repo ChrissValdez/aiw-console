@@ -8,6 +8,9 @@
 > (`../metodo-cantu/PROYECTO.md` §3.2 y `../metodo-cantu/ASIGNACIONES.md`). Este protocolo sigue valiendo para el relevo completo
 > de una cuenta a la otra, cuando a una se le acaban los tokens.
 
+> **2026-12-03 (propuesta):** para los Projects en la nube, el cambio de cuenta va por `TRASPASO-ENTRE-PROJECTS.md` y el
+> interruptor `CUENTA-ACTIVA.md`, al lado. Este fichero queda para las cabinas de la PC.
+
 ## Lo fijo
 
 - **Dos cuentas, nunca a la vez:** la **principal** y la **suplementaria**. La app de escritorio tiene una sola cuenta abierta: eso

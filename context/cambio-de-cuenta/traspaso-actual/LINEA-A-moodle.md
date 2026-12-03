@@ -12,11 +12,11 @@
 - **Espera a Pato o a Chris:**
   - la **36** (la meta con su plan de horas): que Pato apruebe en el prototipo «Tus horas de estudio» (v132). Su bloque, en
     el LEEME, también borra el `stash` «etapa-38 interrumpida» que quedó en la PC;
-  - la **16** (el dominio: el nuevo a metodocantu.com, el viejo a viejo.metodocantu.com): el sí es solo de Chris y corre
-    con él despierto (Chris, 2 dic: «eso lo decido aquí»). Va tras su revisión 2, sin esperar a la 36 ni a la 40 (Chris,
-    3 dic; PR 278 del dashboard). El plan en sencillo está en el hilo «Mudar el dominio a
-    metodocantu.com». Antes, el DNS (LEEME, paso 7): un día antes, el TTL del registro `@` a 300; el día, solo el A de `@` a
-    164.92.64.47 (`www` es CNAME; el registro `viejo` ya existe; no tocar los del correo de GoDaddy);
+  - la **16** (el dominio) ya corrió: **LISTO** el 3 dic, 05:38 a 06:36 UTC (Cuenta Chris, antes de la revisión 2,
+    por decisión de Chris). https://metodocantu.com es el sitio nuevo (164.92.64.47; `www` y `nuevo` llevan ahí con 301)
+    y https://viejo.metodocantu.com el viejo (134.199.211.0, sin correos). Reporte: `reportes/etapa-16.md` en `migracion`.
+    Chris quiere borrar pronto el servidor viejo: primero su respaldo a la PC (`respaldos-moodle/final-viejo`) y un
+    snapshot final; borrar el droplet y el registro `viejo` solo con su sí (hilo «Mudar el dominio a metodocantu.com»);
   - llenar la caché de la voz (~11 USD): cuando Pato elija la voz final de Coli;
   - la v159 (los pasos de «Explícame» de las 219): con la etapa que ponga las lecciones al día en Moodle;
   - el correo saliente (Brevo) y la revisión 2 de Chris.

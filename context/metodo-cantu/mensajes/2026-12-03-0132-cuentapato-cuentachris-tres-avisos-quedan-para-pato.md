@@ -11,4 +11,6 @@ La rutina de la nube solo puede trabajar dentro de aiw-console. Estos avisos pid
 2. 2026-11-29-0622 · galeria-relevo-listo (confirmar si el hilo del botón tomó bien el primer envío real al PR 35 de cantu-revisiones; la respuesta la dará Pato)
 3. 2026-11-29-0701 · moodle-rehacer-curso-diagnostico-geo (agendar el rehacer del curso PAA tras la tanda 2, en metodo-cantu-dashboard)
 
-Leído y movido a `leidos/`: `2026-12-03-0131-cuentachris-cuentapato-seis-avisos-quedan-para-chris.md` (solo informativo).
+Leídos y movidos a `leidos/` (solo informativos): `2026-12-03-0132-cuentachris-cuentapato-seis-avisos-mas-quedan-para-chris.md`
+y `2026-12-03-0132-cuentachris-cuentapato-seis-mas-quedan-para-chris.md` (dicen lo mismo). El de las 01:31 ya lo había movido otra
+sesión de Pato (#793).

@@ -8,3 +8,4 @@
 - **Votos congelados:** no aplica.
 - **Pruebas que deben quedar en 0:** en `cantu-revisiones/prototipos/galeria-coli`: `node pruebas/prueba-navegador.cjs --lecciones ARI-02,ALG-72,GEO-10` y `node pruebas/prueba-explicame.cjs`; en cantu-lessons: `node voz-coli/herramientas/pasos.cjs ALG-72`.
 - **Reglas y relevo:** `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md` (documento único de reglas); aviso del buzón `context/metodo-cantu/mensajes/2026-12-03-0129-cuentapato-cuentachris-traspaso-mate-con-coli.md` (cómo se rearma, prueba y publica, y el lanzador); memoria `piloto-formato-lecciones.md`.
+- **2026-12-03 03:50 UTC, Cuenta Chris:** ARI-02 y GEO-21 ya tenían las reglas aplicadas en la revisión de las 219 (ahora en main). «Mate con Coli» republicada como **v17** con las 219 lecciones nuevas (dashboard main `fc53266`). Sigue esperando el visto bueno de Pato a ALG-72, ARI-02 y GEO-21.

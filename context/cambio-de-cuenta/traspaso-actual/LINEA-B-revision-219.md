@@ -13,3 +13,10 @@
 - **Votos congelados:** no aplica (esta línea no votó; la galería no se republicó).
 - **Pruebas que deben quedar en 0:** en cantu-lessons, `node voz-coli/herramientas/pasos.cjs L`, `reglas.cjs L` y `validar.cjs`; en cantu-revisiones, `prototipos/galeria-artefacto/galeria/pruebas-e2e/recorrido.cjs` y `visual.cjs` sobre la galería armada.
 - **Reglas y relevo:** `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md` (manda), `voz-coli/ENCARGO-REVISION-219.md`, `voz-coli/GUIA-REVISION-NOCHE.md`; `context/handoffs/cantu-lessons.md` y `context/handoffs/cantu-revisiones.md`; memoria `piloto-formato-lecciones.md` y `revision-noche-mate.md`.
+
+## 2026-12-03 03:50 UTC · Cuenta Chris cerró la segunda revisión
+
+- **Las 219 tienen los dos revisores.** La segunda revisión de FUN-08 a 10 y 17 a 31 se hizo en Cuenta Chris (hilo «Reanudar la galería mate»): ninguna cuenta mal; pausas al cerrar cada idea, un paso nuevo para un «Incorrecto» sin voz (FUN-22) y dos pasos que decían otra cosa que lo que señalaban (FUN-17, FUN-22). FUN-09 deja una duda para Pato (la sustitución de la fórmula general no cabe en la ficha a 320 px).
+- **PR fusionados:** cantu-lessons #52 y cantu-revisiones #63 (main).
+- **«Mate con Coli» v17** publicada en la misma liga con las 219 nuevas; `prueba-explicame.cjs` en 0 y `prueba-navegador.cjs` bien.
+- **Sigue pendiente:** `recorrido.cjs` y `visual.cjs` sobre las 219 cuando se rearme la galería de votos (8YBcmuHknvBCkcxNUuMnUn), que no se tocó porque sus votos los congela Pato.

@@ -12,8 +12,9 @@
 - **Espera a Pato o a Chris:**
   - la **36** (la meta con su plan de horas): que Pato apruebe en el prototipo «Tus horas de estudio» (v132). Su bloque, en
     el LEEME, también borra el `stash` «etapa-38 interrumpida» que quedó en la PC;
-  - la **16** (el dominio: el nuevo a metodocantu.com, el viejo a viejo.metodocantu.com): el sí de Chris o de Pato, con Pato
-    despierto. Antes, el DNS (LEEME, paso 7): un día antes, el TTL del registro `@` a 300; el día, solo el A de `@` a
+  - la **16** (el dominio: el nuevo a metodocantu.com, el viejo a viejo.metodocantu.com): el sí es solo de Chris y corre
+    con él despierto (Chris, 2 dic: «eso lo decido aquí»). El plan en sencillo está en el hilo «Mudar el dominio a
+    metodocantu.com». Antes, el DNS (LEEME, paso 7): un día antes, el TTL del registro `@` a 300; el día, solo el A de `@` a
     164.92.64.47 (`www` es CNAME; el registro `viejo` ya existe; no tocar los del correo de GoDaddy);
   - llenar la caché de la voz (~11 USD): cuando Pato elija la voz final de Coli;
   - la v159 (los pasos de «Explícame» de las 219): con la etapa que ponga las lecciones al día en Moodle;

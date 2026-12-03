@@ -177,6 +177,12 @@ En el Project de Pato, lo mismo con `cuentapato`.
   sigue a origin/main) del que «B · Lecciones mate web (Coli)» arma Mate con Coli. `metodo-cantu-dashboard` está en otras ramas de trabajo y el
   launcher no la cambia de rama.
 
+**En otra computadora (la laptop):** `context/metodo-cantu/laptop/preparar-laptop.ps1` deja todo igual que en la PC:
+instala Git, Node y GitHub CLI si faltan, pide la sesión de GitHub, clona los repos activos en
+`%USERPROFILE%\Documents\AIW_Workspace`, crea el worktree `metodo-cantu-dashboard-main`, escribe los dos .cmd de la
+Línea B y pone los cuatro accesos en el Escritorio (carpeta «Metodo Cantu - Launchers»). Se puede correr varias veces.
+Las llaves de la voz de Coli (`metodo-cantu-dashboard\herramientas\.llave-*`) no viajan por git: se copian a mano.
+
 ### Archivados (sin acceso, solo la ruta)
 
 | Qué | Ruta |

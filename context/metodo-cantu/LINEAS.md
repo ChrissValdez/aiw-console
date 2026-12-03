@@ -150,3 +150,39 @@ después, o el costo en USD si fue con la API, y agrega su fila en ese fichero.
 ```
 
 En el Project de Pato, lo mismo con `cuentapato`.
+
+## Launchers
+
+> 3-dic-2026, a pedido de Chris: *«que solo este dashboard, lecciones español y lecciones mate»*. Lo demás se archiva: sin
+> acceso directo, solo su ruta aquí, para cuando Chris la pida.
+
+**Regla: un solo launcher por línea, nombrado con la letra y el nombre de la línea.** Los accesos van en la carpeta
+«Método Cantú – Launchers» de la PC de Chris. Las rutas son desde `C:\Users\chris\Documents\AIW_Workspace\`.
+
+### Activos (con acceso directo)
+
+| Acceso | Abre | Qué hace |
+|---|---|---|
+| **A · Dashboard (Moodle)** | `Metodo_Cantu\metodo-cantu-dashboard\abrir-tablero.cmd` | El tablero del dashboard. |
+| **B · Lecciones mate (Coli + slides)** | `Metodo_Cantu\Abrir galerias.cmd` | Trae cantu-revisiones, cantu-lessons y el prototipo de Coli, y abre las dos galerías: Lecciones mate slide (8791) y Mate con Coli (8806). Cada página tiene su botón «Sincronizar». |
+| **C · Lecciones español** | `Metodo_Cantu\cantu-espanol\abrir-espanol.cmd` | Las lecciones de español. |
+
+- `Abrir galerias.cmd` está fuera de los repos a propósito: primero trae cantu-revisiones y después abre
+  `cantu-revisiones\abrir-galeria.cmd`. Así, si el botón de adentro llega con un error, el arreglo se baja solo en el siguiente doble clic.
+- **`Metodo_Cantu\metodo-cantu-dashboard-main` no se borra:** es el worktree del dashboard en main (rama `prototipo-local`, que
+  sigue a origin/main) del que el launcher B arma Mate con Coli. `metodo-cantu-dashboard` está en otras ramas de trabajo y el
+  launcher no la cambia de rama.
+
+### Archivados (sin acceso, solo la ruta)
+
+| Qué | Ruta |
+|---|---|
+| Landing (Línea D) | `Metodo_Cantu\metodo-cantu-landing\abrir-landing.cmd` |
+| Studio (Línea G, archivada) | `Metodo_Cantu\cantu-studio\tools\dev\start-editor.cmd` |
+| Solo Mate con Coli (ya lo abre el B) | `Metodo_Cantu\cantu-revisiones\prototipos\galeria-coli\abrir-mate-con-coli.cmd` |
+| Prototipo de Coli en el tablero (el acceso viejo «Coli - prototipo») | `Metodo_Cantu\metodo-cantu-dashboard-main\abrir-tablero.cmd` |
+
+### Fuera de Método Cantú
+
+- `aiw-console\start-console.cmd`
+- `PHD\phd-p2-experiment\start-p2-tutor.cmd`

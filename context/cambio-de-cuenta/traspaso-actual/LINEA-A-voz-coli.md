@@ -1,0 +1,10 @@
+# Línea A · Voz de Coli (ElevenLabs) · 2026-12-03 01:35 UTC
+- **Hilo de origen:** «Elegir la voz de Coli en español»
+- **En qué punto está:** ElevenLabs elegido y pagado (Creator anual, 30-nov); voz candidata `2dFMhTdnH47dvoQwHIvH` con el modelo `eleven_v4_turbo`, medida en 0.22 créditos por letra.
+- **Siguiente paso:** con el sí de Pato a esa voz y modelo, grabar por tandas desde PowerShell en la PC de Chris: primero las 40 frases fijas (`metodo-cantu-dashboard/prototipo/voz-coli/GUION-PREGRABADO.md`, ~2,200 letras), luego aritmética para que Pato la oiga, luego el resto por área.
+- **Espera a Pato o a Chris:** el sí de Pato a la voz `2dFMhTdnH47dvoQwHIvH` con `eleven_v4_turbo`; si compra créditos extra (todo el temario ≈ 242,000 créditos; tenía 97,626 el 2-dic; faltan ≈ 144,400 ≈ 27 USD a 1.82 USD por 10,000); y si quiere las 5 frases de ánimo propuestas (§5 del guion).
+- **Ramas y PR:** metodo-cantu-dashboard · `claude/project-thread-5mfnys` · https://github.com/ChrissValdez/metodo-cantu-dashboard/pull/127 (guion pregrabado) · ver estado en GitHub (abierto si la fusión automática fue bloqueada). aiw-console: aviso `context/metodo-cantu/mensajes/2026-12-03-0129-cuentapato-cuentachris-voz-coli.md` (en main).
+- **Artefactos:** comparación de voces https://claude.ai/artifact/AEsSq2muZJGgHr8fqgQVo6 (Cuenta Pato) · v5 · armada con `prototipo/voz-coli/armar.sh` desde `fuente.html` en main · capabilities `db` (colección `votos`) y `tts`.
+- **Votos congelados:** no aplica (la colección `votos` estaba vacía el 3-dic).
+- **Pruebas que deben quedar en 0:** no aplica.
+- **Reglas y relevo:** `context/handoffs/metodo-cantu-dashboard.md`; memoria `voz-coli.md`. La llave vive SOLO en `C:\Users\chris\Documents\AIW_Workspace\Metodo_Cantu\metodo-cantu-dashboard-main\herramientas\.llave-elevenlabs`: nunca en el chat ni en `update_environment`; la nube no alcanza api.elevenlabs.io. Las voces las elige Pato (pasa los ids); Coli es hombre. Velocidad: con `playbackRate` del reproductor (sirve en vivo). Scripts: `/mnt/project-files/dashboard/voz-coli/prueba-voces.ps1` y `medir-creditos.ps1` (pegarlos enteros en PowerShell, no por archivo).

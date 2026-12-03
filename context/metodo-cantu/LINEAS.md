@@ -156,7 +156,7 @@ En el Project de Pato, lo mismo con `cuentapato`.
 > 3-dic-2026, a pedido de Chris: *«que solo este dashboard, lecciones español y lecciones mate»*. Lo demás se archiva: sin
 > acceso directo, solo su ruta aquí, para cuando Chris la pida.
 
-**Regla: un solo launcher por línea, nombrado con la letra y el nombre de la línea.** Los accesos van en la carpeta
+**Regla: un launcher por línea (o uno por galería, si la línea tiene dos), nombrado con la letra y el nombre de la línea.** Los accesos van en la carpeta
 «Método Cantú – Launchers» de la PC de Chris. Las rutas son desde `C:\Users\chris\Documents\AIW_Workspace\`.
 
 ### Activos (con acceso directo)
@@ -164,13 +164,17 @@ En el Project de Pato, lo mismo con `cuentapato`.
 | Acceso | Abre | Qué hace |
 |---|---|---|
 | **A · Dashboard (Moodle)** | `Metodo_Cantu\metodo-cantu-dashboard\abrir-tablero.cmd` | El tablero del dashboard. |
-| **B · Lecciones mate (Coli + slides)** | `Metodo_Cantu\Abrir galerias.cmd` | Trae cantu-revisiones, cantu-lessons y el prototipo de Coli, y abre las dos galerías: Lecciones mate slide (8791) y Mate con Coli (8806). Cada página tiene su botón «Sincronizar». |
+| **B · Lecciones mate slides** | `Metodo_Cantu\Lecciones mate slides.cmd` | Trae cantu-revisiones y cantu-lessons y abre solo Lecciones mate slide (8791, el diseño del artefacto, con votos y «Sincronizar»). |
+| **B · Lecciones mate web (Coli)** | `Metodo_Cantu\Lecciones mate web (Coli).cmd` | Trae cantu-revisiones, cantu-lessons y el prototipo de Coli (`metodo-cantu-dashboard-main`), arma y abre solo Mate con Coli (8806, con su «Sincronizar»). |
 | **C · Lecciones español** | `Metodo_Cantu\cantu-espanol\abrir-espanol.cmd` | Las lecciones de español. |
 
-- `Abrir galerias.cmd` está fuera de los repos a propósito: primero trae cantu-revisiones y después abre
-  `cantu-revisiones\abrir-galeria.cmd`. Así, si el botón de adentro llega con un error, el arreglo se baja solo en el siguiente doble clic.
+- 3-dic-2026, Chris: *«prefiero un .cmd para cada uno / Seria diferente si fuera una sola navegacion pero aqui son dos»*.
+  El acceso de antes, «B · Lecciones mate (Coli + slides)» (`Metodo_Cantu\Abrir galerias.cmd`), se sustituye por los dos de
+  arriba; ese .cmd ya abre solo las slides y se puede borrar.
+- Los dos .cmd de la línea B están fuera de los repos a propósito: primero traen cantu-revisiones y después abren
+  `cantu-revisiones\abrir-galeria.cmd` (slides) o `cantu-revisiones\prototipos\galeria-coli\abrir-mate-con-coli.cmd` (Coli). Así, si el botón de adentro llega con un error, el arreglo se baja solo en el siguiente doble clic.
 - **`Metodo_Cantu\metodo-cantu-dashboard-main` no se borra:** es el worktree del dashboard en main (rama `prototipo-local`, que
-  sigue a origin/main) del que el launcher B arma Mate con Coli. `metodo-cantu-dashboard` está en otras ramas de trabajo y el
+  sigue a origin/main) del que «B · Lecciones mate web (Coli)» arma Mate con Coli. `metodo-cantu-dashboard` está en otras ramas de trabajo y el
   launcher no la cambia de rama.
 
 ### Archivados (sin acceso, solo la ruta)
@@ -179,7 +183,6 @@ En el Project de Pato, lo mismo con `cuentapato`.
 |---|---|
 | Landing (Línea D) | `Metodo_Cantu\metodo-cantu-landing\abrir-landing.cmd` |
 | Studio (Línea G, archivada) | `Metodo_Cantu\cantu-studio\tools\dev\start-editor.cmd` |
-| Solo Mate con Coli (ya lo abre el B) | `Metodo_Cantu\cantu-revisiones\prototipos\galeria-coli\abrir-mate-con-coli.cmd` |
 | Prototipo de Coli en el tablero (el acceso viejo «Coli - prototipo») | `Metodo_Cantu\metodo-cantu-dashboard-main\abrir-tablero.cmd` |
 
 ### Fuera de Método Cantú

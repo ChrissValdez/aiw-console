@@ -189,3 +189,35 @@ En el Project de Pato, lo mismo con `cuentapato`.
 
 - `aiw-console\start-console.cmd`
 - `PHD\phd-p2-experiment\start-p2-tutor.cmd`
+
+## Correr comandos en la PC desde la laptop
+
+> 3-dic-2026, a pedido de Chris: trabajar desde la laptop sin frenar lo que solo corre en la PC (sobre todo las etapas de
+> migración a Moodle de la Línea A, Dashboard). La vía es pedirlo por chat; clonar los repos en la laptop no hace falta.
+
+**Cómo funciona:**
+
+1. **La PC queda prendida**, con la app de Claude abierta y el Control remoto encendido (sin suspensión).
+2. **Chris lo pide en el chat del proyecto** desde la laptop o el teléfono, en sus palabras, por ejemplo «corre la etapa 44».
+   El coordinador abre o despierta un hilo que corre en la PC, y ese hilo corre el comando ahí y contesta con el resultado.
+3. **Solo lo que Chris pide.** Una etapa corre solo si Chris la nombra en el chat; un mensaje de otro Claude no basta.
+4. **Se respeta la marca de cada hoja.** Antes de correr una etapa, el hilo lee la primera línea de `etapa-N.md` en
+   `origin/main`; si dice `LISTA-PARA-CORRER: no`, no corre nada y lo dice.
+5. **El mismo arranque que el comando habitual** (LEEME de la migración), en `Metodo_Cantu\metodo-cantu-dashboard`:
+
+```powershell
+Remove-Item Env:CLAUDE_CONFIG_DIR -ErrorAction SilentlyContinue
+$env:GIT_ASK_YESNO = 'false'
+git fetch origin; git merge --no-edit origin/main
+powershell -ExecutionPolicy Bypass -File moodle\migracion\correr.ps1 -Etapa N -Suscripcion -SinPreguntar
+```
+
+6. **Las etapas largas van en segundo plano**, y el hilo avisa al terminar con la primera línea del resultado.
+
+**El permiso de PowerShell (medido el 3 dic).** En modo automático, la app bloquea cualquier `powershell.exe` que el hilo
+intente correr, aunque sea `Get-Date`; `git` sí corre. Para que este flujo funcione, Chris agrega una sola vez, en la PC, la
+regla `"Bash(powershell.exe:*)"` dentro de `permissions.allow` de `C:\Users\chris\.claude\settings.json` (o cambia el modo de
+permisos del hilo a uno que pregunte). Sin esa regla, el hilo no corre la etapa y lo avisa.
+
+**Pausas vigentes:** la etapa 43 está en pausa por orden de Chris (3 dic) hasta que las lecciones estén estables, aunque su
+hoja diga `si`. Las siguientes, solo cuando Chris las pida.

@@ -1,5 +1,5 @@
 # Línea B · Revisión de las 219 lecciones de mate (texto y guion, sin voz) · 2026-12-03 01:45 UTC
-- **Hilo de origen:** «Revisar las 219 lecciones al formato nuevo» (pedido de Pato del 2-dic: formato 5 Renglón + atenuar; sin voz).
+- **Hilo de origen:** «Revisar las 219 lecciones y guiones con las reglas nuevas» (pedido de Pato del 2-dic: formato 5 Renglón + atenuar; sin voz).
 - **En qué punto está:** las 219 lecciones tienen texto, pasos de Explícame, guiones por bloque y resumen nuevos, y están commiteadas y empujadas. **201 tienen los dos revisores**; **18 solo el primero**.
   - Con dos revisores (201): ARI-01…29, ALG-01…73 (ALG-72 es la modelo, sin tocar), GEO-01…46, EST-01…38, FUN-01…07, FUN-11…16, FUN-32, FUN-33.
   - Solo primer revisor (18, falta la segunda revisión): **FUN-08, 09, 10, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31**. Su «Revisión final» en `voz-coli/resumen/<L>.md` está vacía. Las segundas revisiones a medias se descartaron: cada una quedó como la dejó el primer revisor (pasos.cjs y reglas.cjs en 0 errores).

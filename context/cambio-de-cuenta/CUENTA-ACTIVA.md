@@ -2,11 +2,11 @@
 
 <!-- El interruptor. Lo lee toda sesión de las dos cuentas al abrir. Solo cambia la línea «Activa» y las tres de abajo. -->
 
-**Activa:** `en traspaso → cuentachris`
+**Activa:** `cuentachris`
 
-- **Desde:** 2026-11-29 (Pato, 29-nov: *«dejemos fijo que se trabaje con tu cuenta»*, PROYECTO.md §3.3)
-- **Último cambio:** 2026-12-03 01:35 UTC, empieza el cierre de `cuentapato`. Pato (2026-12-03, 01:28 UTC): *«en este momento quiero cambiar todo a cuenta chris, como le hacemos / mas adelante cambiamos la distribucion de trabajo»*
-- **Notas de traspaso:** —
+- **Desde:** 2026-12-03 01:40 UTC
+- **Último cambio:** 2026-12-03 de `cuentapato` a `cuentachris` (cierre de 01:29 a 01:40 UTC). Pato (2026-12-03, 01:28 UTC): *«en este momento quiero cambiar todo a cuenta chris, como le hacemos / mas adelante cambiamos la distribucion de trabajo»*
+- **Notas de traspaso:** `traspaso-actual/` y el aviso `../metodo-cantu/mensajes/2026-12-03-0140-cuentapato-cuentachris-cambio-de-cuenta.md`
 
 ---
 

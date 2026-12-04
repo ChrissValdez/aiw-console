@@ -186,8 +186,10 @@ En el Project de Pato, lo mismo con `cuentapato`.
 **En otra computadora (la laptop):** `context/metodo-cantu/laptop/preparar-laptop.ps1` deja todo igual que en la PC:
 instala Git, Node y GitHub CLI si faltan, pide la sesión de GitHub, clona los repos activos en
 `%USERPROFILE%\Documents\AIW_Workspace`, crea el worktree `metodo-cantu-dashboard-main`, escribe los dos .cmd de la
-Línea B y pone los cuatro accesos en el Escritorio (carpeta «Metodo Cantu - Launchers»). Se puede correr varias veces.
-Las llaves de la voz de Coli (`metodo-cantu-dashboard\herramientas\.llave-*`) no viajan por git: se copian a mano.
+Línea B y pone en el Escritorio (carpeta «Metodo Cantu - Launchers») los cuatro accesos más «Prototipo único (tablero +
+Coli)» (`metodo-cantu-dashboard\abrir-prototipo.cmd`). Se puede correr varias veces: a los repos que ya estaban les hace
+`pull --ff-only`. Desde el 4-dic también deja la voz de Coli: pone voz, modelo y etiqueta de la PC si faltan, y pide las
+dos llaves secretas con `llaves-coli.ps1 escribir` (las llaves no viajan por git).
 
 ### Archivados (sin acceso, solo la ruta)
 

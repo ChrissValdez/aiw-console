@@ -18,6 +18,7 @@
     -Probar     solo enseña qué correría y en qué orden; no gasta nada
     -Estado     enseña cómo va el lote (se puede correr en otra ventana mientras trabaja)
     -Solo       ids separados por coma: corre solo esos trabajos del lote
+    -SinPreguntar  no pide el SI de la cuenta (para lanzarlo desde otra sesión, sin nadie frente a la PC)
 
   Dónde queda todo (fuera de los repos, en la carpeta Metodo_Cantu):
     _tandas\<lote>\<id>\                 el worktree de cada trabajo
@@ -33,7 +34,8 @@ param(
   [switch]$Continuar,
   [switch]$Probar,
   [switch]$Estado,
-  [string]$Solo = ''
+  [string]$Solo = '',
+  [switch]$SinPreguntar
 )
 
 $ErrorActionPreference = 'Continue'
@@ -199,7 +201,7 @@ if (Test-Path $conf) { $txt = Get-Content $conf -Raw -Encoding UTF8; if ($txt -m
 Write-Host ''
 if ($correo) { Write-Host "Las sesiones van a usar la cuenta: $correo" -ForegroundColor Cyan }
 else { Ojo "No pude ver la cuenta de Claude Code en $conf. Si nunca entraste con ella, corre «claude», entra, y sal con /exit." }
-$si = Read-Host 'Si es la cuenta que quieres gastar, escribe SI'
+if ($SinPreguntar) { $si = 'SI'; Write-Host 'Sin preguntar (-SinPreguntar): se usa esa cuenta.' } else { $si = Read-Host 'Si es la cuenta que quieres gastar, escribe SI' }
 if ($si.Trim().ToUpper() -ne 'SI') { Alto 'No lancé nada.' }
 Write-Host 'Probando la suscripción (gasta muy poco)...'
 $prueba = (& claude -p 'Responde solo con la palabra listo.' --model opus --max-budget-usd 1 --output-format json | Out-String)

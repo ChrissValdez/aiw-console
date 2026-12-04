@@ -65,6 +65,12 @@ Cada cuenta arma el cierre de sus mensajes (📍 Estado) desde esta tabla, así:
 **El script lo hace solo** (ver abajo). Lo que el script no sabe es **en qué va** cada línea: esa frase la pone la sesión con lo
 que midió.
 
+### La planeación de cada línea
+
+Lo que Chris pide para una línea y todavía no se hace (con su propuesta y si ya lo decidió) va en
+`planeacion/linea-<letra>-<nombre>.md`, al lado de este fichero, no en la tabla. Hoy solo existe la de la Línea A, Dashboard:
+`planeacion/linea-A-dashboard.md` (4-dic-2026).
+
 ## Las reglas con `ASIGNACIONES.md`
 
 Las líneas y los repos son dos registros distintos, pero **no pueden contradecirse**:

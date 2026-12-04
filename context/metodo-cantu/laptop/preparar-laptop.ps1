@@ -9,7 +9,7 @@
 #   6. Crea los accesos directos en el Escritorio, en la carpeta "Metodo Cantu - Launchers".
 #
 # Los launchers solo usan node y git (sin npm install): no hay dependencias que instalar.
-# Las llaves de la voz de Coli (herramientas\.llave-*) no van en git: se copian a mano desde la PC si se quieren.
+# Las llaves de Coli (herramientas\.llave-*) no van en git: se pasan con llaves-coli.ps1 (exportar en la PC, importar aqui).
 
 $ErrorActionPreference = "Stop"
 $Owner = "ChrissValdez"

@@ -6,10 +6,13 @@
 #   3. Clona en Documents\AIW_Workspace los repos que falten (Landing y Studio no: estan archivados).
 #   4. Crea el worktree metodo-cantu-dashboard-main (rama prototipo-local, sigue a origin/main), como en la PC.
 #   5. Escribe los dos .cmd de la Linea B, que en la PC viven fuera de los repos.
-#   6. Crea los accesos directos en el Escritorio, en la carpeta "Metodo Cantu - Launchers".
+#   6. Crea los accesos directos en el Escritorio, en la carpeta "Metodo Cantu - Launchers", empezando por el
+#      "Prototipo unico" (tablero + Mate con Coli + Espanol con Coli + Mate slides, con su boton Sincronizar).
+#   7. Deja lista la voz de Coli: pone la voz y el modelo que usa la PC y, si faltan, pide las dos llaves secretas
+#      (ElevenLabs y OpenAI) con llaves-coli.ps1 escribir. Tambien se pueden pasar con llaves-coli.ps1 exportar/importar.
 #
 # Los launchers solo usan node y git (sin npm install): no hay dependencias que instalar.
-# Las llaves de Coli (herramientas\.llave-*) no van en git: se pasan con llaves-coli.ps1 (exportar en la PC, importar aqui).
+# Las llaves de Coli (herramientas\.llave-*) no van en git: el paso 7 las pregunta (no se ven al pegarlas).
 
 $ErrorActionPreference = "Stop"
 $Owner = "ChrissValdez"
@@ -23,7 +26,7 @@ function Recargar-Path {
 function Tiene($cmd) { [bool](Get-Command $cmd -ErrorAction SilentlyContinue) }
 
 # --- 1. Programas ----------------------------------------------------------------------------------
-Paso "1 de 6. Programas (Git, Node.js, GitHub CLI)"
+Paso "1 de 7. Programas (Git, Node.js, GitHub CLI)"
 if (-not (Tiene "winget")) {
     Write-Host "No encontre winget. Instala 'Instalador de aplicacion' desde la Microsoft Store y vuelve a correr esto." -ForegroundColor Red
     exit 1
@@ -46,7 +49,7 @@ foreach ($p in $programas) {
 git config --global core.longpaths true
 
 # --- 2. GitHub -------------------------------------------------------------------------------------
-Paso "2 de 6. Sesion de GitHub"
+Paso "2 de 7. Sesion de GitHub"
 $ErrorActionPreference = "Continue"
 gh auth status --hostname github.com *> $null
 $conSesion = ($LASTEXITCODE -eq 0)
@@ -62,7 +65,7 @@ if ($conSesion) {
 gh auth setup-git --hostname github.com
 
 # --- 3. Repos --------------------------------------------------------------------------------------
-Paso "3 de 6. Repos"
+Paso "3 de 7. Repos"
 New-Item -ItemType Directory -Force -Path $MC | Out-Null
 $repos = @(
     @{ Nombre = "aiw-console";                      Donde = $Base },
@@ -79,14 +82,20 @@ $repos = @(
 $fallaron = @()
 foreach ($r in $repos) {
     $dest = Join-Path $r.Donde $r.Nombre
-    if (Test-Path -LiteralPath (Join-Path $dest ".git")) { Write-Host "$($r.Nombre): ya estaba."; continue }
+    if (Test-Path -LiteralPath (Join-Path $dest ".git")) {
+        # Ya estaba: lo trae al dia (solo avanza) para que lleguen el prototipo unico y llaves-coli.ps1.
+        Write-Host "$($r.Nombre): ya estaba; traigo lo nuevo."
+        git -C $dest -c gc.auto=0 pull --ff-only
+        if ($LASTEXITCODE -ne 0) { Write-Host "  (no se pudo traer lo nuevo de $($r.Nombre); sigo con lo que hay)" -ForegroundColor Yellow }
+        continue
+    }
     Write-Host "Clonando $($r.Nombre)..."
     git clone "https://github.com/$Owner/$($r.Nombre).git" $dest
     if ($LASTEXITCODE -ne 0) { $fallaron += $r.Nombre }
 }
 
 # --- 4. Worktree del dashboard en main (lo usa B · Lecciones mate web (Coli)) ----------------------
-Paso "4 de 6. metodo-cantu-dashboard-main"
+Paso "4 de 7. metodo-cantu-dashboard-main"
 $dash = Join-Path $MC "metodo-cantu-dashboard"
 $dashMain = Join-Path $MC "metodo-cantu-dashboard-main"
 if (Test-Path -LiteralPath (Join-Path $dashMain "prototipo")) {
@@ -105,7 +114,7 @@ if (Test-Path -LiteralPath (Join-Path $dashMain "prototipo")) {
 }
 
 # --- 5. Los .cmd de la Linea B (en la PC estan fuera de los repos) ----------------------------------
-Paso "5 de 6. Los dos botones de Lecciones mate"
+Paso "5 de 7. Los dos botones de Lecciones mate"
 $slides = @'
 @echo off
 rem B - Lecciones mate slides: abre solo la galeria de slides (diseno del artefacto, http://127.0.0.1:8791/) con lo ultimo de GitHub.
@@ -135,11 +144,12 @@ $cmdColi = Join-Path $MC "Lecciones mate web (Coli).cmd"
 Write-Host "Listos."
 
 # --- 6. Accesos directos -----------------------------------------------------------------------------
-Paso "6 de 6. Accesos directos en el Escritorio"
+Paso "6 de 7. Accesos directos en el Escritorio"
 $escritorio = [Environment]::GetFolderPath("Desktop")
 $carpeta = Join-Path $escritorio "Metodo Cantu - Launchers"
 New-Item -ItemType Directory -Force -Path $carpeta | Out-Null
 $accesos = @(
+    @{ Nombre = "Prototipo único (tablero + Coli)"; Destino = (Join-Path $MC "metodo-cantu-dashboard\abrir-prototipo.cmd") },
     @{ Nombre = "A · Dashboard (Moodle)";       Destino = (Join-Path $MC "metodo-cantu-dashboard\abrir-tablero.cmd") },
     @{ Nombre = "B · Lecciones mate slides";    Destino = $cmdSlides },
     @{ Nombre = "B · Lecciones mate web (Coli)"; Destino = $cmdColi },
@@ -153,6 +163,31 @@ foreach ($a in $accesos) {
     $lnk.WorkingDirectory = Split-Path -Parent $a.Destino
     $lnk.Save()
     Write-Host "Acceso: $($a.Nombre)"
+}
+
+# --- 7. Voz de Coli ----------------------------------------------------------------------------------
+Paso "7 de 7. Voz de Coli"
+# La voz, el modelo y la etiqueta no son secretos: son los mismos que usa la PC (4-dic-2026). Solo se ponen si faltan.
+$fijos = @{ ".voz-elevenlabs" = "2dFMhTdnH47dvoQwHIvH"; ".modelo-elevenlabs" = "eleven_v4_turbo"; ".etiqueta-elevenlabs" = "[rapido]" }
+$tableros = @(@("metodo-cantu-dashboard", "metodo-cantu-dashboard-main") | ForEach-Object { Join-Path $MC "$_\herramientas" } | Where-Object { Test-Path -LiteralPath $_ })
+foreach ($t in $tableros) {
+    foreach ($n in $fijos.Keys) {
+        $archivo = Join-Path $t $n
+        if (-not (Test-Path -LiteralPath $archivo)) { [IO.File]::WriteAllText($archivo, $fijos[$n], (New-Object Text.UTF8Encoding($false))) }
+    }
+}
+$faltanLlaves = @($tableros | Where-Object { -not (Test-Path -LiteralPath (Join-Path $_ ".llave-elevenlabs")) -or -not (Test-Path -LiteralPath (Join-Path $_ ".llave-openai")) })
+$llaves = Join-Path $Base "aiw-console\context\metodo-cantu\laptop\llaves-coli.ps1"
+if ($tableros.Count -eq 0) {
+    Write-Host "No encontre el tablero; la voz de Coli queda pendiente." -ForegroundColor Yellow
+} elseif ($faltanLlaves.Count -eq 0) {
+    Write-Host "Las llaves de Coli ya estaban."
+} elseif (-not (Test-Path -LiteralPath $llaves)) {
+    Write-Host "No encontre llaves-coli.ps1 en aiw-console; la voz de Coli queda pendiente." -ForegroundColor Yellow
+} else {
+    Write-Host "Ahora te pide las dos llaves de Coli: la de ElevenLabs (su voz) y la de OpenAI (sus respuestas)."
+    Write-Host "Pega cada una y da Enter (no se ve mientras la pegas). En 'ID de la voz' y 'Modelo' solo da Enter."
+    & $llaves escribir
 }
 
 Write-Host ""

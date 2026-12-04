@@ -1,5 +1,8 @@
 # «Señalar»: lo que falta para terminarlo (para retomar)
 
+> **Histórico (4 dic 2026, 12:05 UTC):** ya se terminó. Se fusionó en la rama `migracion` (PR 318 de
+> `metodo-cantu-dashboard`) y la etapa 45 lo instala en el servidor. Lo de abajo queda como registro.
+
 > **4 dic 2026, 06:45 UTC.** Se detuvo a la mitad porque a Chris le quedaba 1 % de uso. Retomar desde aquí, sin repetir.
 > Rama: `claude/project-thread-tz1h3h` de `metodo-cantu-dashboard`, **sobre `migracion`** (el código vivo de Moodle 5.3;
 > `main` tiene el complemento viejo 0.4.5c). El PR va contra `migracion`. Nada está fusionado ni instalado.

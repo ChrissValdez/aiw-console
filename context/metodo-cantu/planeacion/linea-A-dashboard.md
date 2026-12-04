@@ -13,7 +13,8 @@ migración, otro repo).
 
 | Qué | Estado | Propuesta | Desde |
 |---|---|---|---|
-| **Comentarios del alumno en las lecciones:** un botón 💬 junto al engrane para reportar un error de Coli, de una narración o de una explicación, que guarde solo la lección y la parte, y permita darle seguimiento. | propuesta, espera a Chris | [`linea-A/comentarios-del-alumno.md`](linea-A/comentarios-del-alumno.md). Recomienda guardarlo dentro de Moodle, en el propio dashboard, y señalar la parte con lo que Coli estaba diciendo más un modo «Señalar». | 2026-12-04 |
+| **Comentarios del alumno en las lecciones:** un botón 💬 junto al engrane para reportar un error de Coli, de una narración o de una explicación, que guarde solo la lección y la parte, y permita darle seguimiento. | decidida; construcción a la mitad (se retoma) | Chris (4 dic) eligió la Opción 1 de [`linea-A/comentarios-del-alumno.md`](linea-A/comentarios-del-alumno.md), con el botón «Señalar» estilo Recortes, y que solo lo vean el maestro asignado y el administrador. Lo que falta: [`linea-A/senalar-pendiente.md`](linea-A/senalar-pendiente.md). | 2026-12-04 |
+| **La telemetría de Coli (encargo 2):** qué partes de la narración escucha cada alumno, una pantalla para leer su plática, cuánto tarda cada respuesta y si le sirvió. Ya existe: la plática completa, el gasto por llamada, el tiempo activo y «Exportar datos». | por proponer (Chris lo revisa mañana: «es una implementación pesada») | — | 2026-12-04 |
 
 ## Cómo se agrega algo
 

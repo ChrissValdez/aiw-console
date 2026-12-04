@@ -1133,6 +1133,90 @@
         "CARPETA": "ecuaciones-diferenciales",
         "ALCANCE": "el curso universitario de Ecuaciones diferenciales ordinarias (primer orden, orden superior, Laplace, series y sistemas)."
       }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-ari",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Aritmética",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-ari",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Aritmética",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/1. Aritmetica",
+        "PREFIJOS": "cualquier prefijo (solo las preguntas, no los archivos de components ni de logo)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-est",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Estadística",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-est",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Estadística",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/4. Estadistica",
+        "PREFIJOS": "cualquier prefijo (solo las preguntas, no los archivos de components ni de logo)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-sim",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Examen Simulador",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-sim",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Examen Simulador",
+        "CARPETA": "PAA/Examen Simulador",
+        "PREFIJOS": "cualquier prefijo (solo las preguntas, no los archivos de components ni de logo)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-dia",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Examen Diagnóstico",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-dia",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Examen Diagnóstico",
+        "CARPETA": "PAA/Examen Diagnostico",
+        "PREFIJOS": "cualquier prefijo (solo las preguntas, no los archivos de components ni de logo)"
+      }
     }
   ]
 }

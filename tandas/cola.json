@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-11-28",
+  "actualizada": "2026-12-04",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -927,6 +927,212 @@
       "depende_de": [],
       "estado_cola": "por-escribir",
       "nota": "Es XeLaTeX, no gasta tokens; se escribe cuando haya cambios en el banco que compilar."
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-alg-a",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Álgebra, primera mitad (los primeros 21 archivos en orden alfabético)",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-alg-a",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Álgebra, primera mitad (los primeros 21 archivos en orden alfabético)",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/2. Algebra",
+        "PREFIJOS": "cualquier prefijo (los primeros 21 por orden alfabético)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-alg-b",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Álgebra, segunda mitad (del archivo 22 al final, en orden alfabético)",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-alg-b",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Álgebra, segunda mitad (del archivo 22 al final, en orden alfabético)",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/2. Algebra",
+        "PREFIJOS": "cualquier prefijo (del 22 al final por orden alfabético)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-fun",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Funciones",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-fun",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Funciones",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/3. Funciones",
+        "PREFIJOS": "cualquier prefijo"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-geo",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Geometría",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-geo",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Geometría",
+        "CARPETA": "PAA/Banco de Preguntas/Matematicas/Temas/5. Geometria",
+        "PREFIJOS": "cualquier prefijo"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-cal",
+      "linea": "I",
+      "titulo": "Segunda revisión de los quizzes de Cálculo diferencial",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/rafaga-pato/q-cal",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-ij.md",
+      "tope_usd": 60,
+      "vars": {
+        "MATERIA": "Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-gan",
+      "linea": "J",
+      "titulo": "Segunda revisión de los quizzes de Geometría analítica",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/rafaga-pato/q-gan",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-ij.md",
+      "tope_usd": 60,
+      "vars": {
+        "MATERIA": "Geometría analítica"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "int-base",
+      "linea": "I",
+      "titulo": "Cálculo integral con precálculo integrado: temario y problemas resueltos",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/rafaga-pato/int-base",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "tope_usd": 70,
+      "vars": {
+        "MATERIA": "Cálculo integral con precálculo integrado",
+        "CARPETA": "calculo-integral",
+        "ALCANCE": "el curso de Cálculo integral, con un bloque de precálculo integrado al principio de cada unidad que lo necesite (álgebra, trigonometría, funciones), no como curso aparte."
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-esp-a",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Español, primera mitad (los primeros 20 archivos en orden alfabético de toda la carpeta, subcarpetas incluidas)",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-esp-a",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Español, primera mitad (los primeros 20 archivos en orden alfabético de toda la carpeta, subcarpetas incluidas)",
+        "CARPETA": "PAA/Banco de Preguntas/Español/Temas",
+        "PREFIJOS": "cualquier prefijo (los primeros 20)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "q-esp-b",
+      "linea": "E",
+      "titulo": "Segunda revisión de quizzes del PAA: Español, segunda mitad (del archivo 21 al final en orden alfabético de toda la carpeta, subcarpetas incluidas)",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/rafaga-pato/q-esp-b",
+      "instrucciones": "instrucciones/rafaga-pato-quizzes-paa.md",
+      "tope_usd": 60,
+      "vars": {
+        "GRUPO": "Español, segunda mitad (del archivo 21 al final en orden alfabético de toda la carpeta, subcarpetas incluidas)",
+        "CARPETA": "PAA/Banco de Preguntas/Español/Temas",
+        "PREFIJOS": "cualquier prefijo (del 21 al final)"
+      }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "depende_de": [],
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "ed-base",
+      "linea": "I",
+      "titulo": "Ecuaciones diferenciales: temario y problemas resueltos",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/rafaga-pato/ed-base",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "tope_usd": 70,
+      "vars": {
+        "MATERIA": "Ecuaciones diferenciales",
+        "CARPETA": "ecuaciones-diferenciales",
+        "ALCANCE": "el curso universitario de Ecuaciones diferenciales ordinarias (primer orden, orden superior, Laplace, series y sistemas)."
+      }
     }
   ]
 }

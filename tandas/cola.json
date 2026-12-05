@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-12-04",
+  "actualizada": "2026-12-05",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -1252,6 +1252,191 @@
       ],
       "instrucciones": "instrucciones/rafaga-pato-int-quizzes.md",
       "tope_usd": 60
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "int-q2",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo integral, fase 2 (métodos de integración)",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/int-q2",
+      "instrucciones": "instrucciones/sabado-quizzes.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Cálculo integral",
+        "CARPETA": "calculo-integral",
+        "TEMAS": "los temas INT-13 a INT-24 (fase 2)",
+        "INFRA": ""
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "int-q3",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo integral, fase 3 (integral definida)",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/int-q3",
+      "instrucciones": "instrucciones/sabado-quizzes.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Cálculo integral",
+        "CARPETA": "calculo-integral",
+        "TEMAS": "los temas INT-25 a INT-35 (fase 3)",
+        "INFRA": ""
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "int-q4",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo integral, fase 4 (aplicaciones)",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/int-q4",
+      "instrucciones": "instrucciones/sabado-quizzes.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Cálculo integral",
+        "CARPETA": "calculo-integral",
+        "TEMAS": "los temas INT-36 a INT-46 (fase 4)",
+        "INFRA": ""
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "edo-q1",
+      "linea": "I",
+      "titulo": "Quizzes de Ecuaciones diferenciales, fases 1 y 2",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/edo-q1",
+      "instrucciones": "instrucciones/sabado-quizzes.md",
+      "tope_usd": 150,
+      "vars": {
+        "MATERIA": "Ecuaciones diferenciales",
+        "CARPETA": "ecuaciones-diferenciales",
+        "TEMAS": "los temas EDO-01 a EDO-23 (fases 1 y 2)",
+        "INFRA": "Esta carpeta todavía no tiene quizzes: crea `ecuaciones-diferenciales/quizzes/` copiando la estructura de `calculo-integral/quizzes/` (components, logo, generador, revisor, raíz y LEEME), con códigos `EDO-NN-00K`, y deja que el generador funcione para tus temas."
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "edo-q2",
+      "linea": "I",
+      "titulo": "Quizzes de Ecuaciones diferenciales, fases 3 a 5",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/edo-q2",
+      "instrucciones": "instrucciones/sabado-quizzes.md",
+      "tope_usd": 150,
+      "vars": {
+        "MATERIA": "Ecuaciones diferenciales",
+        "CARPETA": "ecuaciones-diferenciales",
+        "TEMAS": "los temas EDO-24 a EDO-39 (fases 3 a 5)",
+        "INFRA": "La carpeta `ecuaciones-diferenciales/quizzes/` la creó el trabajo `edo-q1` (tu rama sale de la suya): úsala tal cual."
+      },
+      "depende_de": [
+        "edo-q1"
+      ],
+      "desde": "origin/tanda/sabado-5dic/edo-q1"
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-uanl",
+      "linea": "I",
+      "titulo": "Exámenes de práctica UANL de Cálculo diferencial",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/cal-uanl",
+      "instrucciones": "instrucciones/sabado-examenes-uanl.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "TEMARIO": "temario/TEMARIO.md",
+        "PROBLEMAS": "los quizzes de `quizzes/` y las lecciones de `lecciones/` (no hay banco de problemas aparte)"
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-uanl",
+      "linea": "J",
+      "titulo": "Exámenes de práctica UANL de Geometría analítica",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-5dic/gan-uanl",
+      "instrucciones": "instrucciones/sabado-examenes-uanl.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "TEMARIO": "temario/TEMARIO.md",
+        "PROBLEMAS": "`problemas/` (280 problemas resueltos)"
+      }
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "paa-alumno",
+      "linea": "E",
+      "titulo": "Revisar los PDF del PAA como los ve el alumno",
+      "repo": "cantu-quizzes-latex",
+      "rama": "tanda/sabado-5dic/paa-alumno",
+      "instrucciones": "instrucciones/sabado-paa-alumno.md",
+      "tope_usd": 120
+    },
+    {
+      "lote": "sabado-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cierre-quizzes",
+      "linea": "I",
+      "titulo": "Juntar y compilar los quizzes nuevos de Cálculo integral y Ecuaciones diferenciales",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-5dic/cierre-quizzes",
+      "instrucciones": "instrucciones/sabado-cierre-quizzes.md",
+      "tope_usd": 60,
+      "depende_de": [
+        "int-q2",
+        "int-q3",
+        "int-q4",
+        "edo-q2"
+      ]
     }
   ]
 }

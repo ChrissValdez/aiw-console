@@ -9,8 +9,9 @@ Trabajas solo y nadie te va a contestar: no hagas preguntas. Tu carpeta es un wo
 Hoy es {{HOY}} en la PC.
 
 ## Lo que NO haces
-**No escribes problemas, quizzes ni lecciones propias.** Chris quiere primero las referencias reales; los problemas
-propios vendrán más adelante, basados en lo que encuentres. Tampoco tocas otras carpetas.
+**No inventas problemas, quizzes ni lecciones propias.** Chris quiere primero las referencias reales; los problemas
+propios vendrán más adelante, basados en lo que encuentres. Lo único que pasas a LaTeX (fase 2) son problemas de
+referencia reales, con su fuente. Tampoco tocas otras carpetas.
 
 ## Para qué
 Chris da asesorías a alumnos de carrera de la UANL. Antes de crear material de {{MATERIA}} quiere saber, con fuentes,
@@ -38,5 +39,31 @@ En español claro, fácil de leer:
 - **Tabla de exámenes:** facultad · año · tipo (parcial, ordinario, extraordinario) · temas · ruta.
 - **Lo que no se encontró**, y cómo se podría conseguir (por ejemplo, pedir a un alumno).
 
+## Fase 2: los mejores problemas de referencia, en LaTeX
+Haz esta fase solo cuando `REFERENCIAS.md` esté completo y commiteado.
+
+**Cuáles:** solo los que vale la pena tener en la base. Primero los de exámenes y problemarios reales de la UANL;
+después los de fuentes abiertas serias. De libros comerciales no copies enunciados: ahí basta con la referencia en
+`REFERENCIAS.md`. Escoge por calidad y representatividad (que cubran las unidades y la dificultad real de examen),
+no por cantidad: **máximo 30 por materia**. Si no hay 30 que valgan la pena, pon menos y explica por qué.
+
+**Formato:** el mismo de los quizzes ya aprobados de este repo. Lee antes `quizzes/LEEME.md` y copia la clase y los
+paquetes de `quizzes/components/` y el logo de `quizzes/logo/`. Cada problema va como pregunta `multi` de opción
+múltiple con su código, su nivel (Fácil, Media o Difícil) y **retroalimentación v1.6** (línea de contexto,
+planteamiento, pasos numerados, resultado final enmarcado y comprobación opcional, con el mecanismo A de los bloques
+matemáticos), igual que `quizzes/Temas/CAL-15.tex`. Si el problema original es abierto, conviértelo en opción
+múltiple con distractores de errores típicos, sin cambiar lo que pide. Resuelve tú cada problema y verifica la
+respuesta; si no estás seguro de una, no la incluyas.
+
+**Fuente en cada pregunta:** debajo del código, un comentario `% Fuente: <facultad o autor> · <documento> · <año> ·
+<problema n> · <ruta o enlace>`. Así la base sabe de dónde salió cada cosa.
+
+**Dónde:** `{{CARPETA}}/referencias/latex/`, con un archivo por unidad (`Temas/REF-<unidad>.tex`), una raíz que los
+junte y su PDF compilado con XeLaTeX (nunca pdfLaTeX). Debe compilar sin errores. No toques `quizzes/` ni
+`herramientas/` del repo: aquí solo lees.
+
+Agrega en `REFERENCIAS.md` una sección «Problemas pasados a LaTeX» con cuántos hay por unidad y de qué fuente.
+
 ## El reporte
-Lo que encontraste, lo que no, y cuánto material de examen real hay por unidad.
+Lo que encontraste, lo que no, cuánto material de examen real hay por unidad, y cuántos problemas pasaste a LaTeX
+(con la ruta del PDF).

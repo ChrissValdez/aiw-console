@@ -1701,7 +1701,7 @@
       "linea": "I",
       "titulo": "Referencias de Física I",
       "rama": "tanda/sabado-c/fis-base",
-      "tope_usd": 80,
+      "tope_usd": 140,
       "vars": {
         "MATERIA": "Física I (carrera, UANL)",
         "CARPETA": "fisica-1",
@@ -1721,7 +1721,7 @@
       "linea": "I",
       "titulo": "Referencias de Álgebra universitaria",
       "rama": "tanda/sabado-c/alg-base",
-      "tope_usd": 80,
+      "tope_usd": 140,
       "vars": {
         "MATERIA": "Álgebra (carrera, UANL)",
         "CARPETA": "algebra-superior",
@@ -1741,7 +1741,7 @@
       "linea": "I",
       "titulo": "Referencias de Precálculo y Razonamiento",
       "rama": "tanda/sabado-c/prec-base",
-      "tope_usd": 80,
+      "tope_usd": 140,
       "vars": {
         "MATERIA": "Precálculo y Razonamiento (carrera, UANL)",
         "CARPETA": "precalculo",
@@ -1761,7 +1761,7 @@
       "linea": "I",
       "titulo": "Referencias de Álgebra lineal",
       "rama": "tanda/sabado-c/al-base",
-      "tope_usd": 80,
+      "tope_usd": 140,
       "vars": {
         "MATERIA": "Álgebra lineal (carrera, UANL)",
         "CARPETA": "algebra-lineal",

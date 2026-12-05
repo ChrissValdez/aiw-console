@@ -20,6 +20,9 @@
 4. **Una fila por tarea, nunca se borra una fila.** Si un dato se corrige, se agrega la corrección en la nota.
 5. **Desde la nube, una fila nueva del registro va directo a `main`**, igual que un aviso del buzón (D-087). Cambiar las reglas o
    la sección «Cómo estimar» va por PR.
+6. **Todo gasto que se le reporte a Chris va en USD y en % de la cuenta, siempre juntos:** «equivale a n USD y n %»
+   (orden de Chris, 5-dic-2026). El % sale de la calibración de «Cómo estimar» (hoy, Cuenta Chris: 1 % ≈ 20 USD eq;
+   Cuenta Pato: 1 % ≈ 17 a 22 USD eq) y se dice de qué cuenta es. Vale para estimaciones y para gastos ya hechos.
 
 ## El registro
 

@@ -1927,6 +1927,27 @@
         "gan-q30-f24",
         "gan-q30-f3"
       ]
+    },
+    {
+      "lote": "sabado-d",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-uanl-2",
+      "linea": "J",
+      "titulo": "Seguir los exámenes de práctica UANL de Geometría analítica",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-d/gan-uanl-2",
+      "instrucciones": "instrucciones/sabado-d-seguir-examenes.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "TEMARIO": "temario/TEMARIO.md",
+        "PROBLEMAS": "`problemas/` (280 problemas resueltos)"
+      },
+      "desde": "origin/tanda/sabado-5dic/gan-uanl"
     }
   ]
 }

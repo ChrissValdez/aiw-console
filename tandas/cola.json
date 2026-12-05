@@ -1437,6 +1437,182 @@
         "int-q4",
         "edo-q2"
       ]
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-base",
+      "titulo": "Base del banco del EXANI-II (estructura y 3 opciones)",
+      "rama": "tanda/exani-5dic/exani-base",
+      "instrucciones": "instrucciones/exani-base.md",
+      "tope_usd": 40
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-pm",
+      "titulo": "Banco del EXANI-II: Pensamiento matemático",
+      "rama": "tanda/exani-5dic/exani-pm",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 80,
+      "vars": {
+        "AREA": "Pensamiento matemático",
+        "NOTA": "Casi todo sale del PAA tal cual; cuida que la mezcla de temas siga el reparto de la guía."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-ari",
+      "titulo": "Banco del EXANI-II: Aritmética",
+      "rama": "tanda/exani-5dic/exani-ari",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 80,
+      "vars": {
+        "AREA": "Aritmética",
+        "NOTA": "Casi todo sale del PAA tal cual."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-pye",
+      "titulo": "Banco del EXANI-II: Probabilidad y estadística",
+      "rama": "tanda/exani-5dic/exani-pye",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 100,
+      "vars": {
+        "AREA": "Probabilidad y estadística",
+        "NOTA": "Faltan percentiles, axiomas de probabilidad y la distribución binomial: esos van nuevos."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-lec",
+      "titulo": "Banco del EXANI-II: Comprensión lectora",
+      "rama": "tanda/exani-5dic/exani-lec",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 100,
+      "vars": {
+        "AREA": "Comprensión lectora",
+        "NOTA": "Faltan textos de noticia y de documento administrativo: escribe pasajes originales para esos tipos, cada uno con varias preguntas."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-red",
+      "titulo": "Banco del EXANI-II: Redacción indirecta",
+      "rama": "tanda/exani-5dic/exani-red",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 120,
+      "vars": {
+        "AREA": "Redacción indirecta",
+        "NOTA": "Casi todo falta: sigue la forma de los ejemplos de la guía de Ceneval y el manual de Español v1.8."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-adm",
+      "titulo": "Banco del EXANI-II: Administración",
+      "rama": "tanda/exani-5dic/exani-adm",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 120,
+      "vars": {
+        "AREA": "Administración",
+        "NOTA": "Todo es nuevo: usa los temas y la bibliografía que da la guía de Ceneval; nada de opinión, solo conceptos de libro."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "exani-5dic",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "linea": "L",
+      "repo": "cantu-quizzes-latex",
+      "id": "exani-fis",
+      "titulo": "Banco del EXANI-II: Física",
+      "rama": "tanda/exani-5dic/exani-fis",
+      "instrucciones": "instrucciones/exani-area.md",
+      "tope_usd": 150,
+      "vars": {
+        "AREA": "Física",
+        "NOTA": "Todo es nuevo: unidades del SI, cifras razonables y problemas con datos que den números limpios."
+      },
+      "depende_de": [
+        "exani-base"
+      ],
+      "desde": "origin/tanda/exani-5dic/exani-base"
     }
   ]
 }

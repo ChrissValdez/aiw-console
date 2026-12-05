@@ -1217,6 +1217,41 @@
         "CARPETA": "PAA/Examen Diagnostico",
         "PREFIJOS": "cualquier prefijo (solo las preguntas, no los archivos de components ni de logo)"
       }
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "auditoria-reglas",
+      "linea": "B",
+      "titulo": "Auditoría de las lecciones actuales contra sus reglas: a lo mucho diez decisiones para Chris",
+      "repo": "cantu-lessons",
+      "rama": "tanda/rafaga-pato/auditoria-reglas",
+      "depende_de": [],
+      "instrucciones": "instrucciones/rafaga-pato-auditoria-reglas.md",
+      "tope_usd": 60
+    },
+    {
+      "lote": "rafaga-pato",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "int-quizzes",
+      "linea": "I",
+      "titulo": "Primeros quizzes de Cálculo integral, con la forma de los de Cálculo diferencial",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/rafaga-pato/int-quizzes",
+      "desde": "origin/tanda/rafaga-pato/int-base",
+      "depende_de": [
+        "int-base"
+      ],
+      "instrucciones": "instrucciones/rafaga-pato-int-quizzes.md",
+      "tope_usd": 60
     }
   ]
 }

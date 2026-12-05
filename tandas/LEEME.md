@@ -52,6 +52,10 @@ migración), los que tienen `aprobado: false` ni los que tienen `estado_cola: po
 4. **Esfuerzo:** `"esfuerzo": "high"` por omisión (o menos, si alcanza). `xhigh` o `max` solo para Moodle (servidor,
    base de datos, cursos) y tareas críticas. Lo pidió Chris el 5-dic (17:51 UTC): «no use nada opus max a menos que
    sea crítico (como cuando maneja base de datos en moodle o cosas así)».
+   Si un trabajo no dice esfuerzo, el lanzador usa `high`. **Modelos:** Opus crea y verifica el contenido; lo mecánico
+   (buscar, contar, revisar formato, comparar listas, leer reportes de compilación) va a subagentes Sonnet, que el
+   lanzador permite y pide en el arranque de cada sesión. Compilar y comprobar con sympy son scripts: no gastan modelo.
+   Nunca Fable (regla de `context/metodo-cantu/PROYECTO.md`).
 
 ## Lo que todavía no hace
 

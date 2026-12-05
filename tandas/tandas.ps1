@@ -212,7 +212,7 @@ $firma = ("$Cuenta $correo").Trim()
 
 # ---------------------------------------------------------------- lo que pueden usar las sesiones
 $permitidas = @(
-  'Read', 'Edit', 'Write', 'Glob', 'Grep',
+  'Read', 'Edit', 'Write', 'Glob', 'Grep', 'Agent', 'Task',
   'Bash(python *)', 'Bash(py *)', 'Bash(python3 *)', 'Bash(xelatex *)', 'Bash(node *)', 'Bash(npm *)',
   'Bash(git add *)', 'Bash(git commit *)', 'Bash(git push -u origin tanda/*)', 'Bash(git push origin tanda/*)',
   'Bash(git merge *)', 'Bash(git status*)', 'Bash(git diff*)', 'Bash(git log*)', 'Bash(git show*)', 'Bash(git restore *)',
@@ -301,10 +301,13 @@ function Arranca($t) {
     $prompt = "Eres el trabajo $($t.id) del lote $Lote. Lee completo y sigue al pie de la letra $inst. " +
       'Trabajas solo y nadie te va a contestar: no hagas preguntas.'
   }
+  $prompt += ' Modelos: lo que crea o verifica contenido lo haces tu. Para lo mecanico (buscar, contar, revisar formato, ' +
+    'comparar listas, leer reportes de compilacion) usa subagentes con model sonnet. Nunca Fable.'
   $tope = 15.0; if ($t.tope_usd) { $tope = [double]$t.tope_usd }
   $modelo = 'opus'; if ($t.modelo) { $modelo = [string]$t.modelo }
   $args2 = @('-p', $prompt, '--model', $modelo)
-  if ($t.esfuerzo) { $args2 += @('--effort', [string]$t.esfuerzo) }
+  $esf = 'high'; if ($t.esfuerzo) { $esf = [string]$t.esfuerzo }
+  $args2 += @('--effort', $esf)
   $args2 += @('--permission-mode', 'acceptEdits', '--allowedTools', $permitidas, '--disallowedTools', $prohibidas,
     '--add-dir', $reg, '--max-budget-usd', $tope.ToString('0.00', $inv), '--output-format', 'json')
   foreach ($x in @($t.dirs_extra)) { if ($x) { $args2 += @('--add-dir', (Join-Path $mc $x)) } }

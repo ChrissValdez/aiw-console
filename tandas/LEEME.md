@@ -57,6 +57,13 @@ migración), los que tienen `aprobado: false` ni los que tienen `estado_cola: po
    lanzador permite y pide en el arranque de cada sesión. Compilar y comprobar con sympy son scripts: no gastan modelo.
    Nunca Fable (regla de `context/metodo-cantu/PROYECTO.md`).
 
+**Materias UANL (desde el 5-dic):** `metodo-cantu-calculo` y `metodo-cantu-geometria-analitica` son ahora un solo repo,
+`metodo-cantu-uanl`, con una carpeta por materia en la raíz (`calculo-diferencial/`, `calculo-integral/`,
+`ecuaciones-diferenciales/`, `geometria-analitica/`, `fisica-1/`, `algebra-superior/`, `precalculo/`, `algebra-lineal/`).
+Un trabajo nuevo lleva `"repo": "metodo-cantu-uanl"` y sus rutas empiezan con la carpeta de su materia (por ejemplo
+`calculo-diferencial/herramientas/quizzes/generar.py`). Los trabajos viejos de `cola.json` conservan sus rutas de antes;
+los de Cálculo ya apuntan al repo nuevo y los de Geometría al viejo, que se archiva.
+
 ## Lo que todavía no hace
 
 - La consola no se actualiza sola: un hilo la vuelve a armar leyendo el registro de la PC y la republica en la misma liga.

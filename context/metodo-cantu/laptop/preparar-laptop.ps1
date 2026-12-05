@@ -73,8 +73,7 @@ $repos = @(
     @{ Nombre = "cantu-lessons";                    Donde = $MC },
     @{ Nombre = "cantu-revisiones";                 Donde = $MC },
     @{ Nombre = "cantu-espanol";                    Donde = $MC },
-    @{ Nombre = "metodo-cantu-calculo";             Donde = $MC },
-    @{ Nombre = "metodo-cantu-geometria-analitica"; Donde = $MC },
+    @{ Nombre = "metodo-cantu-uanl";                Donde = $MC },   # antes metodo-cantu-calculo y metodo-cantu-geometria-analitica
     @{ Nombre = "metodo-cantu-redes";               Donde = $MC },
     @{ Nombre = "metodo-cantu-tutor";               Donde = $MC },
     @{ Nombre = "cantu-quizzes-latex";              Donde = $MC }   # el mas pesado (~500 MB), va al final

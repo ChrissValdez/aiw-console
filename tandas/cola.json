@@ -1651,44 +1651,6 @@
       }
     },
     {
-      "lote": "sabado-b",
-      "tipo": "claude",
-      "relacion": "paralelo",
-      "atencion": "SEMI_ATTENDED",
-      "modelo": "opus",
-      "esfuerzo": "xhigh",
-      "id": "cal-quiz-amp",
-      "linea": "I",
-      "titulo": "Ampliar los quizzes de Cálculo diferencial a 10 por lección",
-      "repo": "metodo-cantu-calculo",
-      "rama": "tanda/sabado-b/cal-quiz-amp",
-      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
-      "tope_usd": 120,
-      "vars": {
-        "MATERIA": "Cálculo diferencial",
-        "LINEA": "I, Cálculo diferencial"
-      }
-    },
-    {
-      "lote": "sabado-b",
-      "tipo": "claude",
-      "relacion": "paralelo",
-      "atencion": "SEMI_ATTENDED",
-      "modelo": "opus",
-      "esfuerzo": "xhigh",
-      "id": "gan-quiz-amp",
-      "linea": "J",
-      "titulo": "Ampliar los quizzes de Geometría analítica a 10 por lección",
-      "repo": "metodo-cantu-geometria-analitica",
-      "rama": "tanda/sabado-b/gan-quiz-amp",
-      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
-      "tope_usd": 100,
-      "vars": {
-        "MATERIA": "Geometría analítica",
-        "LINEA": "J, Geometría analítica"
-      }
-    },
-    {
       "lote": "sabado-c",
       "tipo": "claude",
       "relacion": "paralelo",
@@ -1767,6 +1729,204 @@
         "CARPETA": "algebra-lineal",
         "ALCANCE": "Álgebra lineal (FCFM, FIME y las que la lleven)."
       }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-q30-f1",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo diferencial a 30 por lección, CAL-01 a CAL-08",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-q30-f1",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 130,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "TRAMO": "CAL-01 a CAL-08",
+        "ARCHIVO": "herramientas/quizzes/datos/fase1.py",
+        "LINEA": "I, Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-q30-f2",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo diferencial a 30 por lección, CAL-09 a CAL-19",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-q30-f2",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 170,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "TRAMO": "CAL-09 a CAL-19",
+        "ARCHIVO": "herramientas/quizzes/datos/fase2.py",
+        "LINEA": "I, Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-q30-f3",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo diferencial a 30 por lección, CAL-20 a CAL-30",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-q30-f3",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 170,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "TRAMO": "CAL-20 a CAL-30",
+        "ARCHIVO": "herramientas/quizzes/datos/fase3.py",
+        "LINEA": "I, Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-q30-f4",
+      "linea": "I",
+      "titulo": "Quizzes de Cálculo diferencial a 30 por lección, CAL-31 a CAL-45",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-q30-f4",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 220,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "TRAMO": "CAL-31 a CAL-45",
+        "ARCHIVO": "herramientas/quizzes/datos/fase4.py",
+        "LINEA": "I, Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-q30-f1",
+      "linea": "J",
+      "titulo": "Quizzes de Geometría analítica a 30 por lección, GAN-01 a GAN-15",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-b/gan-q30-f1",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 220,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "TRAMO": "GAN-01 a GAN-15",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase1.py",
+        "LINEA": "J, Geometría analítica"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-q30-f3",
+      "linea": "J",
+      "titulo": "Quizzes de Geometría analítica a 30 por lección, GAN-23 a GAN-32",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-b/gan-q30-f3",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 160,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "TRAMO": "GAN-23 a GAN-32",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase3.py",
+        "LINEA": "J, Geometría analítica"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-q30-f24",
+      "linea": "J",
+      "titulo": "Quizzes de Geometría analítica a 30 por lección, GAN-16 a GAN-22 y GAN-33 a GAN-35",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-b/gan-q30-f24",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 160,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "TRAMO": "GAN-16 a GAN-22 y GAN-33 a GAN-35",
+        "ARCHIVO": "herramientas/quizzes/preguntas/fase2.py y herramientas/quizzes/preguntas/fase4.py",
+        "LINEA": "J, Geometría analítica"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-q30-cierre",
+      "linea": "I",
+      "titulo": "Juntar y compilar los quizzes de Cálculo diferencial a 30 por lección",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-q30-cierre",
+      "instrucciones": "instrucciones/sabado-b-cierre-quizzes.md",
+      "tope_usd": 60,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "RAMAS": "`origin/tanda/sabado-b/cal-q30-f1`, `origin/tanda/sabado-b/cal-q30-f2`, `origin/tanda/sabado-b/cal-q30-f3`, `origin/tanda/sabado-b/cal-q30-f4`",
+        "LINEA": "I, Cálculo diferencial"
+      },
+      "depende_de": [
+        "cal-q30-f1",
+        "cal-q30-f2",
+        "cal-q30-f3",
+        "cal-q30-f4"
+      ]
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-q30-cierre",
+      "linea": "J",
+      "titulo": "Juntar y compilar los quizzes de Geometría analítica a 30 por lección",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-b/gan-q30-cierre",
+      "instrucciones": "instrucciones/sabado-b-cierre-quizzes.md",
+      "tope_usd": 60,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "RAMAS": "`origin/tanda/sabado-b/gan-q30-f1`, `origin/tanda/sabado-b/gan-q30-f24`, `origin/tanda/sabado-b/gan-q30-f3`",
+        "LINEA": "J, Geometría analítica"
+      },
+      "depende_de": [
+        "gan-q30-f1",
+        "gan-q30-f24",
+        "gan-q30-f3"
+      ]
     }
   ]
 }

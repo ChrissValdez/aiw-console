@@ -23,6 +23,10 @@
 6. **Todo gasto que se le reporte a Chris va en USD y en % de la cuenta, siempre juntos:** «equivale a n USD y n %»
    (orden de Chris, 5-dic-2026). El % sale de la calibración de «Cómo estimar» (hoy, Cuenta Chris: 1 % ≈ 20 USD eq;
    Cuenta Pato: 1 % ≈ 17 a 22 USD eq) y se dice de qué cuenta es. Vale para estimaciones y para gastos ya hechos.
+7. **Meta semanal de la Cuenta Chris: 100 % gastado el jueves a las 11:59 PM de Monterrey.** La cuenta se renueva el
+   viernes a las 5:00 de Monterrey; esas horas son solo colchón de emergencia (orden de Chris, 5-dic-2026). El gasto se
+   reparte en la semana sin bajar la calidad: Opus high para contenido, Sonnet para lo mecánico, xhigh o max solo para
+   Moodle y lo crítico.
 
 ## El registro
 

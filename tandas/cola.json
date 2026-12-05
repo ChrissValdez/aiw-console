@@ -1613,6 +1613,80 @@
         "exani-base"
       ],
       "desde": "origin/tanda/exani-5dic/exani-base"
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-prob-1",
+      "linea": "I",
+      "titulo": "Problemas resueltos de Cálculo diferencial, CAL-01 a CAL-22",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-prob-1",
+      "instrucciones": "instrucciones/sabado-b-problemas-cal.md",
+      "tope_usd": 120,
+      "vars": {
+        "TEMAS": "las lecciones CAL-01 a CAL-22 (si la carpeta `problemas/` no existe, créala con su LEEME y `comprobar/comun.py` y `todo.py`)"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-prob-2",
+      "linea": "I",
+      "titulo": "Problemas resueltos de Cálculo diferencial, CAL-23 a CAL-45",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-prob-2",
+      "instrucciones": "instrucciones/sabado-b-problemas-cal.md",
+      "tope_usd": 120,
+      "vars": {
+        "TEMAS": "las lecciones CAL-23 a CAL-45 (si la carpeta `problemas/` no existe, crea solo tus archivos y la carpeta `comprobar/`; otro trabajo hace el LEEME)"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "cal-quiz-amp",
+      "linea": "I",
+      "titulo": "Ampliar los quizzes de Cálculo diferencial a 10 por lección",
+      "repo": "metodo-cantu-calculo",
+      "rama": "tanda/sabado-b/cal-quiz-amp",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 120,
+      "vars": {
+        "MATERIA": "Cálculo diferencial",
+        "LINEA": "I, Cálculo diferencial"
+      }
+    },
+    {
+      "lote": "sabado-b",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "gan-quiz-amp",
+      "linea": "J",
+      "titulo": "Ampliar los quizzes de Geometría analítica a 10 por lección",
+      "repo": "metodo-cantu-geometria-analitica",
+      "rama": "tanda/sabado-b/gan-quiz-amp",
+      "instrucciones": "instrucciones/sabado-b-ampliar-quizzes.md",
+      "tope_usd": 100,
+      "vars": {
+        "MATERIA": "Geometría analítica",
+        "LINEA": "J, Geometría analítica"
+      }
     }
   ]
 }

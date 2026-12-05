@@ -1687,6 +1687,86 @@
         "MATERIA": "Geometría analítica",
         "LINEA": "J, Geometría analítica"
       }
+    },
+    {
+      "lote": "sabado-c",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "repo": "metodo-cantu-calculo",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "id": "fis-base",
+      "linea": "I",
+      "titulo": "Material base de Física I (temario y problemas resueltos)",
+      "rama": "tanda/sabado-c/fis-base",
+      "tope_usd": 180,
+      "vars": {
+        "MATERIA": "Física I (carrera, UANL)",
+        "CARPETA": "fisica-1",
+        "ALCANCE": "Física I de primer semestre de ingeniería de la UANL (FIME, FIC y las demás que la llevan): vectores, cinemática, dinámica (leyes de Newton), trabajo y energía, impulso y cantidad de movimiento; busca el programa analítico de FIME en la web oficial de la UANL. Los problemas se comprueban con cuentas en Python (unidades del SI)."
+      }
+    },
+    {
+      "lote": "sabado-c",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "repo": "metodo-cantu-calculo",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "id": "alg-base",
+      "linea": "I",
+      "titulo": "Material base de Álgebra universitaria (temario y problemas resueltos)",
+      "rama": "tanda/sabado-c/alg-base",
+      "tope_usd": 150,
+      "vars": {
+        "MATERIA": "Álgebra (carrera, UANL)",
+        "CARPETA": "algebra-superior",
+        "ALCANCE": "Álgebra de primer semestre de FCFM, FIME y Ciencias de la Tierra de la UANL: números reales y complejos, polinomios y sus raíces, ecuaciones y desigualdades, sistemas, matrices y determinantes básicos, inducción y sumatorias; busca los programas analíticos en la web oficial de la UANL."
+      }
+    },
+    {
+      "lote": "sabado-c",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "repo": "metodo-cantu-calculo",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "id": "prec-base",
+      "linea": "I",
+      "titulo": "Material base de Precálculo y Razonamiento (temario y problemas resueltos)",
+      "rama": "tanda/sabado-c/prec-base",
+      "tope_usd": 150,
+      "vars": {
+        "MATERIA": "Precálculo y Razonamiento (carrera, UANL)",
+        "CARPETA": "precalculo",
+        "ALCANCE": "Precálculo y Razonamiento matemático de FCQ y FACPYA de la UANL: álgebra, funciones y sus gráficas, exponenciales y logaritmos, trigonometría y razonamiento cuantitativo con problemas de contexto; busca los programas analíticos en la web oficial de la UANL. Revisa el precálculo que ya está dentro de `calculo-integral/` para no repetir códigos ni contradecirlo."
+      }
+    },
+    {
+      "lote": "sabado-c",
+      "tipo": "claude",
+      "relacion": "paralelo",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "repo": "metodo-cantu-calculo",
+      "instrucciones": "instrucciones/rafaga-pato-materia-nueva.md",
+      "id": "al-base",
+      "linea": "I",
+      "titulo": "Material base de Álgebra lineal (temario y problemas resueltos)",
+      "rama": "tanda/sabado-c/al-base",
+      "tope_usd": 130,
+      "vars": {
+        "MATERIA": "Álgebra lineal (carrera, UANL)",
+        "CARPETA": "algebra-lineal",
+        "ALCANCE": "Álgebra lineal de FCFM y FIME de la UANL: sistemas y eliminación de Gauss, matrices, determinantes, espacios vectoriales, transformaciones lineales, valores y vectores propios; busca los programas analíticos en la web oficial de la UANL."
+      }
     }
   ]
 }

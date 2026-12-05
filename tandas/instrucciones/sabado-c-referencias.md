@@ -17,6 +17,16 @@ referencia reales, con su fuente. Tampoco tocas otras carpetas.
 Chris da asesorías a alumnos de carrera de la UANL. Antes de crear material de {{MATERIA}} quiere saber, con fuentes,
 qué se enseña, con qué libros, y qué tipo y dificultad de problemas se evalúan. {{ALCANCE}}
 
+## El método: el mismo de Cálculo diferencial y Geometría analítica
+La base de cada materia es **el programa oficial vigente de la UANL y los libros que ese programa cita como
+bibliografía**, igual que en `referencias/README.md` de la raíz de este repo (léelo primero y copia su forma). Marca
+como **libro principal** el que el programa analítico cita por páginas o capítulos en cada fase o unidad. Los
+exámenes, problemarios y fuentes abiertas complementan esa base; no la reemplazan.
+
+**Libros con derechos de autor:** no los descargues de sitios piratas ni de copias no autorizadas. Si el libro está
+libre de forma legal (editorial, autor o repositorio de la UANL), descárgalo a `libros/`. Si no, anótalo en la lista
+«Libros que Chris debe conseguir» (abajo).
+
 ## Qué haces
 Busca en la web, empezando por fuentes oficiales de la UANL, y guarda todo en `{{CARPETA}}/referencias/`:
 1. **Programas oficiales:** el programa sintético y analítico de cada facultad que lleva la materia (PDF descargado en
@@ -38,6 +48,8 @@ En español claro, fácil de leer:
 - **Tabla de libros:** libro · edición · facultad que lo pide · capítulos por unidad.
 - **Tabla de exámenes:** facultad · año · tipo (parcial, ordinario, extraordinario) · temas · ruta.
 - **Lo que no se encontró**, y cómo se podría conseguir (por ejemplo, pedir a un alumno).
+- **Libros que Chris debe conseguir:** una lista corta, ordenada por importancia: libro · edición que pide el
+  programa · si es el principal · para qué unidades sirve · si otra edición cercana basta. Máximo cinco por materia.
 
 ## Fase 2: los mejores problemas de referencia, en LaTeX
 Haz esta fase solo cuando `REFERENCIAS.md` esté completo y commiteado.
@@ -65,5 +77,5 @@ junte y su PDF compilado con XeLaTeX (nunca pdfLaTeX). Debe compilar sin errores
 Agrega en `REFERENCIAS.md` una sección «Problemas pasados a LaTeX» con cuántos hay por unidad y de qué fuente.
 
 ## El reporte
-Lo que encontraste, lo que no, cuánto material de examen real hay por unidad, y cuántos problemas pasaste a LaTeX
+Lo que encontraste, lo que no, la lista de libros que Chris debe conseguir, cuánto material de examen real hay por unidad, y cuántos problemas pasaste a LaTeX
 (con la ruta del PDF).

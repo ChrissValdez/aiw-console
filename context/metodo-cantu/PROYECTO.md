@@ -1,5 +1,8 @@
 # Proyecto Método Cantú: lo que sabe el coordinador
 
+> **Reglas de formato y guion (8-dic-2026):** la fuente única es `REGLAS.md`, al lado. Los hilos la leen antes de preguntarle
+> a Chris algo de formato, de Coli o de quizzes.
+
 > **v0 · 2026-11-24, 08:38 (`date`).** Lo escribió la cabina DASHBOARD en la PC (DESKTOP-525K0IS) a pedido del operador. Sus palabras:
 > - *«como puedo hacer lo de preparar el proyecto de Metodo cantu digamos con una sesion local como esta pero tenerla todo listo para cuando sete listo para la migracion»*
 > - *«Sí, escríbelos»*

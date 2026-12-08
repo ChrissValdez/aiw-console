@@ -233,8 +233,16 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 ## 7. Coli: el guion de «Explícame» y su voz
 
 ### Qué dice y qué señala
-- **Lo que resalta es lo que lee.** Coli resalta un renglón, lo lee tal cual (números y signos en palabras) y, solo si
-  hace falta, agrega un comentario corto. Nunca resalta una cosa y dice otra (GUION B.7, B.17 y F.5).
+- **Lee igual, y después comenta (Chris, 8-dic, «tal cual, y después comentario»).** Coli resalta un renglón y PRIMERO
+  lo lee palabra por palabra, tal cual está en pantalla; DESPUÉS, solo si aporta, agrega un comentario corto. Los
+  números, signos y fórmulas se dicen como se hablan («x²» → «equis al cuadrado», «3 cm» → «tres centímetros»). Nunca
+  lo reemplaza con otras palabras ni le pone algo antes («Un error común:», «Los datos:»): si hay que decirlo distinto,
+  se corrige la pantalla, no la voz (GUION B.7, B.17 y F.5). Motivo: el alumno lee y oye a la vez; si no coinciden, se
+  le parte la atención y no sabe cuál frase es «la buena» (ARI-01: pantalla «Todo entero que sí se divide exactamente
+  entre 2.» y Coli decía «Un par se divide exacto entre dos»). Se mide con
+  `cantu-lessons/voz-coli/herramientas/lee-igual.cjs` (`--tanda1`, `--todas`, `--detalle`); los pasos que siguen en el
+  mismo renglón son su comentario y no se miden. Al corregir, se cambia y se regraba solo el paso que no cumple.
+  Si un renglón es tan largo que leerlo pasa el tope de la parte (≈ 2 min), se parte la pantalla.
 - **Sigue el orden de la página.** Al entrar a una parte: resalta el título y lo lee; luego la frase de entrada; luego
   la segunda línea, y así. Nunca se salta un renglón (F.6).
 - **Anuncia cada subtítulo de tarjeta** antes de explicar su tarjeta, y narra cada ejemplo (8-dic).

@@ -95,6 +95,10 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **Toda cuenta en bloque va en su área gris.**
 - **Procedimientos completos (no negociable).** Cada transformación en su renglón. Si entre dos renglones hay dos
   operaciones, se agrega el renglón de en medio (GUION A.3).
+- **Una sola cosa por paso (Chris, 9-dic: «una de las reglas más importantes»).** En todo ejercicio, no solo el ejemplo
+  guiado, cada paso hace una sola cosa: pasar a común denominador es un paso y restar es otro (ARI-16, ejemplo: de
+  ¾ − ½ no se salta a ¼; en medio va ¾ − 2/4). Así, cuando Coli señala un paso, se ve qué se hizo ahí. Si una lección
+  ya tiene voz grabada, el paso que cambie se regraba después de actualizar la lección.
 - **Una cuenta por renglón.** Dos fórmulas con operación no van seguidas en un renglón separadas por dos puntos o coma
   (GUION D.14). Una lista de datos sueltos («x = 3, y = 3») sí cabe en un renglón.
 - **Un dato y su cuenta, en renglones aparte:** «Con x = 2:» en un renglón y la cuenta abajo, en web y slide (GUION

@@ -342,7 +342,13 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ## 8. Los quizzes y su retroalimentación
 
-### Matemáticas (manual v1.6, Chris 27-nov)
+### Matemáticas (manual v1.7, Chris 9-dic; antes v1.6, 27-nov)
+- **Una sola operación por renglón y una sola cosa por paso, igual que en las lecciones (§3).** Entre un renglón y el
+  siguiente hay una sola operación (`f(5) = 3(5) + 1`, `f(5) = 15 + 1`, `f(5) = 16`), y un paso lleva un solo verbo en
+  negrita. Se retiró la v1.6, que pedía «una operación encadenada por renglón, con su resultado» y permitía dos verbos
+  en un rótulo. La comprobación va después del Resultado final y empieza con una frase que dice qué se comprueba, con
+  el resultado y terminada en dos puntos. Se mide con `cantu-quizzes-latex/PAA/herramientas/un-paso/un_paso.py
+  revisar`, que también corre sola en cada PR del banco. Las 5,827 retros de mate se corrigieron el 9-dic.
 - **La retro explica a detalle solo la respuesta correcta.** Los «Errores frecuentes» se retiraron.
 - **El orden:** la línea de contexto (una o dos oraciones; la última dice qué vamos a hacer y termina en dos puntos);
   el planteamiento (el problema en símbolos, un dato por renglón); los pasos numerados; el Resultado final; y, si hay

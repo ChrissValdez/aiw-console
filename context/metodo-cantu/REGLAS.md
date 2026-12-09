@@ -99,6 +99,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   guiado, cada paso hace una sola cosa: pasar a común denominador es un paso y restar es otro (ARI-16, ejemplo: de
   ¾ − ½ no se salta a ¼; en medio va ¾ − 2/4). Así, cuando Coli señala un paso, se ve qué se hizo ahí. Si una lección
   ya tiene voz grabada, el paso que cambie se regraba después de actualizar la lección.
+- **Primero el problema, después el procedimiento (Chris, 9-dic).** El primer renglón de un ejemplo es el problema tal
+  cual; nada de cuentas antes (en ARI-16 «mcm(4, 6) = 12» iba encima de ¼ + ⅙). Cuando hay dos caminos (multiplicar los
+  denominadores y simplificar, o el mcm), van en dos columnas con el mismo problema y el mismo resultado.
+- **Comprobar sale del resultado y lo dice (Chris, 9-dic).** El primer renglón de una comprobación dice qué se comprueba
+  y por qué, con el resultado («si da 2, entonces 2 por ⅛ debe dar ¼»); no se rehace el problema por otro camino sin avisar.
 - **Una cuenta por renglón.** Dos fórmulas con operación no van seguidas en un renglón separadas por dos puntos o coma
   (GUION D.14). Una lista de datos sueltos («x = 3, y = 3») sí cabe en un renglón.
 - **Un dato y su cuenta, en renglones aparte:** «Con x = 2:» en un renglón y la cuenta abajo, en web y slide (GUION
@@ -237,6 +242,12 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 ## 7. Coli: el guion de «Explícame» y su voz
 
 ### Qué dice y qué señala
+- **Coli explica todo ejemplo en pantalla (Chris, 9-dic).** Cada cuenta de un bloque la señala un paso cuando Coli la
+  explica; no basta con señalar la frase y decir el ejemplo de palabra (ARI-16 «se salta el área gris»). Lo revisa
+  `pasos.cjs` (error «Coli no señala ninguna cuenta del bloque»).
+- **El feedback de Chris se vuelve regla (Chris, 9-dic).** Cada corrección suya entra a este documento y, si se puede
+  medir, a la revisión automática (`pasos.cjs`, `lee-igual.cjs`, `un-paso.cjs`), para no volver a encontrarla en otra
+  lección. «Una sola cosa por paso» se mide con `voz-coli/herramientas/un-paso.cjs`.
 - **Lee igual, y después comenta (Chris, 8-dic, «tal cual, y después comentario»).** Coli resalta un renglón y PRIMERO
   lo lee palabra por palabra, tal cual está en pantalla; DESPUÉS, solo si aporta, agrega un comentario corto. Los
   números, signos y fórmulas se dicen como se hablan («x²» → «equis al cuadrado», «3 cm» → «tres centímetros»). Nunca

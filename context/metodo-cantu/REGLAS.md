@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v2 · 9 de diciembre de 2026 · Cuenta Chris.** La v2 agrega cómo se mide cada corrección de Chris que se repetía en
+> otras lecciones (auditoría del 9-dic, `feedback.cjs`).
+>
 > **v1 · 8 de diciembre de 2026 · Cuenta Chris.** Juntó en un solo lugar las reglas vigentes que estaban repartidas en
 > `cantu-lessons`, `cantu-revisiones`, `cantu-quizzes-latex`, `cantu-espanol`, `metodo-cantu-dashboard`,
 > `metodo-cantu-tutor` y `aiw-console`. Lo pidió Chris (8-dic): que los hilos dejen de preguntarle lo mismo.
@@ -99,11 +102,16 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   guiado, cada paso hace una sola cosa: pasar a común denominador es un paso y restar es otro (ARI-16, ejemplo: de
   ¾ − ½ no se salta a ¼; en medio va ¾ − 2/4). Así, cuando Coli señala un paso, se ve qué se hizo ahí. Si una lección
   ya tiene voz grabada, el paso que cambie se regraba después de actualizar la lección.
+  Lo mismo con una flecha: «9(a − b) = 45 → a − b = 45 ÷ 9» son dos pasos (ARI-14, 9-dic: quitar paréntesis, juntar
+  términos, sacar el 9 y dividir quedaron en cuatro pasos).
 - **Primero el problema, después el procedimiento (Chris, 9-dic).** El primer renglón de un ejemplo es el problema tal
   cual; nada de cuentas antes (en ARI-16 «mcm(4, 6) = 12» iba encima de ¼ + ⅙). Cuando hay dos caminos (multiplicar los
   denominadores y simplificar, o el mcm), van en dos columnas con el mismo problema y el mismo resultado.
 - **Comprobar sale del resultado y lo dice (Chris, 9-dic).** El primer renglón de una comprobación dice qué se comprueba
   y por qué, con el resultado («si da 2, entonces 2 por ⅛ debe dar ¼»); no se rehace el problema por otro camino sin avisar.
+  En el ejemplo paso a paso, el comentario del paso «Comprobar» empieza con «Si…» («Si \(x = 3\), los dos lados deben dar
+  15.»), y el primer paso de Coli en esa cuenta dice lo mismo en voz alta antes de hacer la cuenta. Lo mide `feedback.cjs`
+  (regla «comprobar», rojo).
 - **Una cuenta por renglón.** Dos fórmulas con operación no van seguidas en un renglón separadas por dos puntos o coma
   (GUION D.14). Una lista de datos sueltos («x = 3, y = 3») sí cabe en un renglón.
 - **Un dato y su cuenta, en renglones aparte:** «Con x = 2:» en un renglón y la cuenta abajo, en web y slide (GUION
@@ -128,9 +136,14 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ### Cómo se escribe la matemática
 - **Multiplicar, con paréntesis:** `2(3)(5)`. Sin «·» ni «×» (salvo cuando el signo es el tema de la lección).
-- **Dividir, con fracción** (`\dfrac`). «÷» solo en la división en columna.
+- **Dividir, con fracción** (`\dfrac`). «÷» solo en la división en columna, o donde el signo es el tema (orden de
+  las operaciones, división de fracciones, notación científica). `feedback.cjs` lo avisa en amarillo en el ejemplo paso a
+  paso.
 - **Números:** punto decimal, coma de miles y el menos «−».
 - **Fracciones en los renglones de cuenta, con `\dfrac`,** nunca escritas con «/» en el texto.
+- **En una oración de texto, la fracción va en palabras** («un medio más un tercio») **o como fórmula** (`\tfrac`),
+  nunca «1/2» (9-dic). Las palabras convienen cuando la oración ya lleva otra fórmula (una sola fórmula por oración).
+  Los exponentes (`x^{3/2}`) sí llevan diagonal. Lo mide `feedback.cjs` (regla «fraccion», rojo).
 - **Fracciones apiladas llevan aire entre renglones.** Si falta, la revisión marca rojo (8-dic).
 - **Raíz con índice:** `{}^{3}\!\sqrt{…}` con un solo `\!` (GUION D.5).
 - **El ±:** se escribe `\pm` normal; el motor de slides lo acomoda (GUION D.6).
@@ -248,6 +261,13 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **El feedback de Chris se vuelve regla (Chris, 9-dic).** Cada corrección suya entra a este documento y, si se puede
   medir, a la revisión automática (`pasos.cjs`, `lee-igual.cjs`, `un-paso.cjs`), para no volver a encontrarla en otra
   lección. «Una sola cosa por paso» se mide con `voz-coli/herramientas/un-paso.cjs`.
+- **Una orden para todo el feedback (9-dic):** `node voz-coli/herramientas/feedback.cjs --todo` revisa las 219
+  lecciones contra las correcciones de Chris que se repetían (comprobar, «Aquí», `[serious]`, fracciones con «/», «PAA»
+  y «÷») y corre también `pasos.cjs`, `reglas.cjs`, `solo-lee.cjs`, `lee-igual.cjs` y `un-paso.cjs`. Se corre antes de
+  publicar una tanda y antes de grabar. Una corrección nueva de Chris que se pueda medir entra ahí el mismo día.
+- **Lo que Coli dice está en pantalla (9-dic).** Si una cuenta se quitó de la pantalla (por ejemplo, al quitar las notas
+  «Ver cálculo»), los pasos de Coli que la narraban se quitan o la cuenta vuelve a la fórmula del paso. `reglas.cjs`
+  marca en rojo el «trozo» que Coli resalta y que ya no está en su renglón.
 - **Lee igual, y después comenta (Chris, 8-dic, «tal cual, y después comentario»).** Coli resalta un renglón y PRIMERO
   lo lee palabra por palabra, tal cual está en pantalla; DESPUÉS, solo si aporta, agrega un comentario corto. Los
   números, signos y fórmulas se dicen como se hablan («x²» → «equis al cuadrado», «3 cm» → «tres centímetros»). Nunca
@@ -393,8 +413,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **Lo que Chris corrige en una lección se vuelve regla aquí**, no solo un arreglo en esa lección, y vale para cualquier
   curso nuevo.
 - **Una regla nueva entra con su guarda el mismo día,** y la guarda vieja que la contradiga se apaga en el mismo cambio.
-- **Herramientas de la lección:** `pasos.cjs`, `por-grabar.cjs`, `guiones-bloque.cjs`, `validar.cjs`, `compila-web.cjs`
-  y `compila-slide.cjs` (en `cantu-lessons/voz-coli/herramientas/` y `tools/revision/`).
+- **Herramientas de la lección:** `feedback.cjs --todo` (todas las revisiones juntas), `pasos.cjs`, `por-grabar.cjs`,
+  `guiones-bloque.cjs`, `validar.cjs`, `compila-web.cjs` y `compila-slide.cjs` (en `cantu-lessons/voz-coli/herramientas/` y `tools/revision/`).
 - **Resumen de cada lección** en `voz-coli/resumen/<L>.md`: lo narrado, el texto que se quitó, los pasos agregados, los
   errores comunes y la revisión final.
 - **Esfuerzo según la lección:** en cada área, las 5 más representativas se revisan a fondo; las demás, con una pasada

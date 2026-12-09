@@ -49,6 +49,9 @@ migración), los que tienen `aprobado: false` ni los que tienen `estado_cola: po
 2. Agrega sus trabajos a `cola.json`. Dos trabajos van en paralelo solo si **escriben en archivos distintos**, o en partes
    distintas del mismo archivo que un cierre junta después; si no, uno depende del otro.
 3. Pruébalo sin gastar: `tandas.ps1 -Lote <lote> -Probar` enseña las olas en orden.
+4. Si un trabajo necesita herramientas que las demás sesiones no tienen (por ejemplo `ssh` y `scp` para instalar en
+   Moodle con las reglas de la migración), van en su campo `permisos_extra`; las prohibidas siguen ganando. Lo usa el
+   lote `ux-moodle` (9 dic).
 4. **Esfuerzo:** `"esfuerzo": "high"` por omisión (o menos, si alcanza). `xhigh` o `max` solo para Moodle (servidor,
    base de datos, cursos) y tareas críticas. Lo pidió Chris el 5-dic (17:51 UTC): «no use nada opus max a menos que
    sea crítico (como cuando maneja base de datos en moodle o cosas así)».

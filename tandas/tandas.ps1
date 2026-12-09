@@ -308,7 +308,12 @@ function Arranca($t) {
   $args2 = @('-p', $prompt, '--model', $modelo)
   $esf = 'high'; if ($t.esfuerzo) { $esf = [string]$t.esfuerzo }
   $args2 += @('--effort', $esf)
-  $args2 += @('--permission-mode', 'acceptEdits', '--allowedTools', $permitidas, '--disallowedTools', $prohibidas,
+  # «permisos_extra»: herramientas de más que solo ese trabajo necesita (por ejemplo ssh y scp para instalar en Moodle
+  # con las reglas de la migración). Las prohibidas siguen ganando.
+  $permJob = $permitidas
+  $extra = @(@($t.permisos_extra) | Where-Object { $_ })
+  if ($extra.Count -gt 0) { $permJob = $permitidas + ',' + ($extra -join ',') }
+  $args2 += @('--permission-mode', 'acceptEdits', '--allowedTools', $permJob, '--disallowedTools', $prohibidas,
     '--add-dir', $reg, '--max-budget-usd', $tope.ToString('0.00', $inv), '--output-format', 'json')
   foreach ($x in @($t.dirs_extra)) { if ($x) { $args2 += @('--add-dir', (Join-Path $mc $x)) } }
   if ($sigue -and $e.sesion -and ($e.cuenta -eq $firma)) { $args2 += @('--resume', [string]$e.sesion) }

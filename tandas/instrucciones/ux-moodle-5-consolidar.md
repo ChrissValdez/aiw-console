@@ -24,8 +24,9 @@ Las decisiones que Chris ya tomó no se vuelven a preguntar: las diez de `{{REG1
 `LISTA-5.md` como `arreglo`, con un código propio (`D4-01`, `D4-02`…), en el trabajo que se dice aquí, de lo más
 importante a lo menos y antes que los detalles chicos de las miradas:
 
-1. **Los respaldos fuera del servidor:** no es de este lote (lo hace Chris con su llave de DigitalOcean). Va a «Fuera de
-   este lote».
+1. **Los respaldos fuera del servidor:** no es de este lote. Chris ya tiene los respaldos automáticos de DigitalOcean y
+   se cierra aparte (respaldos diarios y los archivos de Moodle cada noche), sin llave. Va a «Fuera de este lote» en una
+   línea y no se le vuelve a preguntar.
 2. **Quitarle al maestro «Reiniciar curso», respaldar, restaurar y cambiar permisos** (TMA-01 y TMA-06 a de `LISTA-4.md`):
    `k-maestro`, al rol «profesor con edición» de todo el sitio, con un script que anota el valor anterior de cada permiso
    y el comando para regresarlo; al administrador no se le quita nada.

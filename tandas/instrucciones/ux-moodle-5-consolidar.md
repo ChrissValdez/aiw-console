@@ -19,6 +19,35 @@ lo que tiene que decidir.
 Las decisiones que Chris ya tomó no se vuelven a preguntar: las diez de `{{REG1}}/REPORTE-PARA-CHRIS.md` y lo que diga
 `{{REG4}}/REPORTE-FINAL-4.md`.
 
+**Además, Chris aprobó el 10 dic a las 18:03 UTC («sí a todas») las diez decisiones de `{{REG4}}/REPORTE-FINAL-4.md`
+(«Lo que necesita tu decisión»), cada una con la opción que recomendaba el reporte.** Ya no son decisiones: entran a
+`LISTA-5.md` como `arreglo`, con un código propio (`D4-01`, `D4-02`…), en el trabajo que se dice aquí, de lo más
+importante a lo menos y antes que los detalles chicos de las miradas:
+
+1. **Los respaldos fuera del servidor:** no es de este lote (lo hace Chris con su llave de DigitalOcean). Va a «Fuera de
+   este lote».
+2. **Quitarle al maestro «Reiniciar curso», respaldar, restaurar y cambiar permisos** (TMA-01 y TMA-06 a de `LISTA-4.md`):
+   `k-maestro`, al rol «profesor con edición» de todo el sitio, con un script que anota el valor anterior de cada permiso
+   y el comando para regresarlo; al administrador no se le quita nada.
+3. **«Te contestaron un reporte»:** un punto en «Errores que reporté» y un aviso en el Resumen. `k-alumno`.
+4. **«Reportar un error» en cada pregunta de la revisión de un quiz** (no dentro del examen): `k-alumno`, y lo que pida
+   el marcado de la revisión, `k-tema`.
+5. **La palomita verde de la lección leída** también en el Temario y en «Lo que sigue». `k-alumno`.
+6. **El «Progreso» del maestro** cuenta lecciones leídas y quizzes, y sale también en el celular. `k-maestro`.
+7. **El Temario dice «Dominado»** cuando Tu desempeño lo dice, y el Fundamental queda como opcional. `k-alumno`.
+8. **Una lección cuenta «a medias»** solo si el alumno pasó del 10 % o estuvo más de 30 segundos. `k-alumno`.
+9. **El coach sin avance en la semana** dice «a 1 tema por semana, la terminas por el …». `k-alumno`.
+10. **Las siete chicas:** el aviso «Te quedan 5 minutos» en el simulador (`k-tema`); una liga discreta al informe de
+    Moodle en el detalle de cada quiz del panel (`k-maestro`); el ícono de WhatsApp del pie como dibujo propio de 1 KB
+    (`k-tema`; Chris permite esa excepción a «solo Font Awesome»); quitar la liga «Ponerse en contacto con soporte»
+    (`k-tema`); «Pedir mis datos» se queda como está (nada que hacer); la línea de REGLAS del examen sin pie ya está
+    en `migracion` (nada que hacer); y la frase de Coli cuando el servidor no contesta, «No pude contestarte ahorita. Tu
+    pregunta sigue en la caja: intenta en un minuto.», en Coli (`k-tutor`) y en el coach (`k-alumno`).
+
+**Y lo que `REPORTE-FINAL-4.md` dejó abierto** («Se rompió» y «A medias») entra también como `arreglo` de `k-tema`: el
+reloj del examen con el celular acostado (alta), la lección que no carga en el primer segundo y medio, y «Entrar» en
+un celular acostado muy bajito. Lo de «Quedó así» se queda así (Chris aprobó las recomendaciones).
+
 ## Qué haces
 
 1. Lee los siete reportes completos y mira las fotos de lo que sea alta prioridad.

@@ -40,6 +40,11 @@ diferencias, que ganan:
   pasar, y nunca instales desde una rama que no traiga ese cambio (las de `ux-moodle-4` no lo traen).
 - **Solo tu complemento:** {{SOLO}}. Si un punto necesita otro complemento, haz tu parte y anota la otra en «Para
   después» con el porqué.
+- **Lo que Chris ya aprobó es regla, aunque `REGLAS.md` de tu rama todavía no lo diga:** las diez decisiones de
+  `{{REG4}}/REPORTE-FINAL-4.md` con la opción recomendada («sí a todas», 10 dic, 18:03 UTC; los puntos `D4-*` de la
+  lista), el examen sin pie (la pregunta y «Antes de enviar») y el ícono de WhatsApp del pie como dibujo propio. Si tu
+  parte cambia permisos de un rol del sitio, hazlo con un script que anote el valor anterior de cada permiso y el comando
+  para regresarlo, y escríbelos en «Respaldos».
 - **Lo que pide gusto o una decisión nueva no lo tomas:** va a «Para Chris», con dos o tres opciones y la que
   recomiendas. Las diez decisiones que Chris ya aprobó (`{{REG1}}/REPORTE-PARA-CHRIS.md`) no se vuelven a preguntar.
 - **Antes de instalar,** lee por ssh la versión que tiene el sitio de tu complemento: tiene que ser {{BASE_VERSION}} o una

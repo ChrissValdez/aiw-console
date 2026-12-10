@@ -10,6 +10,9 @@ preste ni traspase su cuenta, y los de Coli contra el mal uso. Se suben en cuant
   `RESULTADO: EN CURSO` mientras trabajas, y al final `RESULTADO: LISTO` o `RESULTADO: DETENIDO — <por qué>`. Si ya
   existe, sigue desde donde se quedó (revisa antes en qué estado quedaron tus ramas y el sitio).
 - **Tu carpeta de trabajo:** `{{TRABAJO}}`, fuera de git.
+- **Primero, antes de todo:** si `{{MC}}/_tandas/registro/ux-moodle-6/v-final.md` no existe o su primer renglón no
+  empieza con `RESULTADO: LISTO`, todavía no te toca: no toques git ni el servidor, escribe tu reporte con
+  `RESULTADO: DETENIDO — espera a ux-moodle-6` y termina.
 
 ## Para qué
 
@@ -85,8 +88,9 @@ diferencias, que ganan:
    diga); si ese lote no tocó un complemento, según `REPORTE-FINAL-5.md` (si un remate dijo «nada que rematar», cuenta
    la rama anterior).
 3. **Junta el código.**
-   - **Dashboard,** en tu rama (sale de `{{DESDE}}`): si la rama instalada del dashboard no es `{{DESDE}}`,
-     `git merge --no-edit` de ella; luego `git merge --no-edit origin/migracion`.
+   - **Dashboard,** en tu rama: si la rama instalada del dashboard no está ya en tu rama
+     (`git merge-base --is-ancestor <rama instalada> HEAD` falla), `git merge --no-edit` de ella; luego
+     `git merge --no-edit origin/migracion`.
    - **Tutor,** en `{{TRABAJO}}/tutor`: `git merge --no-edit` de su rama instalada.
    - **Si chocan,** gana lo de las tandas en todo, salvo lo de los candados, que también entra: en `lang/*` quedan las
      cadenas de los dos lados; en `db/install.xml`, las tablas y campos nuevos de los dos lados; en `settings.php`,

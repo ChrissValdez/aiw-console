@@ -5119,6 +5119,64 @@
         "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-FINAL-5.md`, para Chris:** **En corto** (cinco viñetas); **Lo que aportó este ángulo** (lo que la revisión página por página no veía); **Cada persona, antes y después,** una o dos frases cada una, con una foto de antes y una de después (con su ruta); **Lo que quedó arreglado,** por pantalla, una frase por grupo; **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (lo de `REPORTE-PARA-CHRIS-5.md` que siga en pie, a lo mucho diez, cada uno con sus opciones y la que recomiendas); **Para después**; y **Las ramas que hay que fusionar** (cada rama `tanda/ux-moodle-5/*` con código y la versión de cada complemento que quedó instalada).\n2. **Tu reporte:** la tabla de cada punto del remate con su evidencia, y lo que se rompió, si algo.",
         "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba2` (`.clave-prueba2`, en la vista previa de Coli), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)"
       }
+    },
+    {
+      "lote": "candados",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "candados",
+      "rama": "tanda/candados/candados",
+      "relacion": "cadena",
+      "depende_de": [
+        "ux-moodle-5/v-ultima"
+      ],
+      "titulo": "Candados de las cuentas y de Coli: instalar y probar en el sitio",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-5/m-dash",
+      "instrucciones": "instrucciones/candados-instalar.md",
+      "tope_usd": 60,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG5": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "REGISTRO": "{{MC}}/_tandas/registro/candados",
+        "TRABAJO": "{{MC}}/_tandas/registro/candados/candados",
+        "DESDE": "tanda/ux-moodle-5/m-dash",
+        "CUENTAS": "`alumno.candados` (`.clave-candados`, con candados; la crea `cuentas-prueba.php` en el paso 6) y `alumno.prueba2` (`.clave-prueba2`, en la vista previa de Coli)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/candados.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/candados/"
+      }
     }
   ]
 }

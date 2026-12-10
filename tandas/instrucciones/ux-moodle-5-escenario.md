@@ -28,6 +28,18 @@ paralelo; **la tuya es: {{ANGULO}}.**
 cambiando), el guion y la voz de Coli dentro de las lecciones, el banco de preguntas y el diseño de la landing de
 metodocantu.com (Línea D). Si ves algo ahí, una línea en «Visto de paso» basta. Las otras miradas son: {{OTRAS}}.
 
+**Los candados nuevos (Chris los aprobó el 10 dic):** otra tarea está poniendo candados para que un alumno no preste su
+cuenta (una sola sesión a la vez, un aparato registrado con «Pedir cambio de aparato», avisos de actividad sospechosa) y
+controles para Coli (historial, gasto por alumno, una sola pregunta a la vez aunque haya varios chats abiertos). Antes de
+empezar, averigua si ya están instalados: busca su reporte en `moodle/migracion/reportes/` de la rama
+`origin/migracion` y en `{{MC}}/_tandas/registro/`, y lee en el servidor las versiones y los ajustes que diga. Si están,
+tu mirada los toma en cuenta (por ejemplo, qué ve el alumno que regresa en otro aparato, o qué ve la maestra de los
+avisos). **A `e-romper` le toca probarlos:** dos sesiones a la vez con la misma cuenta, un tercer aparato, y varios chats
+de Coli mandando dudas al mismo tiempo (con respuestas contestadas en el navegador). Antes de probar algo que pueda dejar
+la cuenta bloqueada o esperando aprobación, averigua cómo se regresa; si no hay forma de dejarla como estaba, no lo
+pruebes y dilo, porque otros trabajos usan esa cuenta después. Nunca apruebes tú un cambio de aparato. Si no están
+instalados, dilo en una línea y sigue.
+
 ## Lee antes (sin gastar de más: busca con grep antes de abrir lo grande)
 
 1. **Lo que ya se encontró, para no repetirlo:** la revisión completa del 10 dic, `{{REG4}}/LISTA-4.md` (todo lo que

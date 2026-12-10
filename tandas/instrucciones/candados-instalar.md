@@ -3,8 +3,8 @@
 Trabajas solo y nadie te va a contestar: no hagas preguntas. Eres el trabajo `{{ID}}` (Línea A, Dashboard). Tu carpeta
 es un worktree de `{{REPO}}` en la rama `{{RAMA}}`, que sale de `{{DESDE}}`. Hoy es {{HOY}} en la PC (hora de
 Monterrey; el servidor va en UTC; mide la hora con `date`). Chris lo aprobó el 10 dic: los candados para que un alumno no
-preste ni traspase su cuenta, y los de Coli contra el mal uso. Se suben en cuanto termine la segunda revisión de Moodle
-(`ux-moodle-5`).
+preste ni traspase su cuenta, y los de Coli contra el mal uso. Se suben en cuanto terminan la segunda revisión de Moodle
+(`ux-moodle-5`) y las nueve decisiones que Chris aprobó al cerrarla (`ux-moodle-6`).
 
 - **Tu reporte:** `{{REPORTE}}`. Créalo en tus primeros minutos y actualízalo después de cada paso. Su primer renglón es
   `RESULTADO: EN CURSO` mientras trabajas, y al final `RESULTADO: LISTO` o `RESULTADO: DETENIDO — <por qué>`. Si ya
@@ -53,8 +53,9 @@ diferencias, que ganan:
   se editan.
 - **Solo esto:** no arreglas nada más, aunque lo veas. Lo demás va a «Para después». Si un candado falla en el sitio,
   no lo arreglas tú: lo apagas (paso 9) y lo anotas con su evidencia.
-- **Antes de instalar** cada complemento, lee por ssh su versión en el sitio: tiene que ser la que dejó `ux-moodle-5`
-  (la dice `{{REG5}}/REPORTE-FINAL-5.md`, en «Las ramas que hay que fusionar») o una tuya de este trabajo. Si es otra,
+- **Antes de instalar** cada complemento, lee por ssh su versión en el sitio: tiene que ser la que dejó `ux-moodle-6`
+  (la dice `{{REG6}}/REPORTE-FINAL-6.md`, en «Las ramas que hay que fusionar»; lo que ese lote no tocó, como lo dejó
+  `ux-moodle-5` en `{{REG5}}/REPORTE-FINAL-5.md`) o una tuya de este trabajo. Si es otra,
   alguien más instaló en medio: no instales, escribe `RESULTADO: DETENIDO — el sitio tiene otra versión de
   <complemento>` y termina.
 - **Instala una vez el dashboard y una vez el tutor** (el tema no cambia: no lo instales), cada uno con su versión
@@ -75,13 +76,14 @@ diferencias, que ganan:
 
 ## Cómo trabajas
 
-1. **Lee** `{{REGLAS}}`, `{{REG5}}/REPORTE-FINAL-5.md` y los PR #464 del dashboard y #8 del tutor (con `git log` /
+1. **Lee** `{{REGLAS}}`, `{{REG6}}/REPORTE-FINAL-6.md`, `{{REG5}}/REPORTE-FINAL-5.md` y los PR #464 del dashboard y #8 del tutor (con `git log` /
    `git show` de `origin/migracion` de cada repo). Del dashboard, lee el principio de
    `moodle/metodocantu_dashboard/classes/local/cuentas.php`, `aparatos.php`, `entradas.php` y `sospechas.php`; del
    tutor, `classes/uso.php`.
-2. **Qué está instalado:** por ssh, la versión de cada complemento y de qué rama salió según `REPORTE-FINAL-5.md` (la
-   del dashboard, `m-dash` o la que diga; la del tutor, `m-tutor` o `k-tutor`; si un remate dijo «nada que rematar»,
-   cuenta la rama anterior).
+2. **Qué está instalado:** por ssh, la versión de cada complemento y de qué rama salió según `REPORTE-FINAL-6.md` (la
+   del dashboard, `tanda/ux-moodle-6/d-maestro` o la que diga; la del tutor, `tanda/ux-moodle-6/d-tutor` o la que
+   diga); si ese lote no tocó un complemento, según `REPORTE-FINAL-5.md` (si un remate dijo «nada que rematar», cuenta
+   la rama anterior).
 3. **Junta el código.**
    - **Dashboard,** en tu rama (sale de `{{DESDE}}`): si la rama instalada del dashboard no es `{{DESDE}}`,
      `git merge --no-edit` de ella; luego `git merge --no-edit origin/migracion`.

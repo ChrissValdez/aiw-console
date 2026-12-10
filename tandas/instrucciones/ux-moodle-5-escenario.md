@@ -37,9 +37,10 @@ metodocantu.com (Línea D). Si ves algo ahí, una línea en «Visto de paso» ba
    para una persona concreta, o que sigue pasando), y entonces lo citas con su código.
 2. `moodle/migracion/REGLAS.md` de tu carpeta: las secciones 1 y 3 (qué es el producto, cómo se construye, Coli igual en
    todas las pantallas, tú, celular), 4 (lo que nunca se hace) y 7 (fotos y pruebas).
-3. **Dónde está el código de hoy:** las tandas instalan desde sus ramas, que todavía no están en `main`. El dashboard de
-   hoy es tu carpeta (sale de `tanda/ux-moodle-4/h-dash`); el tema de hoy está en la rama `tanda/ux-moodle-4/h-tema` y
-   el tutor en la rama `tanda/ux-moodle-4/h-tutor` de `{{MC}}/metodo-cantu-tutor`. Léelos con `git show <rama>:<ruta>`
+3. **Dónde está el código de hoy:** las tandas instalan desde sus ramas, que todavía no están en `main`. El dashboard y
+   el tema de hoy son tu carpeta (sale de `tanda/ux-moodle-5/sin-paa`, que junta lo que instaló la revisión completa con
+   el cambio sin «PAA»); el tutor está en la rama `tanda/ux-moodle-5/sin-paa-tutor` de `{{MC}}/metodo-cantu-tutor`.
+   **Desde el 10 dic el sitio nunca le dice «PAA» al alumno** (para él es «el examen»): si lo ves, es un hallazgo. Léelos con `git show <rama>:<ruta>`
    o `git grep <texto> <rama>`, sin cambiar de rama ninguna carpeta.
 4. **Las herramientas que ya existen:** `moodle/revision-ux/`, `moodle/pruebas/pruebas.mjs`,
    `moodle/migracion/herramientas/` (sobre todo `cuenta-intacta.php`) y los scripts que dejaron los trabajos de las tandas

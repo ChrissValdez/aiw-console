@@ -17,6 +17,8 @@ rama `{{RAMA}}`. Hoy es {{HOY}} en la PC (hora de Monterrey; el servidor va en U
   `{{REG2}}/d-pantallas.md`, con la verificación `{{REG3}}/v-final.md`.
 - **La revisión completa (`ux-moodle-4`, 10 dic):** diez recorridos página por página, la lista `{{REG4}}/LISTA-4.md`, los
   arreglos y remates, y el reporte final `{{REG4}}/REPORTE-FINAL-4.md`.
+- **Sin «PAA» (`ux-moodle-5/sin-paa`, 10 dic):** el sitio dejó de decirle «PAA» al alumno (`{{REG5}}/sin-paa.md`); si una
+  página del alumno lo dice, es un hallazgo.
 - **Esta segunda revisión (`ux-moodle-5`, 10 dic):** siete miradas por personas y escenarios (`{{REG5}}/e-*.md`), la
   lista `{{REG5}}/LISTA-5.md` con el reporte `{{REG5}}/REPORTE-PARA-CHRIS-5.md`, y los arreglos `{{REG5}}/k-*.md`{{MAS}}.
 

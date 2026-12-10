@@ -10,10 +10,9 @@ UTC; mide la hora con `date`).
   existe, sigue desde donde se quedó (revisa antes en qué estado quedaron tu rama y el servidor).
 - **Tu carpeta de trabajo:** `{{TRABAJO}}` (fotos de trabajo, medidas, scripts sueltos), fuera de git.
 - **Tu parte de la lista:** {{LISTA}} Cada punto trae su evidencia (con la ruta de su foto) y de dónde viene.
-- **Dónde está el código de hoy:** las tandas instalan desde sus ramas, que todavía no están en `main`. El tema de hoy
-  está en `tanda/ux-moodle-4/h-tema` (o en `tanda/ux-moodle-5/k-tema`, si ya existe), el dashboard en
-  `tanda/ux-moodle-4/h-dash` (o `tanda/ux-moodle-5/k-maestro`) y el tutor en `tanda/ux-moodle-4/h-tutor` (o
-  `tanda/ux-moodle-5/k-tutor`) de `{{MC}}/metodo-cantu-tutor`. Tu rama ya sale de la de tu complemento; las otras
+- **Dónde está el código de hoy:** las tandas instalan desde sus ramas, que todavía no están en `main`. El tema y el
+  dashboard de hoy están en `tanda/ux-moodle-5/sin-paa` (o en `tanda/ux-moodle-5/k-tema` y `tanda/ux-moodle-5/k-maestro`,
+  si ya existen) y el tutor en `tanda/ux-moodle-5/sin-paa-tutor` (o `tanda/ux-moodle-5/k-tutor`) de `{{MC}}/metodo-cantu-tutor`. Tu rama ya sale de la de tu complemento; las otras
   léelas con `git show <rama>:<ruta>`, sin cambiar de rama ninguna carpeta.
 
 ## Para qué
@@ -36,6 +35,9 @@ diferencias, que ganan:
 - **Git:** commits chicos, en español, con `git add` por nombre de archivo. Solo `git push -u origin {{RAMA}}`; nunca a
   `main` ni a `migracion`, nunca `--force`, `reset --hard`, `clean` ni `rebase`. Las hojas `etapa-N.md`, `LEEME.md`,
   `REGLAS.md`, `reportes/pendientes.md` y `correr.ps1` no se editan: lo que quieras dejar va a tu reporte.
+- **Sin «PAA» frente al alumno:** desde el 10 dic el sitio nunca le dice «PAA» al alumno (para él es «el examen»;
+  `aiw-console/context/metodo-cantu/REGLAS.md` §10). Antes de instalar, `node moodle/pruebas/sin-paa.mjs` tiene que
+  pasar, y nunca instales desde una rama que no traiga ese cambio (las de `ux-moodle-4` no lo traen).
 - **Solo tu complemento:** {{SOLO}}. Si un punto necesita otro complemento, haz tu parte y anota la otra en «Para
   después» con el porqué.
 - **Lo que pide gusto o una decisión nueva no lo tomas:** va a «Para Chris», con dos o tres opciones y la que

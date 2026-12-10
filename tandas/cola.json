@@ -4036,15 +4036,73 @@
       "atencion": "SEMI_ATTENDED",
       "modelo": "opus",
       "esfuerzo": "xhigh",
-      "id": "e-va-bien",
-      "rama": "tanda/ux-moodle-5/e-va-bien",
-      "relacion": "paralelo",
+      "id": "sin-paa",
+      "rama": "tanda/ux-moodle-5/sin-paa",
+      "relacion": "cadena",
       "depende_de": [
         "ux-moodle-4/v-ultima"
       ],
-      "titulo": "Segunda revisión de Moodle: Ana, la alumna que va bien",
+      "titulo": "Sin «PAA» en Moodle: instalar el cambio y cambiar el curso",
       "repo": "metodo-cantu-dashboard",
       "desde": "tanda/ux-moodle-4/h-dash",
+      "instrucciones": "instrucciones/sin-paa-instalar.md",
+      "tope_usd": 60,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG4": "{{MC}}/_tandas/registro/ux-moodle-4",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-5/sin-paa",
+        "DESDE": "tanda/ux-moodle-4/h-dash",
+        "CUENTAS": "`alumno.prueba2` (`.clave-prueba2`, en la vista previa de Coli)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/sin-paa.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/sin-paa/"
+      }
+    },
+    {
+      "lote": "ux-moodle-5",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "e-va-bien",
+      "rama": "tanda/ux-moodle-5/e-va-bien",
+      "relacion": "cadena",
+      "depende_de": [
+        "sin-paa"
+      ],
+      "titulo": "Segunda revisión de Moodle: Ana, la alumna que va bien",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4089,13 +4147,13 @@
       "esfuerzo": "xhigh",
       "id": "e-se-atora",
       "rama": "tanda/ux-moodle-5/e-se-atora",
-      "relacion": "paralelo",
+      "relacion": "cadena",
       "depende_de": [
-        "ux-moodle-4/v-ultima"
+        "sin-paa"
       ],
       "titulo": "Segunda revisión de Moodle: Beto, el alumno que se atora",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4140,13 +4198,13 @@
       "esfuerzo": "xhigh",
       "id": "e-regresa",
       "rama": "tanda/ux-moodle-5/e-regresa",
-      "relacion": "paralelo",
+      "relacion": "cadena",
       "depende_de": [
-        "ux-moodle-4/v-ultima"
+        "sin-paa"
       ],
       "titulo": "Segunda revisión de Moodle: Carla, la alumna que abandona y regresa",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4191,13 +4249,13 @@
       "esfuerzo": "xhigh",
       "id": "e-celular",
       "rama": "tanda/ux-moodle-5/e-celular",
-      "relacion": "paralelo",
+      "relacion": "cadena",
       "depende_de": [
-        "ux-moodle-4/v-ultima"
+        "sin-paa"
       ],
       "titulo": "Segunda revisión de Moodle: Dani, que solo tiene un celular sencillo y datos caros",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4242,13 +4300,13 @@
       "esfuerzo": "xhigh",
       "id": "e-maestro-grupo",
       "rama": "tanda/ux-moodle-5/e-maestro-grupo",
-      "relacion": "paralelo",
+      "relacion": "cadena",
       "depende_de": [
-        "ux-moodle-4/v-ultima"
+        "sin-paa"
       ],
       "titulo": "Segunda revisión de Moodle: la maestra que sigue a su grupo semana a semana",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4293,13 +4351,13 @@
       "esfuerzo": "xhigh",
       "id": "e-aprendizaje",
       "rama": "tanda/ux-moodle-5/e-aprendizaje",
-      "relacion": "paralelo",
+      "relacion": "cadena",
       "depende_de": [
-        "ux-moodle-4/v-ultima"
+        "sin-paa"
       ],
       "titulo": "Segunda revisión de Moodle: una experta en aprendizaje que revisa si el sitio de verdad ayuda a estudiar",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4350,7 +4408,7 @@
       ],
       "titulo": "Segunda revisión de Moodle: intentar romperlo",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-escenario.md",
       "tope_usd": 80,
       "permisos_extra": [
@@ -4407,7 +4465,7 @@
       ],
       "titulo": "Segunda revisión de Moodle: juntar las siete miradas en una lista",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-consolidar.md",
       "tope_usd": 50,
       "permisos_extra": [
@@ -4449,7 +4507,7 @@
       ],
       "titulo": "Segunda revisión de Moodle: arreglos del tema",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-tema",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-arreglo.md",
       "tope_usd": 150,
       "permisos_extra": [
@@ -4490,11 +4548,11 @@
         "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-5",
         "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-5/k-tema",
         "QUE": "el tema: el aspecto, las páginas de Moodle vestidas con el tema, el quiz por fuera, la barra, el menú y el pie",
-        "DESDE": "tanda/ux-moodle-4/h-tema",
+        "DESDE": "tanda/ux-moodle-5/sin-paa",
         "LISTA": "la sección `k-tema` de `{{MC}}/_tandas/registro/ux-moodle-5/LISTA-5.md`, que armó `consolidar` con lo que encontraron las siete miradas (`{{MC}}/_tandas/registro/ux-moodle-5/e-*.md`); lee también `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-PARA-CHRIS-5.md`. Lo que solo se ve con datos simulados, míralo pintado en memoria como lo hizo su mirada (sus scripts están en `{{MC}}/_tandas/registro/ux-moodle-5/<mirada>/` y en el servidor en `/root/migracion/ux5-<mirada>/`), siempre dentro de una transacción que se deshace; nunca guardes datos simulados.",
         "SOLO": "el tema (`theme_metodocantu`) y las cadenas del núcleo de `moodle/migracion/servidor/idioma/`; nunca el dashboard ni el tutor",
         "INSTALA": "tema",
-        "BASE_VERSION": "la versión del tema que dice `{{MC}}/_tandas/registro/ux-moodle-4/REPORTE-FINAL-4.md` (en «Las ramas que hay que fusionar»), que es la que dejó la rama `tanda/ux-moodle-4/h-tema` o la anterior si esa no instaló",
+        "BASE_VERSION": "la versión del tema que dejó `sin-paa` (la dice su reporte, `{{MC}}/_tandas/registro/ux-moodle-5/sin-paa.md`)",
         "CUENTAS": "`alumno.prueba3` (`.clave-prueba3`) y `admin.piloto` (`.clave-admin-piloto`, maestro y gestor del curso)",
         "REGLAS": "moodle/migracion/REGLAS.md",
         "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-5-k-tema.md",
@@ -4516,7 +4574,7 @@
       ],
       "titulo": "Segunda revisión de Moodle: arreglos de lo del alumno en el dashboard",
       "repo": "metodo-cantu-dashboard",
-      "desde": "tanda/ux-moodle-4/h-dash",
+      "desde": "tanda/ux-moodle-5/sin-paa",
       "instrucciones": "instrucciones/ux-moodle-5-arreglo.md",
       "tope_usd": 150,
       "permisos_extra": [
@@ -4557,11 +4615,11 @@
         "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-5",
         "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-5/k-alumno",
         "QUE": "lo del alumno en el dashboard: el Resumen, la ruta, el Temario, Tu desempeño, el coach y sus datos",
-        "DESDE": "tanda/ux-moodle-4/h-dash",
+        "DESDE": "tanda/ux-moodle-5/sin-paa",
         "LISTA": "la sección `k-alumno` de `{{MC}}/_tandas/registro/ux-moodle-5/LISTA-5.md`, que armó `consolidar` con lo que encontraron las siete miradas (`{{MC}}/_tandas/registro/ux-moodle-5/e-*.md`); lee también `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-PARA-CHRIS-5.md`. Lo que solo se ve con datos simulados, míralo pintado en memoria como lo hizo su mirada (sus scripts están en `{{MC}}/_tandas/registro/ux-moodle-5/<mirada>/` y en el servidor en `/root/migracion/ux5-<mirada>/`), siempre dentro de una transacción que se deshace; nunca guardes datos simulados.",
         "SOLO": "el dashboard (`local_metodocantu_dashboard`); lo que se vea en el tema o en Coli va a «Para después»",
         "INSTALA": "dashboard",
-        "BASE_VERSION": "la versión del dashboard que dice `{{MC}}/_tandas/registro/ux-moodle-4/REPORTE-FINAL-4.md` (en «Las ramas que hay que fusionar»), que es la que dejó la rama `tanda/ux-moodle-4/h-dash` o la anterior si esa no instaló",
+        "BASE_VERSION": "la versión del dashboard que dejó `sin-paa` (la dice su reporte, `{{MC}}/_tandas/registro/ux-moodle-5/sin-paa.md`)",
         "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`) y `alumno.piloto` (`.clave-piloto`)",
         "REGLAS": "moodle/migracion/REGLAS.md",
         "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-5-k-alumno.md",
@@ -4583,7 +4641,7 @@
       ],
       "titulo": "Segunda revisión de Moodle: arreglos de la pantalla de Coli",
       "repo": "metodo-cantu-tutor",
-      "desde": "tanda/ux-moodle-4/h-tutor",
+      "desde": "tanda/ux-moodle-5/sin-paa-tutor",
       "instrucciones": "instrucciones/ux-moodle-5-arreglo.md",
       "tope_usd": 120,
       "permisos_extra": [
@@ -4624,11 +4682,11 @@
         "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-5",
         "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-5/k-tutor",
         "QUE": "la pantalla de Coli: el botón, el panel y el chat",
-        "DESDE": "tanda/ux-moodle-4/h-tutor",
+        "DESDE": "tanda/ux-moodle-5/sin-paa-tutor",
         "LISTA": "la sección `k-tutor` de `{{MC}}/_tandas/registro/ux-moodle-5/LISTA-5.md`, que armó `consolidar` con lo que encontraron las siete miradas (`{{MC}}/_tandas/registro/ux-moodle-5/e-*.md`); lee también `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-PARA-CHRIS-5.md`. Lo que solo se ve con datos simulados, míralo pintado en memoria como lo hizo su mirada (sus scripts están en `{{MC}}/_tandas/registro/ux-moodle-5/<mirada>/` y en el servidor en `/root/migracion/ux5-<mirada>/`), siempre dentro de una transacción que se deshace; nunca guardes datos simulados.",
         "SOLO": "el tutor; nunca su guion, su voz ni lo que Coli hace dentro de la lección (otro hilo lo está cambiando), ni el dashboard ni el tema",
         "INSTALA": "tutor",
-        "BASE_VERSION": "la versión del tutor que dice `{{MC}}/_tandas/registro/ux-moodle-4/REPORTE-FINAL-4.md` (en «Las ramas que hay que fusionar»), que es la que dejó la rama `tanda/ux-moodle-4/h-tutor` o la anterior si esa no instaló",
+        "BASE_VERSION": "la versión del tutor que dejó `sin-paa` (la dice su reporte, `{{MC}}/_tandas/registro/ux-moodle-5/sin-paa.md`)",
         "CUENTAS": "`alumno.prueba2` (`.clave-prueba2`, en la vista previa de Coli)",
         "REGLAS": "{{MC}}/metodo-cantu-dashboard/moodle/migracion/REGLAS.md",
         "COPIA_REPORTE": "reportes/ux-moodle-5-k-tutor.md",

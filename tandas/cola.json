@@ -2836,7 +2836,108 @@
         "MC": "{{MC}}",
         "REG1": "{{MC}}/_tandas/registro/ux-moodle",
         "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-2",
-        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-2/v-final"
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-2/v-final",
+        "REPORTES_D": "`{{MC}}/_tandas/registro/ux-moodle-2/d-datos.md`, `{{MC}}/_tandas/registro/ux-moodle-2/d-tema.md`, `{{MC}}/_tandas/registro/ux-moodle-2/d-tutor.md` y `{{MC}}/_tandas/registro/ux-moodle-2/d-pantallas.md`"
+      }
+    },
+    {
+      "lote": "ux-moodle-3",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "d-tema",
+      "rama": "tanda/ux-moodle-2/d-tema",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Decisiones de Chris en Moodle: la pantalla del examen, «Privacidad», el Resumen en el celular, la esquina de Coli y la letra chica",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle/f-tema",
+      "instrucciones": "instrucciones/ux-moodle-2-decisiones.md",
+      "tope_usd": 200,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "respaldos-moodle",
+        "moodle-503"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG1": "{{MC}}/_tandas/registro/ux-moodle",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-2",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-3/d-tema",
+        "QUE": "la pantalla del examen, «Privacidad», el Resumen en el celular, la esquina de Coli y la letra chica",
+        "DESDE": "tanda/ux-moodle/f-tema",
+        "DECISIONES": "- **D-05 · La pantalla del examen:** sin pie dentro del intento ni en su confirmación (`body.mc-quiz-intento` y `body.mc-quiz-chequeo`), y en la compu el reloj del simulador se queda fijo arriba al bajar (`.mc-enfoque__reloj` sticky; hoy `scss/paginas/_quiz.scss:245-256` le quita lo fijo). REGLAS §3 pone el pie en todas las páginas: esta es la excepción que Chris aprobó; anótala en tu reporte para que la regla se actualice.\n- **D-07 · El botón principal del Resumen a la vista en el celular:** en la tarjeta angosta (celular y tableta de 1024), las 5 áreas en una fila de círculos de 44 px con el nombre solo en la de ahora (`scss/paginas/_resumen.scss:1196-1198`). Si hace falta cambiar el marcado del dashboard, no lo hagas: resuélvelo con estilo o anótalo en «Para después».\n- **D-08 · «Privacidad» ya no abre la página técnica vacía:** quita la liga del pie con el ajuste `tool_dataprivacy | showdataretentionsummary` = 0, puesto con `/root/migracion/ajustes.php` y su valor anterior anotado (el tema ya lo respeta, `classes/marco.php:467-472`). El aviso de privacidad propio espera el texto de Chris.\n- **D-09 · La esquina de Coli:** que el Temario, Tu desempeño y «Lo que sigue» le aparten su esquina a Coli cerrado al cargar (la opción a de la etapa 69: `moodle/migracion/reportes/etapa-69.md:303-328`), sin brincar. El mismo Coli cerrado en la tableta lo hace `d-tutor`.\n- **D-10.1 · «‹ Volver al curso»** arriba de Preferencias y Calificaciones (y de Tu perfil y Contraseña, si es el mismo lugar), al Resumen del último curso (`classes/cuenta.php:42` y `:46`).\n- **D-10.10 · La letra chica de lo del alumno a 12 px:** lo que hoy mide 11 px o menos (`.mc-paso__n`, `.mc-cajon__c`, «Después en tu ruta», las fechas de la gráfica, las etiquetas del quiz). Las etiquetas del maestro se quedan como están (son del prototipo).",
+        "PENDIENTES": "lo que `f-tema` dejó sin hacer de su parte de `LISTA.md` (su reporte, `{{MC}}/_tandas/registro/ux-moodle/f-tema.md`, lo dice), de lo más alto a lo más bajo.",
+        "SOLO": "el tema (`theme_metodocantu`), las cadenas del núcleo de `moodle/migracion/servidor/idioma/` y el ajuste de D-08; nunca el dashboard ni el tutor",
+        "INSTALA": "tema",
+        "BASE_VERSION": "la versión del tema que dejó `f-tema` (la dice su reporte, `{{MC}}/_tandas/registro/ux-moodle/f-tema.md`)",
+        "CUENTAS": "`alumno.prueba3` (`.clave-prueba3`) y `admin.piloto` (`.clave-admin-piloto`, maestro y gestor del curso)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-2-d-tema.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-2-d-tema/"
+      },
+      "nota": "Repite d-tema de ux-moodle-2, que no arrancó porque se llenó el disco C (9 dic, 22:40). Misma rama."
+    },
+    {
+      "lote": "ux-moodle-3",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "v-final",
+      "rama": "tanda/ux-moodle-3/v-final",
+      "relacion": "cadena",
+      "depende_de": [
+        "d-tema",
+        "ux-moodle-2/d-datos",
+        "ux-moodle-2/d-tutor",
+        "ux-moodle-2/d-pantallas"
+      ],
+      "titulo": "Verificación final de las dos tandas de UI/UX en Moodle y el reporte final para Chris",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/ux-moodle-2-verificar.md",
+      "tope_usd": 100,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG1": "{{MC}}/_tandas/registro/ux-moodle",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-3",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-3/v-final",
+        "REPORTES_D": "`{{MC}}/_tandas/registro/ux-moodle-2/d-datos.md`, `{{MC}}/_tandas/registro/ux-moodle-3/d-tema.md`, `{{MC}}/_tandas/registro/ux-moodle-2/d-tutor.md` y `{{MC}}/_tandas/registro/ux-moodle-2/d-pantallas.md`"
       }
     }
   ]

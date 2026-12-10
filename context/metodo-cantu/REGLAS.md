@@ -403,13 +403,21 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ## 10. Lo que ve el alumno
 
-- **Nunca «PAA» frente al alumno (Chris, 8-dic).** Se dice «examen de admisión» o «el examen de admisión del Tec y la
-  UDEM». Vale para lecciones, guiones de Coli, quizzes, Moodle, el diagnóstico y la landing. Los nombres internos
-  (carpetas, categorías de administrador, el campo `course` de un borrador) pueden seguir diciendo PAA.
+- **Nunca «PAA» frente al alumno (Chris, 8-dic y 10-dic).** Los alumnos no saben qué es el PAA: saben que es «el examen»
+  de admisión de su universidad (UDEM o Tec, y después quizá otras). Se dice «así viene en el examen», nunca «así viene
+  en el PAA»; o «el examen de admisión del Tec y la UDEM». Vale para lecciones de mate y de español, guiones y voz de
+  Coli, quizzes, Moodle, el diagnóstico y la landing. Los nombres internos (carpetas, categorías de administrador, el
+  nombre corto y el número de ID del curso, el campo `course` de un borrador) pueden seguir diciendo PAA.
+- **El nivel medio del quiz es «Nivel examen»** (antes «Nivel PAA»): Fundamental, Nivel examen y Reto (10-dic).
+- **Guardas (10-dic):** en `cantu-lessons`, `tools/revision/notas-cortas.mjs` y `voz-coli/herramientas/pasos.cjs`; en
+  `metodo-cantu-dashboard`, `prototipo/p28-comun/herramientas/sin-paa.mjs` (el prototipo), `moodle/pruebas/sin-paa.mjs`
+  (Moodle, el curso y el tutor) y `moodle/pruebas/pruebas.mjs`, que falla si una página del alumno en el sitio dice «PAA».
+  El curso instalado se cambia en su lugar con `moodle/migracion/servidor/sin-paa.sh`.
 - **Los guiones de mate no dicen «PAA» ni «sin calculadora»,** para que las grabaciones sirvan también en el curso de
   admisión UANL.
 - **Sin palabras del sistema:** ni ids, ni «bloque», ni nombres de archivos.
-- **El nombre del curso** que ve el alumno es «Curso para Examen de admisión» (decisión de Chris).
+- **El nombre del curso** que ve el alumno es «Curso para el examen de admisión UDEM y Tec» (el de PIEZAS-28, versión 49,
+  sin el «(PAA)» que llevó hasta el 10-dic; antes, PIEZAS-9 decía «Curso para Examen de admisión»).
 
 ---
 
@@ -444,8 +452,10 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
    pero lo hará cuando la web lleve partes.
    **Recomendación:** que mande la G.4 también en las partes (comentario solo si hace falta), porque Chris pidió quitar
    el ruido visual de las descripciones (3-dic) y así hay una sola regla.
-2. **«PAA» donde hoy sí lo ve el alumno.** La regla es clara (sección 10), pero hay lugares que la incumplen y cambiarlos
-   toca nombres en Moodle:
+2. **«PAA» donde hoy sí lo ve el alumno.** *Resuelto el 10-dic:* Chris pidió «el examen» en todo lo que ve el alumno
+   (sección 10). Las lecciones se limpian en sus líneas; Moodle, Coli y el prototipo, en la Línea A («Nivel examen»; el
+   curso instalado con `sin-paa.sh`). **Solo queda la descripción para Google**, que se dejó con PAA mientras Chris decide.
+   Lo de antes:
    - los quizzes «Quiz de … · Nivel PAA» y la descripción del curso en Moodle, que dice «(PAA)»
      (`metodo-cantu-dashboard/curso-paa/mapa.json`), y el «Examen Simulador PAA» del banco;
    - las lecciones de español, que dicen «como en el PAA» o «el PAA real» (unos 27 archivos en `cantu-espanol`);

@@ -15,7 +15,7 @@ En dos tandas se recorrió Moodle como alumno y como maestro y se arregló lo en
 - **Tanda 1 (`ux-moodle`):** recorridos en `{{REG1}}/a-*.md`, la lista en `{{REG1}}/LISTA.md`, los arreglos en
   `{{REG1}}/f-*.md` y su verificación en `{{REG1}}/verificar.md`.
 - **Tanda 2 (`ux-moodle-2`):** las diez decisiones que Chris aprobó (`{{REG1}}/REPORTE-PARA-CHRIS.md`), hechas por
-  {{DEPS_REPORTES}}.
+  {{REPORTES_D}}.
 
 Tú compruebas, con ojos frescos, que todo lo que dicen que quedó se ve y funciona en el sitio, y que nada se rompió.
 Tu reporte es el que Chris va a leer para cerrar el recorrido.

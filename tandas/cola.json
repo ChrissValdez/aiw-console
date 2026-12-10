@@ -4090,6 +4090,56 @@
     {
       "lote": "ux-moodle-5",
       "tipo": "claude",
+      "linea": "E",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "banco-85",
+      "rama": "tanda/ux-moodle-5/banco-85",
+      "relacion": "cadena",
+      "depende_de": [
+        "sin-paa"
+      ],
+      "titulo": "Etapa 85: las 405 preguntas nuevas y 3 corregidas al banco de Matemáticas, sin rehacer el curso",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/etapa-85-banco.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(md5sum *)",
+        "Bash(sha256sum *)",
+        "Bash(php *)",
+        "Bash(sort *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "cantu-quizzes-latex",
+        "cantu-lessons",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-5/banco-85",
+        "CUENTAS": "`alumno.piloto` (`.clave-piloto`), solo para el intento de mentiras dentro de una transacción que se deshace",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/etapa-85.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/etapa-85/"
+      }
+    },
+    {
+      "lote": "ux-moodle-5",
+      "tipo": "claude",
       "linea": "A",
       "atencion": "SEMI_ATTENDED",
       "modelo": "opus",
@@ -4098,7 +4148,8 @@
       "rama": "tanda/ux-moodle-5/e-va-bien",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: Ana, la alumna que va bien",
       "repo": "metodo-cantu-dashboard",
@@ -4149,7 +4200,8 @@
       "rama": "tanda/ux-moodle-5/e-se-atora",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: Beto, el alumno que se atora",
       "repo": "metodo-cantu-dashboard",
@@ -4200,7 +4252,8 @@
       "rama": "tanda/ux-moodle-5/e-regresa",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: Carla, la alumna que abandona y regresa",
       "repo": "metodo-cantu-dashboard",
@@ -4251,7 +4304,8 @@
       "rama": "tanda/ux-moodle-5/e-celular",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: Dani, que solo tiene un celular sencillo y datos caros",
       "repo": "metodo-cantu-dashboard",
@@ -4302,7 +4356,8 @@
       "rama": "tanda/ux-moodle-5/e-maestro-grupo",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: la maestra que sigue a su grupo semana a semana",
       "repo": "metodo-cantu-dashboard",
@@ -4353,7 +4408,8 @@
       "rama": "tanda/ux-moodle-5/e-aprendizaje",
       "relacion": "cadena",
       "depende_de": [
-        "sin-paa"
+        "sin-paa",
+        "banco-85"
       ],
       "titulo": "Segunda revisión de Moodle: una experta en aprendizaje que revisa si el sitio de verdad ayuda a estudiar",
       "repo": "metodo-cantu-dashboard",

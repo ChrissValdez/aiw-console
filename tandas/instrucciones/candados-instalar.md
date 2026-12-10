@@ -98,6 +98,12 @@ diferencias, que ganan:
 4. **Antes de instalar:** `php -l` de cada PHP que cambió en la fusión; que `lang/en` y `lang/es_mx` del dashboard
    tengan las mismas llaves (un `php -r` que cargue los dos `$string` y compare); y que
    `node moodle/pruebas/sin-paa.mjs --tutor={{TRABAJO}}/tutor` siga pasando (que la fusión no regrese el «PAA»).
+   **La copia de Chris (obligatoria):** Chris pidió sacar él una copia manual del servidor justo antes de instalar los
+   candados. Antes del paso 5, mira si existe `{{MC}}/_tandas/registro/candados/COPIA-LISTA.txt` (lo escribe la tarea
+   de Moodle cuando Chris avisa que ya hizo la copia). **Si no existe, no instales nada:** haz commit y sube tus dos
+   ramas con lo que llevas, anota en tu reporte que los pasos 1 a 4 quedaron hechos y en qué commit, y termina con
+   `RESULTADO: DETENIDO — espera la copia manual de Chris`. Cuando te vuelvan a lanzar, sigue desde aquí: comprueba que
+   tus ramas siguen igual, que el sitio tiene las mismas versiones que en el paso 2 y que ya existe ese archivo.
 5. **Instala** el dashboard y luego el tutor (reglas de arriba) y comprueba la versión de cada uno. Luego, como
    `www-data` desde `/`, `php /var/www/moodle/admin/cli/check_database_schema.php`: no puede salir nada de
    `metodocantu` (si sale algo de otro complemento, anótalo y sigue). Comprueba por consulta de solo lectura que

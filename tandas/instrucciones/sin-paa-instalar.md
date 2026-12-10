@@ -32,8 +32,9 @@ Chris, 10 dic: «los alumnos no saben qué es el PAA, saben que es el examen de 
 Eres como una etapa de la migración: **lee completo `{{REGLAS}}` y síguelo** (secciones 1, 3, 4, 5, 7 y 8), con estas
 diferencias, que ganan:
 
-- **Tus repos son tus carpetas:** este worktree y uno del tutor que creas tú en `{{TRABAJO}}/tutor` con
-  `git -C {{MC}}/metodo-cantu-tutor worktree add`. Nunca edites la carpeta de siempre de un repo ni cambies su rama.
+- **Tus repos son tus carpetas:** este worktree y el del tutor, que ya está listo en `{{TRABAJO}}/tutor`, en la rama
+  `{{RAMA}}-tutor`, que sale de `origin/migracion` del tutor (el lanzador no deja usar `git worktree`: no crees otro).
+  Nunca edites la carpeta de siempre de un repo ni cambies su rama.
 - **Git:** commits chicos, en español, con `git add` por nombre de archivo. Solo `git push -u origin {{RAMA}}` y
   `git push -u origin {{RAMA}}-tutor` (el del tutor); nunca a `main` ni a `migracion`, nunca `--force`, `reset --hard`,
   `clean` ni `rebase`. Las hojas `etapa-N.md`, `LEEME.md` de la migración, `REGLAS.md`, `reportes/pendientes.md` y
@@ -64,8 +65,8 @@ diferencias, que ganan:
    misma) y luego `git merge --no-edit origin/migracion`. Si chocan, gana lo de las tandas en todo, salvo los renglones
    del PR #458 (`lang/*/local_metodocantu_dashboard.php` `nivel_paa`, `vueltas.php` «quiz Nivel examen o Reto»,
    `theme_metodocantu/diagnostico/index.html`, el `og:description` de `portada.mustache`, `moodle/pruebas/`), que
-   también entran. En `version.php` deja la versión más alta y luego súbela tú. En el tutor, lo mismo: worktree desde
-   su rama instalada, `git merge --no-edit origin/migracion` y comprueba que `instrucciones/coli.json` diga
+   también entran. En `version.php` deja la versión más alta y luego súbela tú. En el tutor, en `{{TRABAJO}}/tutor`:
+   `git merge --no-edit` de su rama instalada (con `origin/migracion` ya adentro) y comprueba que `instrucciones/coli.json` diga
    `"version": 5`.
 4. **Las guardas, antes de instalar:** `node moodle/pruebas/sin-paa.mjs --tutor={{TRABAJO}}/tutor` tiene que pasar (solo
    avisa del curso: su mapa se cambia en el PR #459). Corre también `php -l` de los PHP que cambiaron en la fusión.

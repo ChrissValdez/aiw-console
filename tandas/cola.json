@@ -5803,6 +5803,112 @@
         "TAREA": "1. Lee `{{MC}}/_tandas/registro/ux-moodle-6/REPORTE-FINAL-6.md`, `{{MC}}/_tandas/registro/candados/candados.md` y los reportes `{{MC}}/_tandas/registro/ux-moodle-7/r-alumno.md` y `{{MC}}/_tandas/registro/ux-moodle-7/r-maestro.md`, con sus fotos.\n2. **Comprueba en el sitio cada punto del remate,** con la persona y el momento: Ana al terminar su vuelta 1 (línea del simulador, botón de oro sin cambiar), 4 semanas sin terminar una vuelta (un solo recordatorio), a 10 días del examen (el simulador final en oro); Carla tras 22 días (franja y coach dicen lo mismo); un quiz aprobado con 60 antes del cambio (dice «Aprobado»); «No llega a su examen» a 5 y a 4 semanas, y a quien pasó su meta; la fecha con año; los errores frecuentes con 19 y con 20 respuestas, para el alumno y para la maestra. «Bien», «A medias» o «No quedó», con foto o medida. Lo simulado, pintado en memoria.\n3. **Que nada se rompió:** recorre otra vez, rápido, las páginas del alumno y del maestro en 390 y 1366 (estado HTTP, errores de JavaScript, que nada se salga a lo ancho, axe), y corre `moodle/pruebas/pruebas.mjs` y las pruebas que dejaron las tandas. Los candados siguen prendidos: compruébalo también.",
         "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-7/REPORTE-FINAL-7.md`, para Chris:** **En corto** (cinco viñetas); **Cada punto,** una o dos frases con lo que cambió y una foto de antes y una de después (con su ruta); **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (solo si hay algo nuevo, a lo mucho tres); **Para después**; y **Las ramas que hay que fusionar** (las finales de cada complemento: dashboard, tema y tutor, con la versión instalada de cada uno).\n2. **Tu reporte:** la tabla de cada punto con «Bien», «A medias» o «No quedó» y su evidencia, y lo que se rompió, si algo."
       }
+    },
+    {
+      "lote": "ux-moodle-8",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "t-tema",
+      "rama": "tanda/ux-moodle-8/t-tema",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Lo que quedó del remate: el tema, la fecha con año y tres pruebas viejas",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/ux-moodle-8-arreglo.md",
+      "tope_usd": 70,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG7": "{{MC}}/_tandas/registro/ux-moodle-7",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-8",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-8/t-tema",
+        "QUE": "la revisión del quiz aprobado con la vara de antes, los errores frecuentes del alumno, el verde de «Aprobado», la fecha con año y tres pruebas viejas",
+        "DECISIONES": "1. **La banda de la revisión con la vara de antes** (tema). En la revisión de un intento que se aprobó con la vara de su día (60), la banda hoy dice «Todavía no apruebas. Se aprueba con 80.». Debe decir «Aprobado» y por qué, igual que la portada del quiz («sacaste 60 el 8 dic, cuando se aprobaba con 60. Hoy se pide 80, pero lo que ya aprobaste se queda aprobado.»), y llevar al alumno a su siguiente paso como cualquier aprobado. El dashboard ya lo sabe (`hooks::vara_de_antes`, `vara::intentos_de_antes`).\n2. **Los errores frecuentes en la revisión del alumno** (tema). Al gancho `quiz_del_alumno` del tema le falta `poner_errores(array $porslot)`; el dashboard ya lo llama si existe (`hooks::errores_frecuentes()`) y le pasa, por lugar (slot): `titulo`, `texto` (con «Tú también la elegiste» si va), `letra`, `opcion`, `veces`, `respuestas` y `tuya`. Píntalo debajo de cada pregunta de la revisión, con el texto escapado y con el estilo de las notas del sitio. **Las preguntas que no vienen no llevan nada, ni el título** (Chris: si no hay datos suficientes, al alumno no le aparece). Solo vienen las que tienen 20 respuestas o más de alumnos de verdad: eso lo decide el dashboard, no lo cambies.\n3. **El color de «Aprobado (se pedía 60)»** (tema): hoy sale con la etiqueta gris; va en verde, como «Aprobado».\n4. **La fecha con su año del lado del alumno** (dashboard). En «Tu desempeño», «Ajustar mi ruta» dice «la terminarías por el 8 oct, después de tu examen del 26 dic». `desempeno::resumen()` usa `fecha::corta()`; usa `fecha::corta_con_anio()`, como la ficha de la maestra, y busca si queda otra fecha así frente al alumno.\n5. **Poner al día tres pruebas viejas del servidor** (las que corre `correr-probar.mjs`; ver «Las pruebas de las tandas» en `v-remate.md`): **progreso** (5 fallas: la prueba cuenta 270 tareas y el dashboard 250), **portada-simulador** (3 fallas; una es por «Aprobado (se pedía 60)», que pidió Chris) e **historial-simulador** (3 fallas). Que cada prueba compruebe lo que hoy es correcto. Si una falla resulta ser un error de verdad del sitio, no cambies la prueba para esconderlo: arréglalo si es chico, o anótalo en «Para después».\nHazlos en este orden: el tema (1 a 3) y una instalación del tema; después el dashboard (4 y 5) y una instalación del dashboard.",
+        "DESDE": "origin/migracion",
+        "SOLO": "el tema (`theme_metodocantu`) para los puntos 1 a 3 y el dashboard (`local_metodocantu_dashboard`) para el 4 y el 5; nunca el tutor",
+        "BASE_VERSION": "el tema 0.6.101 (2026121016) y el dashboard 0.6.7 (2026121111)",
+        "CUENTAS": "`alumno.piloto` (`.clave-piloto`; tiene un quiz aprobado con la vara de antes) y `alumno.prueba1` (`.clave-prueba1`)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-8-t-tema.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-8-t-tema/"
+      }
+    },
+    {
+      "lote": "ux-moodle-8",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "v-tema",
+      "rama": "tanda/ux-moodle-8/v-tema",
+      "relacion": "cadena",
+      "depende_de": [
+        "t-tema"
+      ],
+      "titulo": "Lo que quedó del remate: verificar y el reporte final para Chris",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-8/t-tema",
+      "instrucciones": "instrucciones/ux-moodle-8-verificar.md",
+      "tope_usd": 45,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG7": "{{MC}}/_tandas/registro/ux-moodle-7",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-8",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-8/v-tema",
+        "QUE": "verificar lo que quedó del remate y el reporte final para Chris",
+        "CUENTAS": "`alumno.piloto` (`.clave-piloto`; tiene un quiz aprobado con la vara de antes), `alumno.prueba1` (`.clave-prueba1`) y `alumno.prueba3` (`.clave-prueba3`)",
+        "TAREA": "1. Lee `{{MC}}/_tandas/registro/ux-moodle-7/REPORTE-FINAL-7.md`, `{{MC}}/_tandas/registro/ux-moodle-7/v-remate.md` y el reporte `{{MC}}/_tandas/registro/ux-moodle-8/t-tema.md`, con sus fotos.\n2. **Comprueba en el sitio cada punto,** a 390 y a 1366: la revisión de un intento aprobado con la vara de antes (la banda dice «Aprobado» y por qué, y lleva a su siguiente paso); los errores frecuentes en la revisión con 19 respuestas (no sale nada, ni el título) y con 20 (sale, con «Tú también la elegiste» cuando va), pintados en memoria; el verde de «Aprobado (se pedía 60)»; la fecha con año en «Ajustar mi ruta»; y que las tres pruebas puestas al día (progreso, portada-simulador e historial-simulador) pasen y comprueben algo de verdad. «Bien», «A medias» o «No quedó», con foto o medida.\n3. **Que nada se rompió:** recorre otra vez, rápido, las páginas del alumno y del maestro en 390 y 1366 (estado HTTP, errores de JavaScript, que nada se salga a lo ancho, axe), y corre `moodle/pruebas/pruebas.mjs` y `correr-probar.mjs`. Los candados siguen prendidos: compruébalo también.",
+        "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-8/REPORTE-FINAL-8.md`, para Chris:** **En corto** (cinco viñetas); **Cada punto,** una o dos frases con lo que cambió y una foto de antes y una de después (con su ruta); **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (solo si hay algo nuevo, a lo mucho tres); **Para después**; y **Las ramas que hay que fusionar** (con la versión instalada de cada complemento).\n2. **Tu reporte:** la tabla de cada punto con «Bien», «A medias» o «No quedó» y su evidencia, y lo que se rompió, si algo."
+      }
     }
   ]
 }

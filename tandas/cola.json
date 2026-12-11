@@ -5562,6 +5562,71 @@
         "TAREA": "1. Lee `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-PARA-CHRIS-5.md` («Lo que necesita tu decisión»), «Decisiones de Chris» de `{{MC}}/_tandas/registro/ux-moodle-5/LISTA-5.md` y los reportes `{{MC}}/_tandas/registro/ux-moodle-6/d-*.md`, con sus fotos.\n2. **Comprueba en el sitio cada decisión,** con la persona y el momento que la pidió (Ana a 12 días de su examen, Beto con 3 y 4 intentos reprobados, Carla tras 22 días, el diagnóstico repetido, un quiz con 60 y con 80, la maestra con 30 y con 300 alumnos, un mensaje de maestro a alumno): «Bien», «A medias» o «No quedó», con foto o medida. Lo simulado, pintado en memoria. Mira con ojos frescos: no te fíes del reporte.\n3. **Que nada se rompió:** recorre otra vez, rápido, las páginas del alumno y del maestro en 390 y 1366 (estado HTTP, errores de JavaScript, que nada se salga a lo ancho, axe), y corre `moodle/pruebas/pruebas.mjs` y las pruebas que dejaron las tandas.\n4. **Cada persona, antes y después:** di en una frase cómo le va ahora a cada persona de la segunda revisión comparado con lo que encontró su mirada.",
         "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-6/REPORTE-FINAL-6.md`, para Chris:** **En corto** (cinco viñetas); **Cada decisión,** una o dos frases con lo que cambió y una foto de antes y una de después (con su ruta); **Cada persona, antes y después**; **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (solo si hay algo nuevo, a lo mucho cinco, cada uno con sus opciones y la que recomiendas); **Para después**; y **Las ramas que hay que fusionar** (cada rama `tanda/ux-moodle-6/*` con código y la versión de cada complemento que quedó instalada).\n2. **Tu reporte:** la tabla de cada decisión con «Bien», «A medias» o «No quedó» y su evidencia, y lo que se rompió, si algo."
       }
+    },
+    {
+      "lote": "ux-moodle-6b",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "d-tema",
+      "rama": "tanda/ux-moodle-6b/d-tema",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Lo que Chris aprobó del reporte final de la segunda revisión: dos cosas del tema",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-5/m-tema",
+      "instrucciones": "instrucciones/ux-moodle-6-decision.md",
+      "tope_usd": 50,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG1": "{{MC}}/_tandas/registro/ux-moodle",
+        "REG3": "{{MC}}/_tandas/registro/ux-moodle-3",
+        "REG4": "{{MC}}/_tandas/registro/ux-moodle-4",
+        "REG5": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "REG6": "{{MC}}/_tandas/registro/ux-moodle-6",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-6",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-6b/d-tema",
+        "QUE": "el tema: «Seguir donde ibas» abajo y la lección sin internet que se recupera con su diseño",
+        "DECISIONES": "dos cosas del tema que Chris aprobó el 10 dic (21:05 Monterrey, «sí a tus recomendaciones») al leer `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-FINAL-5.md`. **Eres un trabajo corto aparte (lote `ux-moodle-6b`): el resto de este lote no te toca,** corre a la vez que tú y no instala el tema. **1. «Seguir donde ibas» abajo** (punto 10 del reporte final, opción b): hoy tapa el antetítulo de la lección («ARITMÉTICA · LECCIÓN 2») mientras está a la vista; va abajo, encima de la caja de Coli, donde se alcanza con el pulgar y no tapa nada (ver «Para Chris» de `{{MC}}/_tandas/registro/ux-moodle-5/k-tema.md`, que lo hizo con CEL-03). Comprueba en 360, 390 y 1366 que no tapa la lección, ni la caja de Coli, ni el menú de abajo, y que sigue llevando a donde iba. **2. La lección sin internet desde el principio** («Detalles chicos que vi hoy» del reporte final): si la hoja de diseño nunca llegó, al tocar «Intentar otra vez» la página sigue sin diseño; que al regresar la red la lección cargue completa, con su diseño (TAL-04 de `{{MC}}/_tandas/registro/ux-moodle-5/LISTA-5.md`, y `{{MC}}/_tandas/registro/ux-moodle-5/k-tema.md` y `{{MC}}/_tandas/registro/ux-moodle-5/m-tema.md`). Pruébalo con la red cortada desde el principio y luego regresada (CDP). Son dos arreglos chicos: una sola instalación.",
+        "DESDE": "tanda/ux-moodle-5/m-tema",
+        "SOLO": "el tema (`theme_metodocantu`) y las cadenas del núcleo de `moodle/migracion/servidor/idioma/`; nunca el dashboard ni el tutor",
+        "INSTALA": "tema",
+        "BASE_VERSION": "la versión del tema que dejó `m-tema` (0.6.100, 2026121015, según `{{MC}}/_tandas/registro/ux-moodle-5/REPORTE-FINAL-5.md`)",
+        "CUENTAS": "`alumno.prueba3` (`.clave-prueba3`)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-6b-d-tema.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-6b-d-tema/"
+      }
     }
   ]
 }

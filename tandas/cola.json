@@ -5627,6 +5627,182 @@
         "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-6b-d-tema.md",
         "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-6b-d-tema/"
       }
+    },
+    {
+      "lote": "ux-moodle-7",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "r-alumno",
+      "rama": "tanda/ux-moodle-7/r-alumno",
+      "relacion": "paralelo",
+      "depende_de": [
+        "candados/candados"
+      ],
+      "titulo": "Remate de las decisiones: lo del alumno (el simulador, el saludo, la vara y los errores frecuentes)",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/candados/candados",
+      "instrucciones": "instrucciones/ux-moodle-7-remate.md",
+      "tope_usd": 100,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG5": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "REG6": "{{MC}}/_tandas/registro/ux-moodle-6",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-7",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-7/r-alumno",
+        "QUE": "lo del alumno: cuándo se sugiere el simulador, el saludo del que regresa, la portada con la vara de antes y los errores frecuentes",
+        "DECISIONES": "**1. Cuándo se sugiere el simulador** (Chris, 11 dic; reemplaza el «cada 2 semanas» y el «uno por semana en la recta final» que hizo `d-ruta`, porque el simulador es largo): (a) **al terminar cada vuelta de la ruta esencial,** una línea en el Resumen («Te toca tu simulador: mide cuánto mejoraste») y el coach en «¿Qué estudio hoy?» se lo sugieren, sin quitarle el botón de oro a su siguiente paso; (b) **de respaldo,** si pasan 4 semanas sin terminar una vuelta, un recordatorio igual, una sola vez; (c) **uno final, entre 1 y 2 semanas antes de su examen:** ese sí es el botón de oro, como hoy en la recta final. Lo demás de la recta final se queda (el saludo, «Para repasar», lo esencial y el plan corto con «Deshacer»). Cambia también lo que dice el coach («cada mes», «cada 2 semanas») para que diga lo mismo, y las pruebas automáticas de `d-ruta` que lo cuentan. **2. El saludo del que regresa en el coach del Resumen** (decisión 7, a medias): el coach usa el mismo saludo que la franja («¡Qué bueno que volviste! Faltan N días para tu examen. Para empezar: …»), antes que el de la recta final. La franja y Coli tienen que decir lo mismo. **3. La portada de un quiz aprobado con la vara de antes** (decisión 5): hoy dice «No aprobado» y deja seguir; debe decir «Aprobado» y por qué (lo aprobaste con la calificación que pedía entonces). **4. Los errores frecuentes, para el alumno** (decisión 8): los **«Errores frecuentes» salen de lo que eligen los alumnos de verdad** (Chris, 11 dic: no se escriben a mano): por cada pregunta, la opción falsa que más eligen y cuántos, contada de los intentos terminados de todos los alumnos del sitio (no de las cuentas de prueba, la maestra ni el administrador). **Hay datos suficientes con 20 respuestas o más a esa pregunta.** Cuéntalo de forma que no haga lenta ninguna página (por ejemplo, guardado y puesto al día en la noche, como el resumen de `d-grupos`). En la revisión de un quiz, el alumno ve la sección de errores frecuentes de una pregunta **solo si hay datos suficientes;** si no, no aparece nada (ni el título). Deja la cuenta en una función que `r-maestro` va a usar, y descríbela en «Para el siguiente». «¿Por qué fallé?» de Coli sigue como hoy.",
+        "DESDE": "tanda/candados/candados",
+        "SOLO": "el dashboard (`local_metodocantu_dashboard`); nunca el tema ni el tutor",
+        "INSTALA": "dashboard",
+        "BASE_VERSION": "la versión del dashboard que dejaron los candados (la dice `{{MC}}/_tandas/registro/candados/candados.md`)",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`) y `alumno.piloto` (`.clave-piloto`)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-7-r-alumno.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-7-r-alumno/"
+      }
+    },
+    {
+      "lote": "ux-moodle-7",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "r-maestro",
+      "rama": "tanda/ux-moodle-7/r-maestro",
+      "relacion": "cadena",
+      "depende_de": [
+        "r-alumno"
+      ],
+      "titulo": "Remate de las decisiones: lo de la maestra («No llega» y los errores frecuentes)",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-7/r-alumno",
+      "instrucciones": "instrucciones/ux-moodle-7-remate.md",
+      "tope_usd": 80,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG5": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "REG6": "{{MC}}/_tandas/registro/ux-moodle-6",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-7",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-7/r-maestro",
+        "QUE": "lo de la maestra: la alerta «No llega a su examen» y los errores frecuentes de cada quiz",
+        "DECISIONES": "**1. «No llega a su examen»** (decisión 3, a medias: hoy le sale a 16 de 33): solo sale **a 4 semanas o menos de su examen** (Chris, 11 dic), y **nunca a quien ya pasó su meta en su último simulador.** La fecha lleva el año cuando no es el de su examen («el 8 oct de 2027, después de su examen del 26 dic»). «Necesitan atención» por grupo cuenta con la regla nueva. Compruébalo con el grupo de 33 y el de 300 en memoria (`{{MC}}/_tandas/registro/ux-moodle-6/v-final/` y `{{MC}}/_tandas/registro/ux-moodle-6/d-maestro/`). **2. Los errores frecuentes, para la maestra** (decisión 8): los **«Errores frecuentes» salen de lo que eligen los alumnos de verdad** (Chris, 11 dic: no se escriben a mano): por cada pregunta, la opción falsa que más eligen y cuántos, contada de los intentos terminados de todos los alumnos del sitio (no de las cuentas de prueba, la maestra ni el administrador). **Hay datos suficientes con 20 respuestas o más a esa pregunta.** Cuéntalo de forma que no haga lenta ninguna página (por ejemplo, guardado y puesto al día en la noche, como el resumen de `d-grupos`). Usa la función que dejó `r-alumno`. En el detalle de cada quiz del panel, cada pregunta dice qué opción falsa eligen más y cuántos; **si no hay datos suficientes, el campo se ve vacío con la nota «Aún no hay datos suficientes».**",
+        "DESDE": "tanda/ux-moodle-7/r-alumno",
+        "SOLO": "el dashboard (`local_metodocantu_dashboard`); nunca el tema ni el tutor",
+        "INSTALA": "dashboard",
+        "BASE_VERSION": "la versión del dashboard que dejó `r-alumno` (la dice su reporte, `{{MC}}/_tandas/registro/ux-moodle-7/r-alumno.md`)",
+        "CUENTAS": "`maestro.piloto` (`.clave-maestro`)",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "COPIA_REPORTE": "moodle/migracion/reportes/ux-moodle-7-r-maestro.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/ux-moodle-7-r-maestro/"
+      }
+    },
+    {
+      "lote": "ux-moodle-7",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "v-remate",
+      "rama": "tanda/ux-moodle-7/v-remate",
+      "relacion": "cadena",
+      "depende_de": [
+        "r-maestro"
+      ],
+      "titulo": "Remate de las decisiones: verificar y el reporte final para Chris",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/ux-moodle-7/r-maestro",
+      "instrucciones": "instrucciones/ux-moodle-7-verificar.md",
+      "tope_usd": 70,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG5": "{{MC}}/_tandas/registro/ux-moodle-5",
+        "REG6": "{{MC}}/_tandas/registro/ux-moodle-6",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/ux-moodle-7",
+        "TRABAJO": "{{MC}}/_tandas/registro/ux-moodle-7/v-remate",
+        "QUE": "verificar el remate y el reporte final para Chris",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)",
+        "TAREA": "1. Lee `{{MC}}/_tandas/registro/ux-moodle-6/REPORTE-FINAL-6.md`, `{{MC}}/_tandas/registro/candados/candados.md` y los reportes `{{MC}}/_tandas/registro/ux-moodle-7/r-alumno.md` y `{{MC}}/_tandas/registro/ux-moodle-7/r-maestro.md`, con sus fotos.\n2. **Comprueba en el sitio cada punto del remate,** con la persona y el momento: Ana al terminar su vuelta 1 (línea del simulador, botón de oro sin cambiar), 4 semanas sin terminar una vuelta (un solo recordatorio), a 10 días del examen (el simulador final en oro); Carla tras 22 días (franja y coach dicen lo mismo); un quiz aprobado con 60 antes del cambio (dice «Aprobado»); «No llega a su examen» a 5 y a 4 semanas, y a quien pasó su meta; la fecha con año; los errores frecuentes con 19 y con 20 respuestas, para el alumno y para la maestra. «Bien», «A medias» o «No quedó», con foto o medida. Lo simulado, pintado en memoria.\n3. **Que nada se rompió:** recorre otra vez, rápido, las páginas del alumno y del maestro en 390 y 1366 (estado HTTP, errores de JavaScript, que nada se salga a lo ancho, axe), y corre `moodle/pruebas/pruebas.mjs` y las pruebas que dejaron las tandas. Los candados siguen prendidos: compruébalo también.",
+        "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-7/REPORTE-FINAL-7.md`, para Chris:** **En corto** (cinco viñetas); **Cada punto,** una o dos frases con lo que cambió y una foto de antes y una de después (con su ruta); **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (solo si hay algo nuevo, a lo mucho tres); **Para después**; y **Las ramas que hay que fusionar** (las finales de cada complemento: dashboard, tema y tutor, con la versión instalada de cada uno).\n2. **Tu reporte:** la tabla de cada punto con «Bien», «A medias» o «No quedó» y su evidencia, y lo que se rompió, si algo."
+      }
     }
   ]
 }

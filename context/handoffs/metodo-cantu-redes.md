@@ -5,7 +5,7 @@
 
 El relevo completo (qué se hizo, qué queda, qué decidió Chris y cómo queda dividido el trabajo) está en el aviso del buzón:
 
-`context/metodo-cantu/mensajes/2026-12-11-0153-cuentachris-cuentapato-linea-k-redes-traspaso.md`
+`context/metodo-cantu/mensajes/leidos/2026-12-11-0153-cuentachris-cuentapato-linea-k-redes-traspaso.md`
 
 Lo más importante en tres líneas:
 - **Casi todo el trabajo vive en la rama `claude/project-thread-5lsi86`**, no en `main` (75 commits; entra sin conflictos).

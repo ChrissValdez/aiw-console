@@ -20,7 +20,8 @@ Chris, 10 dic: «lo que no quiero es que los alumnos presten su cuenta de Métod
 estudiar ellos». El cambio ya está en GitHub y probado en un Moodle 5.3 de prueba; **tú lo llevas al sitio y lo pruebas
 ahí**:
 
-1. **Dashboard 0.6.0** (`metodo-cantu-dashboard`, fusionado en `migracion` con el PR #464):
+1. **Dashboard 0.6.1** (`metodo-cantu-dashboard`, fusionado en `migracion` con los PR #464 y #481; el #481 es la
+   revisión de experiencia que se hizo en la nube el 10 dic, con sus arreglos):
    - **Una sola sesión a la vez.** Al entrar en otro aparato se cierra la sesión anterior, y ese aparato ve en la
      entrada «Cerramos tu sesión aquí porque entraste con tu cuenta en otro aparato…».
    - **Dos aparatos de confianza.** Los dos primeros quedan solos (una galleta `MCAPARATO`). El tercero solo ve «Tus
@@ -31,8 +32,8 @@ ahí**:
      de cada alumno. Solo la ve el administrador o quien tenga `local/metodocantu_dashboard:verseguridad`.
    - **Quién queda fuera:** administradores, maestros (de cualquier curso), quien tenga ese permiso y las cuentas de
      `cuentas_exentas` (`alumno.piloto`, `alumno.prueba1` a `3` y `carga.*`, para que las herramientas sigan igual).
-   - **La marca con el nombre** del alumno en cada pantalla (`marca_nombre`) viene apagada: **no la prendas**, es
-     decisión de Chris.
+   - **La marca con el nombre** del alumno en cada pantalla (`marca_nombre`) viene **prendida**: Chris la aprobó el
+     10 dic («vamos con tu recomendación»). Va tenue y en diagonal; no se puede tocar ni seleccionar.
 2. **Tutor 0.11.0** (`metodo-cantu-tutor`, fusionado en `migracion` con el PR #8): un solo chat de Coli a la vez, seis
    dudas por minuto, la etiqueta oculta de cada duda y la moderación gratuita de OpenAI, el aviso a las 3 dudas fuera de
    lugar y la pausa hasta la medianoche a las 6. Las cuentas de la vista previa también pasan por estos candados (en
@@ -79,7 +80,7 @@ diferencias, que ganan:
 
 ## Cómo trabajas
 
-1. **Lee** `{{REGLAS}}`, `{{REG6}}/REPORTE-FINAL-6.md`, `{{REG5}}/REPORTE-FINAL-5.md` y los PR #464 del dashboard y #8 del tutor (con `git log` /
+1. **Lee** `{{REGLAS}}`, `{{REG6}}/REPORTE-FINAL-6.md`, `{{REG5}}/REPORTE-FINAL-5.md` y los PR #464 y #481 del dashboard y #8 del tutor (con `git log` /
    `git show` de `origin/migracion` de cada repo). Del dashboard, lee el principio de
    `moodle/metodocantu_dashboard/classes/local/cuentas.php`, `aparatos.php`, `entradas.php` y `sospechas.php`; del
    tutor, `classes/uso.php`.
@@ -119,9 +120,10 @@ diferencias, que ganan:
 6. **Ajustes y la cuenta:** copia `ajustes.php` y `cuentas-prueba.php` de tu rama a `/root/migracion/` (scp, dueño
    root, como los demás).
    - `php /root/migracion/ajustes.php --seco`: tiene que proponer solo `core/enablewebservices=0`,
-     `core/enablemobilewebservice=0` y, si hiciera falta, `cuentas_exentas`. Si propone eso, córrelo sin `--seco`. Si
-     propone algo más, no lo corras completo: pon solo esos con `--poner=core/enablewebservices=0
-     --poner=core/enablemobilewebservice=0` y anota lo demás en «Para después».
+     `core/enablemobilewebservice=0` y, si hiciera falta, `cuentas_exentas` y `marca_nombre=1`. Si propone eso,
+     córrelo sin `--seco`. Si propone algo más, no lo corras completo: pon solo esos con
+     `--poner=core/enablewebservices=0 --poner=core/enablemobilewebservice=0
+     --poner=local_metodocantu_dashboard/marca_nombre=1` y anota lo demás en «Para después».
    - `php /root/migracion/cuentas-prueba.php`: crea `alumno.candados` en el curso PAA (las demás quedan como estaban).
    - **La ciudad aproximada:** como `www-data` desde `/`, `php /var/www/moodle/admin/cli/scheduled_task.php
      --execute='\local_metodocantu_dashboard\task\actualizar_ubicaciones'`. Baja la base gratuita de DB-IP (más
@@ -148,8 +150,24 @@ diferencias, que ganan:
      `alumno.candados` (nivel y señales) y qué aparatos y solicitudes tiene.
    - **Que los demás siguen igual:** `alumno.piloto` entra en dos perfiles a la vez y ninguno se cierra; `maestro.piloto`
      igual. Corre `moodle/pruebas/pruebas.mjs` con tus cuentas: ninguna página puede fallar por los candados.
-8. **Lo que ve el alumno:** en 390 y 1366, «Tus aparatos» (normal y esperando), el aviso de la sesión cerrada en la
-   entrada, y el menú del usuario con «Tus aparatos». Que nada se encime, que todo esté en español y de tú.
+8. **La revisión de experiencia en el sitio real** (Chris, 10 dic: «cómo se le avisa al alumno, cómo configura el
+   alumno y cómo le llega al admin»). La revisión completa ya se hizo en un Moodle de prueba y se arregló con el PR
+   #481; tú compruebas que en el sitio real se vea igual de bien, con una foto en 390 y otra en 1366 de cada cosa:
+   - **El alumno se entera:** el aviso de la sesión cerrada en la entrada; «Este aparato es nuevo para tu cuenta» con
+     la frase de lo que pasa al cambiar **arriba** de los botones; «Ya cambiaste…» con el formulario (dice qué aparato
+     deja su lugar); y «Ya pediste el cambio para <aparato>…» después de pedirlo.
+   - **El alumno maneja sus aparatos:** «Tus aparatos» desde el menú de su cuenta, con la regla y cómo cambiar de
+     celular.
+   - **La marca con el nombre** en el Resumen, una lección, la portada de un quiz y Calificaciones (con
+     `alumno.candados`): que se lea tenue, que no tape botones ni texto y que se pueda tocar todo debajo de ella. Si
+     estorba en algún lugar, apágala con `--poner=local_metodocantu_dashboard/marca_nombre=0` y anótalo con su foto.
+   - **Coli frena** (con `alumno.prueba2`, del paso 7): el mensaje de «muy rápido» y, si lo lograste, el de «otro chat»;
+     que se lean completos en la pantalla de Coli, en 390 y 1366.
+   - **Lo que le llega al administrador:** tú no entras como administrador, así que compruébalo con una consulta de solo
+     lectura a la tabla `notifications` (asunto y texto, sin correos ni nombres en tu reporte): que se haya mandado el
+     aviso de la solicitud del paso 7 y, si corriste la revisión de la noche, el aviso de la mañana, los dos en español.
+   - Que nada se encime ni se salga de la pantalla, que todo esté en español y de tú, y que los botones midan al menos
+     44 px de alto en el celular.
 9. **Si algo sale mal en el sitio** (un alumno que no es de prueba queda fuera, una página falla, Coli deja de
    contestar), apágalo sin desinstalar: `php /root/migracion/ajustes.php --poner=local_metodocantu_dashboard/sesion_unica=0
    --poner=local_metodocantu_dashboard/aparatos=0` (y, si es Coli, `--poner=local_metodocantu_ai_chat/un_chat=0`), y
@@ -158,11 +176,12 @@ diferencias, que ganan:
 ## Qué entregas
 
 1. **Tus ramas** `{{RAMA}}` (dashboard) y `{{RAMA}}-tutor` subidas, con tu reporte copiado a `{{COPIA_REPORTE}}` y a lo
-   más 12 fotos en `{{COPIA_FOTOS}}`.
+   más 20 fotos en `{{COPIA_FOTOS}}`.
 2. **El reporte (`{{REPORTE}}`), para Chris, que no es técnico:** español claro, frases cortas, subtítulos pequeños, una
    idea por viñeta, sin contraseñas, correos, teléfonos ni nombres de personas.
    - `RESULTADO: …` y un título; **En corto** (cinco viñetas como máximo; las versiones instaladas y a qué hora).
    - **Lo que probaste en el sitio,** una viñeta por prueba del paso 7, con «Bien», «A medias» o «No quedó» y su foto.
+   - **La experiencia en el sitio real** (paso 8), una viñeta por punto, con su foto.
    - **Lo que te toca a ti, Chris:** la solicitud de `alumno.candados` que espera en Administración del sitio →
      Informes → Seguridad de las cuentas (apruébala o recházala con un clic para verlo funcionar).
    - **Respaldos** (carpetas de `/root/respaldos/`) y cómo se apaga cada candado (paso 9).

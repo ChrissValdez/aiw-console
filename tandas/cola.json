@@ -5137,7 +5137,7 @@
       "repo": "metodo-cantu-dashboard",
       "desde": "tanda/ux-moodle-6/d-maestro",
       "instrucciones": "instrucciones/candados-instalar.md",
-      "tope_usd": 60,
+      "tope_usd": 75,
       "permisos_extra": [
         "Bash(ssh *)",
         "PowerShell(ssh *)",

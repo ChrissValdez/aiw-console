@@ -22,6 +22,9 @@ hora con `date`).
 
 {{TAREA}}
 
+**Lo que Chris aprobó después:** si existe `{{MC}}/_tandas/registro/ux-moodle-6/{{ID}}.extra.md`, léelo: lo que dice
+también es tu parte.
+
 ## Cómo entras al sitio
 
 - **Tus cuentas, y solo esas:** {{CUENTAS}}. Las contraseñas se leen por ssh en el momento (`/root/migracion/.clave-…`),

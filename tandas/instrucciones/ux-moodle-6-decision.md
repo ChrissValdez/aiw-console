@@ -20,6 +20,9 @@ hoy. Su detalle técnico (qué pasa hoy, en qué archivo y renglón, la evidenci
 
 **Lo que te toca:** {{DECISIONES}}
 
+**Lo que Chris aprobó después:** si existe `{{MC}}/_tandas/registro/ux-moodle-6/{{ID}}.extra.md`, léelo: lo que dice
+también es tu parte, con la misma prioridad que lo de arriba.
+
 Otros trabajos de este lote hacen las demás, en este orden: `d-ruta` (dashboard: la recta final, el que se atora y el
 diagnóstico repetido) → `d-alumno` (dashboard: «Dominado» con 80, la franja del que regresa y las chicas del alumno) →
 `d-tutor` (Coli) y `d-grupos` (dashboard: los grupos grandes) → `d-maestro` (dashboard: las alertas de la maestra y los

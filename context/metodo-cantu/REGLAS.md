@@ -89,7 +89,8 @@
   Origen: H23 y decisión 1 del reporte del 13-dic.
   - Bien (ARI-16): tarjeta 1 «Igualar los denominadores» con ¾ − ½; tarjeta 2 «Restar los cuartos» con ¾ − 2/4.
   - Mal (el modelo viejo, ALG-72): tarjeta «Multiplicar» que ya muestra \(\sqrt{8x^4}\), el resultado de multiplicar.
-  - Hoy 203 de los 216 ejemplos siguen el modelo viejo; se pasan por tandas (ver la sección 12).
+  - El «203 de 216» del 13-dic salió de una cuenta automática que no sirve: revisados a mano, los 25 de Aritmética ya
+    muestran lo que hay que hacer. El recuento real se hace a mano por área, en tandas (ver la sección 12).
 - **B2 · Resaltar no es poner negrita.** «Resaltar» es lo que hace Coli al explicar: lo que señala va en negro normal y todo
   lo demás de la cuenta en gris claro #AEB6C3. La «negrita» es solo del resultado final. El gris fijo de una fórmula (lo que
   no cambia en un paso) es parte de la pantalla y no depende de Coli.
@@ -690,7 +691,9 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
    **Recomendación:** cambiar los tres primeros a «examen de admisión» (por ejemplo «Nivel examen»), y dejar PAA solo en
    la descripción de Google, que no es parte del curso y sí ayuda a que encuentren la página.
 
-3. **Los 203 ejemplos guiados que siguen el modelo viejo de tarjeta** (B1). Se pasan al modelo nuevo por tandas, con su
+3. **Los ejemplos guiados que sigan el modelo viejo de tarjeta** (B1). El «203» del 13-dic era una cuenta automática
+   equivocada. Tanda 1, Aritmética (13-dic): ya estaba en el modelo nuevo; se corrigieron paso 0, negrita, gris y
+   muletillas (cantu-lessons #235). Siguen Álgebra, Geometría, Estadística y Funciones, clasificadas a mano. Con su
    guion, y se graba una sola vez al final; antes de grabar se le dice a Chris el gasto estimado. Plan:
    `/mnt/project-files/reglas-mate/` (reporte del 13-dic).
 4. **«Ahora» como conector.** La H19 (10-dic) dio ejemplos con «Ahora que…», y la revisión de muletillas (K16) marca hoy 56

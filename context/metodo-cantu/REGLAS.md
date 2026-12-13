@@ -1,5 +1,11 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3 · 13 de diciembre de 2026 · Cuenta Chris.** Las secciones 2 a 7 (lecciones de mate, web y slide, y Coli) se
+> reescribieron por tema: cada regla con su clave, dónde vale, quién la aplica, cómo se revisa y de dónde salió. Ya no
+> hay otro documento vigente para las lecciones de mate: el GUION, el DISEÑO, DENSIDAD, el sistema de diseño de la slide y
+> las guías de área pasan a historial. Lo decidió Chris el 13-dic («estoy de acuerdo con todas tus recomendaciones»): la
+> tarjeta del ejemplo guiado muestra lo que hay que hacer (B1), el paso 0 solo trae el problema (E3) y se retira la H26 (K25).
+>
 > **v2 · 9 de diciembre de 2026 · Cuenta Chris.** La v2 agrega cómo se mide cada corrección de Chris que se repetía en
 > otras lecciones (auditoría del 9-dic, `feedback.cjs`).
 >
@@ -11,14 +17,16 @@
 
 - **Es la fuente única.** Antes de preguntarle a Chris algo de formato, de guion, de quizzes o de cómo se escribe una
   cuenta, búscalo aquí. Si la respuesta está aquí, no se pregunta.
-- **Los documentos de detalle siguen existiendo.** Este documento dice la regla en una línea y apunta al detalle (las
-  tablas, los ejemplos y el porqué). Donde el detalle diga otra cosa, manda este documento, salvo que el detalle sea
-  más nuevo: entonces se corrige este documento el mismo día.
-- **Una regla nueva entra aquí el mismo día** que Chris la decide, con su fecha y sus palabras. Si además tiene
-  revisión automática (una «guarda»), la guarda se cambia en el mismo cambio, y la guarda vieja que la contradiga se
-  apaga. Se edita la sección que toca y se sube la versión en la cabeza.
-- **Si dos reglas chocan**, gana la más reciente. Si no está claro cuál es más reciente o el choque cambia lo que ve el
-  alumno, va a la sección 12, «Lo que necesita a Chris», y no se adivina.
+- **Para las lecciones de mate no hay otro documento vigente (v3, 13-dic).** El GUION (`REGLAS-DEL-GUION.md`), el
+  DISEÑO, DENSIDAD, el sistema de diseño de la slide y las guías de área son historial: guardan las palabras de Chris y el
+  porqué. Donde digan otra cosa, manda este documento, siempre. Solo siguen como detalle vigente las tablas que este
+  documento nombra (la escritura de Cálculo y los procedimientos por partes).
+- **Una regla nueva o corregida se escribe en su lugar,** no al final: se reescribe la regla con su clave, y la versión
+  vieja se queda solo en el historial. Ninguna regla vieja que choque se deja escrita aquí.
+- **Si la aplica un programa** (el presentador de Coli, el programa que graba, una herramienta), el programa se cambia en el
+  mismo cambio que la regla. Si tiene revisión, la revisión también, y entra a `feedback.cjs --todo` el mismo día.
+- **Si dos reglas chocan** y no está claro cuál vale, o el choque cambia lo que ve el alumno, va a la sección 12, «Lo que
+  necesita a Chris», y no se adivina.
 - **Lo que este documento no cubre:** cómo se reparten las líneas y las cuentas (`LINEAS.md` y `ASIGNACIONES.md`, al
   lado), las reglas de los servidores de Moodle (`metodo-cantu-dashboard/moodle/migracion/REGLAS.md`) y las del diseño
   del dashboard y de la landing.
@@ -26,7 +34,7 @@
 ## Contenido
 
 1. Palabras que usamos
-2. Lecciones de mate: el texto en pantalla
+2. Lecciones de mate: las bases y el texto en pantalla
 3. Las cuentas y los procedimientos
 4. El ejemplo guiado
 5. Errores comunes, notas y «Para saber más»
@@ -51,39 +59,66 @@
 - **Recuadro verde:** donde va el resultado final.
 - **Guion:** lo que Coli dice. Se divide en **pasos** de «Explícame» (de 2 a 9 segundos cada uno).
 - **Guarda:** una revisión automática. **Rojo** detiene la publicación; **amarillo** solo avisa.
-- **GUION:** el archivo `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md`. Las claves como «D.12» o «G.4» son sus reglas.
-- **DISEÑO:** el archivo `cantu-lessons/docs/DISENO-DE-LECCIONES.md`. Desde el 5-dic es archivo del porqué, no lista
-  vigente.
+- **GUION:** el archivo `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md`, historial desde el 13-dic. Las claves como «D.12» o
+  «H23» son sus reglas, y aquí se citan como origen.
+- **DISEÑO:** el archivo `cantu-lessons/docs/DISENO-DE-LECCIONES.md`. Historial: el porqué, no lista vigente.
 
 ---
 
-## 2. Lecciones de mate: el texto en pantalla
+## 2. Lecciones de mate: las bases y el texto en pantalla
 
-### Lo general
-- **Texto ligero.** Breve, pero se entiende sin el audio de Coli. Lo que sobra se quita y no se pasa a la narración
-  (GUION A.1).
-- **Párrafos de 1 a 2 frases cortas.** Una figura se describe en una frase.
-- **Definiciones, reglas y fórmulas van completas**, dichas con menos palabras: es lo que el alumno busca sin Coli.
-- **Quitar relleno sí, quitar explicación no.** La teoría fundamental se queda (GUION E.2).
-- **No forzar un solo formato.** Una lección bien diseñada con otro formato se conserva y solo se pule. Ante la duda,
-  cambiar menos (GUION E.1).
-- **Una cosa por oración o párrafo.** En una oración solo cabe nombrar algo corto («x² + 10», «5x»), sin «=» (regla 29
-  del DISEÑO).
-- **Registro sobrio**, como las guías de la UDEM: sin «súper», sin «¡» fuera de una felicitación.
-- **«Tú» en pantalla, solo en la frase de entrada de cada sección.** En lo demás, registro impersonal («se suma…»).
-  Nunca «usted».
-- **Sin «Aquí» de muletilla**, ni en pantalla ni en el guion (GUION B.9; se quitó de pantalla el 6-dic).
+> **Cómo se lee una regla de las secciones 2 a 7 (v3, 13-dic).** Cada regla lleva una clave (B1, C4, E2…), su nombre y una
+> sola frase. Debajo, en una línea: **Vale en** (web, slide, Coli), **Lo aplica** (quien escribe la pantalla, quien escribe
+> el guion, el presentador de Coli, el programa que graba o una herramienta), **Revisión** (la que la mide, en rojo o en
+> amarillo, o «a mano») y **Origen** (la clave del historial `REGLAS-DEL-GUION.md` o la fecha). Donde ayuda, un ejemplo
+> **Bien** y uno **Mal**. Una regla que cambia se reescribe en su lugar; la vieja se queda solo en el historial.
 
-### La frase de entrada de cada sección (GUION B.16)
-- **Cada sección abre con UNA frase** que dice de qué va.
-- **Va como la primera línea normal:** mismo tamaño y color, sin etiqueta («Meta:», «Objetivo:») y sin resalte.
-- **Estilos, en este orden:** un puente a algo que el alumno ya sabe; si no hay, una pregunta; de vez en cuando, un atajo.
-- **Sin verbos de examen** («Conteste», «Deduzca»).
-- **El título de la lección no lleva «Explícame».**
+### Las bases (lo que todas las demás reglas dan por sabido)
 
-### Lo que se quitó y no vuelve
-- **Secciones opcionales:** salieron de ARI-16, GEO-09 y ALG-27 el 8-dic, con sus preguntas del banco. No se agregan
-  secciones opcionales nuevas sin pedirlo a Chris.
+- **B1 · El paso del ejemplo guiado: la tarjeta muestra lo que hay que hacer (Chris, 13-dic, opción A).** Cada tarjeta
+  enseña la cuenta como está ANTES de su paso y su título nombra lo que se va a hacer con ella; el resultado se ve en la
+  tarjeta siguiente, que a su vez nombra lo que sigue. La última es «Resultado».
+  ↳ Vale en: web y slide · Lo aplica: quien escribe el ejemplo · Revisión: `narra-antes.cjs` (amarillo) y a mano ·
+  Origen: H23 y decisión 1 del reporte del 13-dic.
+  - Bien (ARI-16): tarjeta 1 «Igualar los denominadores» con ¾ − ½; tarjeta 2 «Restar los cuartos» con ¾ − 2/4.
+  - Mal (el modelo viejo, ALG-72): tarjeta «Multiplicar» que ya muestra \(\sqrt{8x^4}\), el resultado de multiplicar.
+  - Hoy 203 de los 216 ejemplos siguen el modelo viejo; se pasan por tandas (ver la sección 12).
+- **B2 · Resaltar no es poner negrita.** «Resaltar» es lo que hace Coli al explicar: lo que señala va en negro normal y todo
+  lo demás de la cuenta en gris claro #AEB6C3. La «negrita» es solo del resultado final. El gris fijo de una fórmula (lo que
+  no cambia en un paso) es parte de la pantalla y no depende de Coli.
+  ↳ Vale en: web y slide · Lo aplica: el presentador de Coli (`enfocaProc` y `atenua`) y quien escribe la pantalla ·
+  Revisión: `trozo-lee.cjs` (amarillo) y `feedback.cjs` regla «negrita» (amarillo) · Origen: G.2, H24.
+- **B3 · Un paso de Coli.** Un paso de «Explícame» es una frase corta (2 a 9 segundos) con su número fijo («S1-04»), que se
+  graba en su propio audio y señala un renglón.
+  ↳ Vale en: Coli · Lo aplica: `pasos.cjs` (pone el número) · Origen: B.18.
+- **B4 · Área gris y recuadro verde.** Toda cuenta en bloque va en su área gris; el resultado final, en el recuadro verde.
+  ↳ Vale en: web y slide · Lo aplica: quien escribe la pantalla · Origen: regla 29, G.2.
+
+### El texto en pantalla
+
+- **T1 · Texto ligero.** Breve, pero se entiende sin el audio de Coli; lo que sobra se quita y no se pasa a la narración.
+  ↳ Vale en: web · Lo aplica: quien escribe la pantalla · Revisión: a mano (`paquete.cjs L --sin-guion`) · Origen: A.1.
+- **T2 · Párrafos de 1 a 2 frases cortas;** una figura se describe en una frase.
+  ↳ Vale en: web · Revisión: a mano · Origen: A.1.
+- **T3 · Definiciones, reglas y fórmulas van completas,** dichas con menos palabras.
+  ↳ Vale en: web y slide · Revisión: a mano · Origen: A.1, E.2.
+- **T4 · No forzar un solo formato.** Una lección bien diseñada con otro formato se conserva y solo se pule; ante la duda,
+  cambiar menos.
+  ↳ Origen: E.1.
+- **T5 · Una cosa por oración.** En una oración solo cabe nombrar algo corto («x² + 10»), sin «=»; la cuenta va en su bloque.
+  ↳ Vale en: web y slide · Revisión: regla 29 (rojo) · Origen: regla 29.
+- **T6 · Registro sobrio,** sin «súper» y sin «¡» fuera de una felicitación.
+  ↳ Origen: guías UDEM.
+- **T7 · «Tú» solo en la frase de entrada;** lo demás, impersonal («se suma…»). Nunca «usted».
+  ↳ Origen: B.16 y arreglo 1 de la auditoría del 4-dic.
+- **T8 · Sin «Aquí» de muletilla** en pantalla.
+  ↳ Revisión: `feedback.cjs` regla «aqui» (rojo) · Origen: B.9, 6-dic.
+- **T9 · La frase de entrada.** Cada sección abre con UNA frase que dice de qué va, como primera línea normal: mismo tamaño
+  y color, sin etiqueta («Meta:») y sin resalte. Estilos, en este orden: puente a algo que el alumno ya sabe, pregunta,
+  atajo. Sin verbos de examen.
+  ↳ Vale en: web y la slide del problema · Revisión: a mano · Origen: B.16.
+- **T10 · El título de la lección no lleva «Explícame».** ↳ Origen: B.16.
+- **T11 · Sin secciones opcionales nuevas** sin pedirlo a Chris. ↳ Origen: 8-dic.
 
 ---
 
@@ -92,259 +127,281 @@
 Vale para la web, la slide y, donde se dice, la retroalimentación de los quizzes.
 
 ### Cómo se acomoda una cuenta
-- **Texto y fórmula no van en el mismo renglón.** Toda operación con su resultado, toda comparación y toda comprobación
-  van en su bloque centrado, debajo del texto (regla 29).
-- **El bloque va centrado y sus renglones empiezan desde el mismo borde izquierdo.**
-- **Toda cuenta en bloque va en su área gris.**
-- **Procedimientos completos (no negociable).** Cada transformación en su renglón. Si entre dos renglones hay dos
-  operaciones, se agrega el renglón de en medio (GUION A.3).
-- **Una sola cosa por paso (Chris, 9-dic: «una de las reglas más importantes»).** En todo ejercicio, no solo el ejemplo
-  guiado, cada paso hace una sola cosa: pasar a común denominador es un paso y restar es otro (ARI-16, ejemplo: de
-  ¾ − ½ no se salta a ¼; en medio va ¾ − 2/4). Así, cuando Coli señala un paso, se ve qué se hizo ahí. Si una lección
-  ya tiene voz grabada, el paso que cambie se regraba después de actualizar la lección.
-  Lo mismo con una flecha: «9(a − b) = 45 → a − b = 45 ÷ 9» son dos pasos (ARI-14, 9-dic: quitar paréntesis, juntar
-  términos, sacar el 9 y dividir quedaron en cuatro pasos).
-- **Primero el problema, después el procedimiento (Chris, 9-dic).** El primer renglón de un ejemplo es el problema tal
-  cual; nada de cuentas antes (en ARI-16 «mcm(4, 6) = 12» iba encima de ¼ + ⅙). Cuando hay dos caminos (multiplicar los
-  denominadores y simplificar, o el mcm), van en dos columnas con el mismo problema y el mismo resultado.
-- **Comprobar sale del resultado y lo dice (Chris, 9-dic).** El primer renglón de una comprobación dice qué se comprueba
-  y por qué, con el resultado («si da 2, entonces 2 por ⅛ debe dar ¼»); no se rehace el problema por otro camino sin avisar.
-  En el ejemplo paso a paso, el comentario del paso «Comprobar» empieza con «Si…» («Si \(x = 3\), los dos lados deben dar
-  15.»), y el primer paso de Coli en esa cuenta dice lo mismo en voz alta antes de hacer la cuenta. Lo mide `feedback.cjs`
-  (regla «comprobar», rojo).
-- **Una cuenta por renglón.** Dos fórmulas con operación no van seguidas en un renglón separadas por dos puntos o coma
-  (GUION D.14). Una lista de datos sueltos («x = 3, y = 3») sí cabe en un renglón.
-- **Un dato y su cuenta, en renglones aparte:** «Con x = 2:» en un renglón y la cuenta abajo, en web y slide (GUION
-  D.14 y T10 de Cálculo). Nunca «cuando x vale −3» ni «x en −3».
+- **C1 · Texto y fórmula no van en el mismo renglón.** Toda operación con su resultado, comparación o comprobación va en su
+  bloque centrado, debajo del texto, con los renglones desde el mismo borde izquierdo.
+  ↳ Vale en: web y slide · Revisión: regla 29 (rojo en las cinco áreas) · Origen: regla 29.
+- **C2 · Procedimientos completos (no negociable).** Cada transformación en su renglón; si entre dos renglones hay dos
+  operaciones, va el renglón de en medio.
+  ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` (criba, a mano) · Origen: A.3.
+- **C3 · Una sola cosa por paso,** también con una flecha: pasar a común denominador es un paso y restar es otro.
+  - Bien: ¾ − ½ → ¾ − 2/4 → ¼. Mal: ¾ − ½ → ¼.
+  ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` · Origen: Chris 9-dic.
+- **C4 · Primero el problema, después el procedimiento.** El primer renglón de un ejemplo es el problema tal cual; dos
+  caminos van en dos columnas, cada una con su área gris que empieza con el mismo problema y su título con el concepto
+  completo y su sigla.
+  ↳ Revisión: `feedback.cjs` «dos-caminos» (rojo) · Origen: 9-dic, H7.
+- **C5 · Un cálculo auxiliar va en un solo recuadro** dentro del procedimiento (el mcm y sus múltiplos), y Coli lo explica
+  en un paso.
+  ↳ Revisión: `feedback.cjs` «caja-paso» (rojo) · Origen: H8.
+- **C6 · Las cuentas arrancan del mismo borde** y el «=» cuelga a su izquierda; un «=» no cuelga bajo un renglón que empieza
+  con palabras.
+  ↳ Revisión: `feedback.cjs` «etiqueta-igual» (amarillo) y la alineación de `compila-web.cjs` · Origen: H9.
+- **C7 · Una cuenta por renglón.** Dos fórmulas con operación no van seguidas separadas por «:» o «,»; un dato y su cuenta
+  tampoco («Con x = 2:» arriba, la cuenta abajo). Una lista de datos sueltos sí cabe en un renglón.
+  ↳ Vale en: web y slide · Revisión: `cuentas-seguidas` (D9 de densidad) · Origen: D.14.
+- **C8 · Simplificar se ve como operación:** la fracción que se simplifica lleva su renglón \(\dfrac{15 \div 3}{24 \div 3}\)
+  antes del resultado. Sin notas al pie que expliquen un renglón intermedio.
+  ↳ Revisión: a mano · Origen: H20.
+- **C9 · Una fracción que se invierte se ve invertida,** dentro de la expresión completa (nunca sola en su renglón), con la
+  flecha curva solo sobre la fracción que se voltea; luego la multiplicación por el recíproco escrito como fracción. Las
+  flechas en cruz son solo del zigzag.
+  ↳ Revisión: a mano · Origen: H21.
+- **C10 · Ningún recuadro fijo además del de Coli.** El énfasis estático de la pantalla va en gris (lo que no cambia) y
+  tinta (lo que cambia), nunca en un borde. Excepciones escritas en el detector (la casilla de ALG-05, los círculos de ALG-65).
+  ↳ Revisión: `cajas-fijas.cjs` · Origen: H3 (su frase «con color o negrita» queda sin efecto por G.2).
+- **C11 · Comprobar sale del resultado y lo dice.** El primer renglón de una comprobación dice qué se comprueba con el
+  resultado; el comentario del paso «Comprobar» empieza con «Si…».
+  - Bien: «Si \(x = 3\), los dos lados deben dar 15.»
+  ↳ Revisión: `feedback.cjs` «comprobar» (rojo) · Origen: 9-dic.
+- **C12 · Sin notas «Ver cálculo».** Lo indispensable va en la fórmula del paso. ↳ Origen: 8-dic.
+- **C13 · Fracciones apiladas llevan aire** (`\underset{\phantom{.}}`, `\\[.8em]`). ↳ Revisión: rojo en `compila-web.cjs` ·
+  Origen: 8-dic, H21.
 
-### La cadena (GUION G.3 y regla 29)
-- **Cuando se calcula, cadena:** la expresión de partida va sola en el primer renglón y cada renglón de abajo empieza
-  con «=».
-- **La partida va en la columna de las expresiones,** no a ras del «=»: su primer carácter en la misma x que lo que sigue
-  a cada «=». Los «=» cuelgan a la izquierda.
-- **Nunca dos «=» en un renglón.**
-- **Se repite el lado izquierdo solo cuando cambia la ecuación entera** (al despejar: «5b = 56», luego «b = 11.2»).
-- **La leyenda de un renglón va al margen**, con su raya, y todas a la misma altura.
-- **Revisión:** la regla 29 es roja en las cinco áreas, web y slide, desde el 8-dic.
+### La cadena
+- **C14 · Cuando se calcula, cadena:** la partida sola en el primer renglón, en la columna de las expresiones, y cada
+  renglón de abajo empieza con «=». Nunca dos «=» en un renglón.
+  ↳ Vale en: web y slide · Revisión: regla 29 (rojo) y `cadena-partida-5` · Origen: G.3.
+- **C15 · Se repite el lado izquierdo solo cuando cambia la ecuación entera** (despejar: «5b = 56», luego «b = 11.2»). En el
+  ejemplo guiado, si a la izquierda está la incógnita, cada paso es la ecuación completa.
+  ↳ Origen: G.3 y D.15 (dicen lo mismo).
+- **C16 · La leyenda de un renglón va al margen,** con su raya, todas a la misma altura. ↳ Origen: regla 29.
 
-### Color y negrita (GUION G.2, Chris 3 y 5-dic)
-- **Sin color en la cuenta, en web y slide.** Lo que se trabaja va en negro; lo demás, en gris claro (#AEB6C3).
-- **Cuando Coli resalta (Chris, 13-dic):** lo resaltado en negro normal, sin negritas, y todo lo demás de la cuenta en gris
-  claro (#AEB6C3), también lo ya explicado (GUION H24).
-- **Se acabaron los colores de bloque** y las reglas viejas 356, 372, 159 y 41.12 del DISEÑO.
-- **La negrita, solo en el resultado final** (el renglón del recuadro verde). Ni la pieza que se opera, ni el paso
-  entero, ni el planteamiento, ni un número suelto.
-- **Lo que se cancela** lleva una raya fina en gris oscuro solo sobre el número.
+### Color y negrita
+- **C17 · Sin color en la cuenta.** Lo que cambia en el paso va en tinta y lo demás en gris claro #AEB6C3. Se acabaron los
+  colores de bloque (las reglas viejas 356, 372, 159 y 41.12).
+  ↳ Vale en: web y slide · Revisión: `foco-del-paso` (rojo: negrita fuera del resultado; ya no exige el color de bloque) ·
+  Origen: G.2.
+- **C18 · La negrita, solo en el resultado final** (el renglón del recuadro verde). Ni la pieza que se opera, ni el paso,
+  ni el planteamiento, ni un número suelto.
+  ↳ Revisión: `feedback.cjs` «negrita» (amarillo) y `foco-del-paso` · Origen: G.2.
+- **C19 · Lo que se cancela** lleva una raya fina en gris oscuro solo sobre el número. ↳ Origen: 5-dic.
+- **C20 · El zigzag** de la división de fracciones: el camino del numerador en azul y el del denominador en ámbar; es el
+  único color permitido en una cuenta, porque es el tema. ↳ Origen: H21.
 
 ### Cómo se escribe la matemática
-- **Multiplicar, con paréntesis:** `2(3)(5)`. Sin «·» ni «×» (salvo cuando el signo es el tema de la lección).
-- **Dividir, con fracción** (`\dfrac`). «÷» solo en la división en columna, o donde el signo es el tema (orden de
-  las operaciones, división de fracciones, notación científica). `feedback.cjs` lo avisa en amarillo en el ejemplo paso a
-  paso.
-- **Números:** punto decimal, coma de miles y el menos «−».
-- **Fracciones en los renglones de cuenta, con `\dfrac`,** nunca escritas con «/» en el texto.
-- **En una oración de texto, la fracción va en palabras** («un medio más un tercio») **o como fórmula** (`\tfrac`),
-  nunca «1/2» (9-dic). Las palabras convienen cuando la oración ya lleva otra fórmula (una sola fórmula por oración).
-  Los exponentes (`x^{3/2}`) sí llevan diagonal. Lo mide `feedback.cjs` (regla «fraccion», rojo).
-- **Fracciones apiladas llevan aire entre renglones.** Si falta, la revisión marca rojo (8-dic).
-- **Raíz con índice:** `{}^{3}\!\sqrt{…}` con un solo `\!` (GUION D.5).
-- **El ±:** se escribe `\pm` normal; el motor de slides lo acomoda (GUION D.6).
-- **El resultado con medida:** la cuenta sin unidad; el resultado exacto y luego «≈» con su unidad. Redondeo a lo que
-  pida el problema; si no dice, a dos decimales.
-- **Cálculo integral y Ecuaciones diferenciales:** la tabla T1 a T12 (`cantu-lessons/docs/referencias/
-  TABLA-DE-ESCRITURA-CALCULO.md`), con su guarda `escritura-calculo`. En corto: `\operatorname{sen}`, `\ln` y `\log_b`
-  con base, «lim» sin acento (Chris, 5-dic), `y'` por defecto, `\displaystyle\int … \,dx`, `+ C` en mayúscula,
-  corchetes para evaluar `[F(x)]_a^b`, intervalos con `\cup`, `\to` solo para «tiende a» y `\Rightarrow` para
-  «entonces».
+- **C21 · Multiplicar con paréntesis:** `2(3)(5)`, sin «·» ni «×» (salvo donde el signo es el tema).
+- **C22 · Dividir con fracción** (`\dfrac`); «÷» solo en la división en columna o donde el signo es el tema (orden de
+  operaciones, división de fracciones, notación científica).
+  ↳ Revisión: `feedback.cjs` «division» (amarillo).
+- **C23 · Números:** punto decimal, coma de miles y el menos «−».
+- **C24 · Fracciones:** en una cuenta, con `\dfrac`; en una oración, en palabras («un medio») o como fórmula (`\tfrac`), nunca
+  «1/2». Los exponentes (`x^{3/2}`) sí llevan diagonal.
+  ↳ Revisión: `feedback.cjs` «fraccion» (rojo).
+- **C25 · Raíz con índice:** `{}^{3}\!\sqrt{…}` con un solo `\!`. **El ±:** `\pm` normal (lo acomoda el motor). ↳ Origen: D.5, D.6.
+- **C26 · El resultado con medida:** la cuenta sin unidad; el resultado exacto y luego «≈» con su unidad; si el problema no
+  dice, a dos decimales.
+- **C27 · Cálculo integral y Ecuaciones diferenciales:** la tabla T1 a T12 (`cantu-lessons/docs/referencias/
+  TABLA-DE-ESCRITURA-CALCULO.md`), con su revisión `escritura-calculo`. En corto: `\operatorname{sen}`, `\ln`, `\log_b`,
+  «lim» sin acento, `y'`, `\displaystyle\int … \,dx`, `+ C`, `[F(x)]_a^b`, intervalos con `\cup`, `\to` solo para «tiende a»
+  y `\Rightarrow` para «entonces».
 
-### Sin notas «Ver cálculo» (Chris, 8-dic)
-- **No hay notas «Ver cálculo»** en el ejemplo guiado ni en ninguna otra parte. Salieron las 25 que había.
-- **Lo indispensable va en la fórmula del paso.** Si un resultado ya no se ve en ningún lado, se escribe en la fórmula.
-- **Coli explica sobre la fórmula visible del paso**, no sobre una nota escondida.
-
-### Procedimientos largos: por partes (Chris, 5-dic)
-- **Un ejemplo de más de 6 pasos se parte** en partes con nombre, de 6 pasos o menos cada una.
-- **El nombre de la parte es un verbo corto en infinitivo** («Dividir», «Hallar A y B»). La última es «Comprobar».
-- **Numeración parte.paso:** 1.1, 1.2, 2.1… El planteamiento es el paso 0 y el Resultado no lleva número.
-- **«Aparte»:** una cuenta que se hace al lado y cuyo resultado entra en un paso. Título «Aparte: <qué se calcula>»,
-  contorno punteado e ícono de calculadora. No es una nota escondida: se ve siempre.
-- **Hoy solo la slide lleva partes** (archivo `<lección>.partes.json`). El detalle está en
-  `cantu-lessons/docs/referencias/REGLA-PROCEDIMIENTOS-POR-PARTES.md`.
-
-### La gráfica
-- **Un solo dibujador** para web y slide (`plano.mjs`), con ejes con nombre y unidad, escala propia por eje, varias
-  curvas con su nombre, punto hueco y relleno, y regiones sombreadas (GUION G, decisión 8).
+### Procedimientos largos y la gráfica
+- **C28 · Un ejemplo de más de 6 pasos se parte** en partes con nombre (verbo en infinitivo), de 6 pasos o menos; la última
+  es «Comprobar». Numeración 1.1, 1.2, 2.1…; el planteamiento es el 0 y el Resultado no lleva número. Hoy solo la slide
+  lleva partes (`<lección>.partes.json`); el detalle, en `REGLA-PROCEDIMIENTOS-POR-PARTES.md`.
+- **C29 · «Aparte»:** una cuenta al lado cuyo resultado entra en un paso, con título «Aparte: <qué se calcula>», contorno
+  punteado e ícono de calculadora; siempre visible.
+- **C30 · Un solo dibujador de gráficas** para web y slide (`plano.mjs`), con ejes con nombre y unidad, escala propia por eje,
+  varias curvas con su nombre, punto hueco y relleno, y regiones sombreadas. ↳ Origen: decisión 8 del 5-dic.
 
 ---
 
 ## 4. El ejemplo guiado
 
-- **Va al final de la lección.**
-- **La tarjeta del problema es una sola para todas las áreas** (GUION G.6): título = el tema; la instrucción corta; los
-  datos en una losa gris «Los datos», uno por renglón, «dato: valor», sin negritas; y la figura si la hay. Con figura: el
-  problema a lo largo arriba con la pregunta en negritas, y abajo los datos a la izquierda y la figura a la derecha.
-- **El paso 0 es el planteamiento.** En la web, la tarjeta entra en lugar del enunciado suelto.
-- **Título de cada paso: de 2 a 5 palabras, en infinitivo** («Sustituir el valor»).
-- **Sin descripción del paso.** Solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
-  repita la fórmula (GUION A.2 y G.4).
-- **En la web, columnas 61/39** en escritorio: la fórmula a la izquierda y el comentario a la derecha.
-- **Un cambio por paso.**
-- **Un solo «=» por renglón;** si un renglón tendría dos, va un paso extra (GUION D.15).
-- **«Comprobar» es paso propio en todas las áreas:** se sustituye el resultado en el problema; no se repite la cuenta.
-  En Cálculo, se deriva lo que se integró (GUION G.4).
-- **El resultado, solo y en su forma más simple:** un paso «Resultado» con solo el valor final, en negrita, en el
-  recuadro verde (GUION D.16).
-- **En un problema con texto,** debajo va una nota verde, sin etiqueta, que responde la pregunta con sus unidades:
-  «Quedan $32.» (GUION D.17). En un ejercicio directo no hace falta.
-- **La slide sale de la web:** los mismos renglones y el mismo error común. Puede partir un paso en dos tarjetas, pero
-  nunca saltarse un renglón ni cambiar un número (GUION G.5).
+- **E1 · Va al final de la lección,** con el modelo de tarjeta de B1.
+- **E2 · La tarjeta del problema es una sola para todas las áreas:** título = el tema; la instrucción corta (S6); los datos en
+  una losa gris «Los datos», uno por renglón, «dato: valor», sin negritas; la figura si la hay. Con figura: el problema a lo
+  largo arriba con la pregunta en negritas (único texto en negrita fuera del resultado), y abajo los datos a la izquierda y
+  la figura a la derecha. En la web, la tarjeta entra en lugar del enunciado suelto.
+  ↳ Vale en: web y slide · Origen: G.6.
+- **E3 · El paso 0 solo trae el problema y la pregunta (Chris, 13-dic).** No explica el primer movimiento ni anuncia lo que
+  todavía no se resuelve: eso va en la tarjeta donde se hace.
+  - Mal (ARI-16): paso 0 con «Se empieza por el numerador».
+  ↳ Vale en: web y slide · Revisión: `feedback.cjs` «paso0» (amarillo) · Origen: decisión 2 del 13-dic (retira esa parte de
+  la D.12 y de la D8 de densidad).
+- **E4 · Título de cada paso: de 2 a 5 palabras, en infinitivo,** y nombra lo que se va a hacer con la cuenta de esa tarjeta
+  (B1).
+  - Bien: «Igualar los denominadores» sobre ¾ − ½. Mal: «Resolver el numerador» (no dice qué se hace).
+  ↳ Origen: G.4, decisión 1 del 13-dic.
+- **E5 · Sin descripción del paso.** Solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
+  repita la fórmula (en la slide, la nota del paso: S7). El de «Comprobar» empieza con «Si…» (C11).
+  ↳ Origen: A.2 y G.4 (la E.7, «un comentario en cada paso», ya no vale).
+- **E6 · En la web, columnas 61/39** en escritorio: la fórmula a la izquierda y el comentario a la derecha. ↳ Origen: E.7.
+- **E7 · Un cambio por paso** y un solo «=» por renglón; si un renglón tendría dos, va un paso extra.
+  ↳ Revisión: `un-igual-por-renglon` (D10 de densidad) · Origen: G.4, D.15.
+- **E8 · «Comprobar» es paso propio en todas las áreas:** se sustituye el resultado en el problema; no se repite la cuenta.
+  En Cálculo, se deriva lo que se integró.
+- **E9 · El resultado, solo y en su forma más simple:** un paso «Resultado» con solo el valor final, en negrita, en el
+  recuadro verde. En un problema con texto, abajo una nota verde sin etiqueta que responde con sus unidades («Quedan $32.»).
+  ↳ Revisión: `resultado-simple` (D11 de densidad) · Origen: D.16, D.17.
+- **E10 · La slide sale de la web:** los mismos renglones, el mismo modelo de tarjeta (B1) y el mismo error común. Puede
+  partir un paso en dos tarjetas, nunca saltarse un renglón ni cambiar un número.
+  ↳ Revisión: `web-slide` (amarillo) · Origen: G.5.
 
 ---
 
 ## 5. Errores comunes, notas y «Para saber más»
 
-- **Pocos y que aporten mucho.** Lo que es relleno se quita, con sus pasos de Coli (GUION A.4).
-- **Error común:** ocasional y corto, una frase y su cuenta. Solo si es muy común, afecta mucho y se explica claro en
-  poco espacio. **Como mucho uno por lección.** En el ejemplo guiado, solo si es el error típico de ese ejercicio y la
-  lección no tiene otro.
-- **Sin errores comunes complicados, confusos o ambiguos (Chris, 8-dic).** Si para entenderlo habría que alargarlo, se
-  quita. Salieron 31 el 8-dic; la lista está en `/mnt/project-files/auditoria-formato/REPORTE-NOCHE-2026-12-08.md`.
-- **Forma del error común:** «Incorrecto» y «Correcto», en renglones, con el tono tranquilo de siempre.
-- **Nota:** corta y solo si aporta mucho. Una nota larga o que repite la explicación se quita. Si queda tantito ambigua,
-  se quita (GUION D.12).
-- **«Para saber más»:** solo en la web, cerrado, al final de una sección. Es el lugar del extra; puede ser un poco más
-  largo (unas 120 palabras como tope), pero solo donde aporte mucho. La sección se entiende sin abrirlo. «Más ejemplos»
-  ya no va ahí.
+- **N1 · Pocos y que aporten mucho.** Lo que es relleno se quita, con sus pasos de Coli. ↳ Origen: A.4.
+- **N2 · Error común:** ocasional y corto, una frase y su cuenta, en «Incorrecto» y «Correcto». Solo si es muy común, afecta
+  mucho y se explica claro en poco espacio; como mucho uno por lección. En el ejemplo guiado, solo si es el error típico de
+  ese ejercicio y la lección no tiene otro. Si es complicado o ambiguo, se quita.
+  ↳ Origen: A.4, Chris 8-dic.
+- **N3 · Nota:** corta y solo si aporta mucho; si queda tantito ambigua o repite la explicación, se quita. ↳ Origen: A.4, D.12.
+- **N4 · «Para saber más»:** solo en la web, cerrado, al final de una sección; unas 120 palabras como tope, y la sección se
+  entiende sin abrirlo. ↳ Origen: A.4.
 
 ---
 
 ## 6. Las slides
 
+La slide es la diapositiva de clase, para el maestro, y sale de la web (E10). Lo que no se dice aquí, vale igual que en la
+web (secciones 2 a 5).
+
 ### Las tarjetas fijas
-- **Índice «En esta lección veremos»** después de la portada: de 3 a 7 temas de 3 a 7 palabras, sin fórmulas, con el
-  número grande en azul. El último, «Un ejemplo completo, paso a paso». Lo escribe `slide-formatos.cjs`; nunca a mano
-  (GUION D.2).
-- **Slide del problema (P1) antes de cada problema directo o ejemplo:** título = el tema; la instrucción en una línea;
-  el problema grande en el panel gris. Sin la etiqueta «El problema» y sin el subtítulo «Ejemplo paso a paso». La
-  pregunta va aquí, no en el paso 0 (GUION D.3 y D.12).
-- **Problemas razonados** (datos y pregunta): la tarjeta «El problema» y «Los datos», sin P1.
-- **La instrucción corta:** un verbo y, como mucho, lo que se busca («Simplifica», «Resuelve para x»). Expresiones de
-  más de 7 símbolos y los datos van en el área gris (GUION D.11).
-- **No resolver dos veces:** una slide que ya resuelve el ejemplo no va antes del paso a paso del mismo ejemplo (D.7).
+- **S1 · Índice «En esta lección veremos»** después de la portada: de 3 a 7 temas de 3 a 7 palabras, sin fórmulas, con el
+  número grande en azul y una raya fina entre temas; el último, «Un ejemplo completo, paso a paso».
+  ↳ Lo aplica: `slide-formatos.cjs` (nunca a mano) · Origen: D.2.
+- **S2 · Slide del problema (P1)** antes de cada problema directo o del ejemplo: título = el tema; sin subtítulo; la
+  instrucción en una línea y el problema grande en el panel gris; sin la etiqueta «El problema». La pregunta va aquí, no en
+  el paso 0. La frase de entrada de la sección (T9) va en esta tarjeta, sin etiqueta.
+  ↳ Lo aplica: `slide-formatos.cjs` (etiqueta `problema-p1`) · Origen: D.3, D.12, G.6 (la D.3 pedía subtítulo «Problema N
+  de M»; desde la D.12 va sin subtítulo).
+- **S3 · Problemas razonados** (enunciado con datos y pregunta): la tarjeta de E2 (`problema-slide`), sin P1.
+- **S4 · No resolver dos veces:** una slide que ya resuelve el ejemplo va después del paso a paso, como cierre. ↳ Origen: D.7.
+- **S5 · El paso a paso de la slide** sigue B1 y E4 a E9: la tarjeta muestra lo que hay que hacer, su título lo nombra y la
+  siguiente muestra el resultado.
 
-### Densidad (GUION D.13 y `REGLAS-DE-DENSIDAD-SLIDE.md`)
-- **Letra:** cuerpo 35,2 px; niveles 29,3 · 35,2 · 42,2 · 50,7. **Mínimo 28 px** en un renglón y **20 px** en lo que va
-  arriba o abajo de otro símbolo (exponentes, límites). La letra nunca se encoge para que algo quepa.
-- **Una tarjeta: 40 palabras de prosa o menos.** Un renglón de prosa: 70 caracteres o menos. El subtítulo: un renglón.
-- **Entre dos bloques de una tarjeta, 0,9 em o más.** Renglones apilados de una cuenta: 1 em entre ellos (D.8).
-- **Si la tarjeta va apretada y hay lugar,** primero más hueco entre renglones, después más relleno; si no alcanza, la
-  slide se parte. Cuando se quita algo, se devuelve el aire.
-- **Cada renglón dice solo lo nuevo.**
+### La instrucción y las notas
+- **S6 · La instrucción corta:** un verbo y, como mucho, lo que se busca («Simplifica», «Resuelve para x»); letras sueltas o
+  una expresión de 7 símbolos o menos. Los datos y toda expresión larga van en el área gris; lo que ya está ahí no se repite.
+  ↳ Revisión: `instruccion-corta.cjs` (y `slide-formatos.cjs` no la escribe si falla) · Origen: D.11.
+- **S7 · Notas en la slide solo si ayudan.** Una nota entre muchos números no se alcanza a leer: se quita o se reescribe en
+  una frase. Nota de un paso del ejemplo: solo si sin ella no se entiende, 8 palabras o menos, en la mitad de los pasos como
+  mucho (en la web, 6: E5).
+  ↳ Revisión: `notas-del-ejemplo` (amarillo) · Origen: D.4, D.12 (la ronda 2 de slides gana a la G.4 en la slide).
 
-### Notas en la slide (GUION D.4 y D.12)
-- **Solo si ayudan.** Una nota entre muchos números no se alcanza a leer: se quita o se reescribe en una frase.
-- **Nota de un paso del ejemplo:** solo si sin ella no se entiende, **8 palabras o menos**, y en la mitad de los pasos
-  como mucho.
+### Densidad y letra (detalle y medidas en `REGLAS-DE-DENSIDAD-SLIDE.md`)
+- **S8 · Letra:** cuerpo 35,2 px; niveles 29,3 · 35,2 · 42,2 · 50,7, tres como mucho por slide. Mínimo 28 px en un renglón
+  y 20 px en lo que va arriba o abajo de otro símbolo. La letra nunca se encoge para que algo quepa.
+  ↳ Revisión: `letra` (rojo) · Origen: decisión 10 del 5-dic, D.13.
+- **S9 · Ni amontonada ni vacía:** una tarjeta, 40 palabras de prosa o menos; un renglón de prosa, 70 caracteres o menos; el
+  subtítulo, un renglón; 65 palabras por slide como mucho; entre dos bloques de una tarjeta, 0,9 em o más.
+  ↳ Revisión: `den-tarjeta`, `den-renglon`, `den-subtitulo`, `den-aire` (todas en amarillo) · Origen: D.13.
+- **S10 · El aire se reparte en orden:** si la tarjeta va apretada y hay lugar, primero más hueco entre renglones (hasta 1,6
+  em), luego más relleno; si no alcanza, la slide se parte. Cuando se quita algo, se devuelve el aire.
+- **S11 · Renglones apilados de una cuenta, 1 em entre ellos.** ↳ Lo aplica: `slide-formatos.cjs` · Origen: D.8.
+- **S12 · Cada renglón dice solo lo nuevo;** la frase que se repite va una vez. ↳ Origen: D2 de densidad.
+- **S13 · Sin color en la cuenta** (C17), igual que en la web.
 
 ### Publicar
-- **Se compila solo lo que cambió** (`compila-slide.cjs` con su huella). Las vueltas grandes, de 3 en 3.
-- **La galería marca con «Cambió»** cada slide nueva o distinta, y entra a «Por votar» hasta que Chris la vota (D.10).
-- **Los votos de Chris son la referencia.** Lo que votó en una slide se aplica igual donde se repite la pregunta. Si una
-  regla de este documento contradice un voto, gana la regla (GUION E.6).
+- **S14 · Se compila solo lo que cambió** (`compila-slide.cjs` con su huella); las vueltas grandes, de 3 en 3. ↳ Origen: D.9.
+- **S15 · La galería marca «Cambió»** cada slide nueva o distinta, que entra a «Por votar» hasta que Chris la vota. ↳ Origen: D.10.
+- **S16 · Los votos de Chris son la referencia** donde se repite la misma pregunta; si una regla de este documento contradice
+  un voto, gana la regla. ↳ Origen: E.6.
 
 ---
 
 ## 7. Coli: el guion de «Explícame» y su voz
 
-### Qué dice y qué señala
-- **Coli explica todo ejemplo en pantalla (Chris, 9-dic).** Cada cuenta de un bloque la señala un paso cuando Coli la
-  explica; no basta con señalar la frase y decir el ejemplo de palabra (ARI-16 «se salta el área gris»). Lo revisa
-  `pasos.cjs` (error «Coli no señala ninguna cuenta del bloque»).
-- **El feedback de Chris se vuelve regla (Chris, 9-dic).** Cada corrección suya entra a este documento y, si se puede
-  medir, a la revisión automática (`pasos.cjs`, `lee-igual.cjs`, `un-paso.cjs`), para no volver a encontrarla en otra
-  lección. «Una sola cosa por paso» se mide con `voz-coli/herramientas/un-paso.cjs`.
-- **Una orden para todo el feedback (9-dic):** `node voz-coli/herramientas/feedback.cjs --todo` revisa las 219
-  lecciones contra las correcciones de Chris que se repetían (comprobar, «Aquí», `[serious]`, fracciones con «/», «PAA»
-  y «÷») y corre también `pasos.cjs`, `reglas.cjs`, `solo-lee.cjs`, `lee-igual.cjs` y `un-paso.cjs`. Se corre antes de
-  publicar una tanda y antes de grabar. Una corrección nueva de Chris que se pueda medir entra ahí el mismo día.
-- **Lo que Coli dice está en pantalla (9-dic).** Si una cuenta se quitó de la pantalla (por ejemplo, al quitar las notas
-  «Ver cálculo»), los pasos de Coli que la narraban se quitan o la cuenta vuelve a la fórmula del paso. `reglas.cjs`
-  marca en rojo el «trozo» que Coli resalta y que ya no está en su renglón.
-- **Lee igual, y después comenta (Chris, 8-dic, «tal cual, y después comentario»).** Coli resalta un renglón y PRIMERO
-  lo lee palabra por palabra, tal cual está en pantalla; DESPUÉS, solo si aporta, agrega un comentario corto. Los
-  números, signos y fórmulas se dicen como se hablan («x²» → «equis al cuadrado», «3 cm» → «tres centímetros»). Nunca
-  lo reemplaza con otras palabras ni le pone algo antes («Un error común:», «Los datos:»): si hay que decirlo distinto,
-  se corrige la pantalla, no la voz (GUION B.7, B.17 y F.5). Motivo: el alumno lee y oye a la vez; si no coinciden, se
-  le parte la atención y no sabe cuál frase es «la buena» (ARI-01: pantalla «Todo entero que sí se divide exactamente
-  entre 2.» y Coli decía «Un par se divide exacto entre dos»). Se mide con
-  `cantu-lessons/voz-coli/herramientas/lee-igual.cjs` (`--tanda1`, `--todas`, `--detalle`); los pasos que siguen en el
-  mismo renglón son su comentario y no se miden. Al corregir, se cambia y se regraba solo el paso que no cumple.
-  Si un renglón es tan largo que leerlo pasa el tope de la parte (≈ 2 min), se parte la pantalla.
-- **Sigue el orden de la página.** Al entrar a una parte: resalta el título y lo lee; luego la frase de entrada; luego
-  la segunda línea, y así. Nunca se salta un renglón (F.6).
-- **Anuncia cada subtítulo de tarjeta** antes de explicar su tarjeta, y narra cada ejemplo (8-dic).
-- **Ningún paso repite al anterior palabra por palabra** (8-dic).
-- **Narra lo que hay que hacer donde se va a hacer (Chris, 13-dic).** En cada tarjeta o renglón Coli dice qué se va a hacer
-  con lo que se ve; al avanzar, ya se ve hecho y Coli arranca desde ese resultado. Nunca narra en una tarjeta lo que se hizo
-  para llegar a ella, ni anuncia en el planteamiento lo que aún no se resuelve. Vale para el ejemplo guiado y para todo
-  procedimiento (GUION H23).
-- **Sus palabras siguen a cómo está escrita la cuenta en ese momento** (con «( … ) ÷ ( … )» ya no es «el numerador»,
-  GUION H25). Sin `[fast]` al inicio de un paso: se come la primera palabra (GUION H26).
-- **En el paso a paso, Coli señala la cuenta del paso,** no la descripción (F.8f). Resalta toda el área gris solo la
-  primera vez; las animaciones del paso traen sus recuadros (F.8).
-- **El paso a paso cierra con el resultado final:** Coli pasa a la tarjeta «Resultado final» y lo dice (F.8c).
-- **Al cerrar cada parte,** el presentador agrega «Cuando estés listo, pasamos al siguiente tema.» (o «…a la siguiente
-  lección.» en la última). El guion no lo repite (F.8i).
-- **Coli no agrega advertencias** que no están en pantalla, ni ejemplos, números o trucos que no estén ahí.
-- **Sin datos del sistema:** nada de ids, «S2.3», «ARI-02», «bloque» ni «en esta tarjeta».
+### Qué señala y qué dice
+- **K1 · Narra lo que hay que hacer donde se va a hacer (Chris, 13-dic).** En cada tarjeta o renglón, Coli dice qué se va a
+  hacer con lo que se ve; al avanzar, ya se ve hecho y Coli arranca desde ese resultado. Nunca explica en una tarjeta lo que
+  se hizo para llegar a ella, ni anuncia en el planteamiento lo que aún no se resuelve.
+  - Bien: en ¾ − ½, «Para restar, el medio se pasa a cuartos»; en ¾ − 2/4, «Ya con el mismo denominador, se restan los
+    numeradores».
+  - Mal: en ¾ − 2/4, «Para restar, el medio se pasa a cuartos».
+  ↳ Vale en: ejemplo guiado y todo procedimiento · Lo aplica: quien escribe el guion · Revisión: `narra-antes.cjs`
+  (amarillo) y `senala-paso.cjs` (rojo) · Origen: H23 y H16 (dicen lo mismo; la B.7 y la F.8f, que pedían explicar cada
+  paso sobre su fórmula, quedan sin efecto).
+- **K2 · Lo que señala es lo que lee: tal cual, y después comentario.** Coli resalta un renglón y primero lo lee palabra por
+  palabra; después, solo si aporta, un comentario corto. Si hay que decirlo distinto, se corrige la pantalla.
+  ↳ Revisión: `lee-igual.cjs` · Origen: B.7, B.17, F.5.
+- **K3 · Lo que Coli lee va dentro de lo resaltado.** En un paso con `trozo`, todo lo que dice de la fórmula está en el
+  pedazo resaltado, porque lo demás está en gris (B2).
+  ↳ Revisión: `trozo-lee.cjs` (amarillo) · Origen: H15, H24.
+- **K4 · Sigue el orden de la página.** Al entrar a una parte: resalta el título y lo lee, luego la frase de entrada, luego la
+  segunda línea; anuncia cada subtítulo de tarjeta antes de explicarla y narra cada ejemplo. Nunca se salta un renglón.
+  ↳ Revisión: `pasos.cjs` (rojo) · Origen: F.6, 8-dic.
+- **K5 · Explica cada cuenta del procedimiento** en su propio paso y señala el renglón de esa cuenta, no el título.
+  ↳ Revisión: `pasos.cjs` y `senala-gris.cjs` (rojo), `solo-lee.cjs` · Origen: H2, H22.
+- **K6 · Cada paso hace su acción y se une al anterior** con un conector natural («Con eso…», «Luego…», «Ya con…», «Para…»),
+  sin repetir el mismo paso tras paso; dice primero la acción del renglón y después lo que queda.
+  ↳ Revisión: a mano · Origen: H19 (sus ejemplos con «Ahora» chocan con K16: «Ahora» no se usa como conector).
+- **K7 · El título del paso no se lee como etiqueta** («Juntar las be: …»). ↳ Revisión: `etiqueta-paso.cjs` (rojo) · Origen: H17.
+- **K8 · Nunca dice solo un número:** dice qué es («be igual a cuatro»). ↳ Revisión: `pasos.cjs` · Origen: H1.
+- **K9 · El resultado de una cuenta se une con «da» o con un conector,** nunca con una coma ni pegado a una letra («da be»);
+  si el resultado es una fracción que se reduce, primero la fracción y luego lo que vale.
+  ↳ Revisión: `pasos.cjs` con `cuenta-sin-da.cjs` (aviso) · Origen: H11, H13, H21. Nunca se corrige en masa con un programa.
+- **K10 · Sus palabras siguen a cómo está escrita la cuenta** en ese momento (con «( … ) ÷ ( … )» ya no dice «el numerador»).
+  ↳ Origen: H25.
+- **K11 · Una inversión nunca pasa sin aviso:** Coli dice que la fracción se voltea y que la división se vuelve
+  multiplicación. ↳ Origen: H21.
+- **K12 · Lo que Coli dice está en pantalla;** no agrega advertencias, ejemplos, números ni trucos que no estén ahí.
+  ↳ Revisión: `reglas.cjs` (trozos) · Origen: 9-dic, B.14.
+- **K13 · El paso a paso cierra con el resultado final.** ↳ Origen: F.8c.
+- **K14 · Sin datos del sistema:** nada de ids, «S2.3», «ARI-02», «bloque» ni «en esta tarjeta».
 
 ### Cómo habla
-- **Apertura directa, sin fórmula.** Nada de «En esta parte…», «En esta lección…», «Vamos a…», «Ahora vas a…». Se
-  empieza por la regla, el caso o la definición, y no se repite la misma entrada en todas las partes (GUION B.8).
-- **Sin muletillas.** Vigila sobre todo: «Ojo» (una vez por lección como mucho), «Aquí», «Así», «Ahora», «Queda»,
-  «Fíjate», «O sea», «Aparte», «La clave», «El truco», «Mira», «Vamos a». No cambies una muletilla por otra (B.9).
-- **Tono plano y explicativo, ritmo ágil.** Ni lento ni de suspenso (B.10).
-- **Sin preguntas retóricas.** Solo se pregunta cuando de verdad se le pide pensar algo (B.11).
-- **Emoción solo para felicitar** al alumno, al terminar la lección o cuando acierta (B.12).
-- **El error común, con tono tranquilo:** «Un error común es…; lo correcto es…». Nunca «Eso está mal» ni «no hagas…».
-- **De «tú»,** español mexicano. Sin «¡Hola!» ni «Soy Coli».
-- **Todo como se dice en voz alta:** sin símbolos ni cifras en el texto que se graba. Las fórmulas en palabras, como
-  las leería un buen profe («equis al cuadrado», «a entre b», «menos cuatro»).
-- **La duración de hoy es la base.** Una parte no crece más de un 15 % salvo por un paso de procedimiento que faltaba.
+- **K15 · Apertura directa:** nada de «En esta parte…», «Vamos a…», «Ahora vas a…»; no se repite la misma entrada en todas
+  las partes. ↳ Revisión: `reglas.cjs` (rojo) · Origen: B.8.
+- **K16 · Sin muletillas:** «Ojo» una vez por lección como mucho; nunca «Aquí», «Ahora», «Fíjate», «O sea», «Mira», «La
+  clave», «El truco», «Vamos a» al arrancar una frase. No se cambia una muletilla por otra.
+  ↳ Revisión: `reglas.cjs` (rojo) · Origen: B.9.
+- **K17 · Tono plano y explicativo, ritmo ágil;** sin preguntas retóricas; emoción solo para felicitar; el error común con
+  tono tranquilo («Un error común es…; lo correcto es…»). ↳ Origen: B.10 a B.12, B.14.
+- **K18 · De «tú», español mexicano,** sin «¡Hola!» ni «Soy Coli». Todo como se dice en voz alta: sin símbolos ni cifras.
+  ↳ Revisión: `pasos.cjs`.
+- **K19 · La duración de hoy es la base:** una parte no crece más de 15 % salvo por un paso de procedimiento que faltaba.
+  ↳ Revisión: `reglas.cjs` (rojo desde 25 %) · Origen: B.6.
 
-### Las etiquetas de voz (GUION B.14 y F.8g)
-- **Pocas por paso (1 a 3),** donde cambia el ritmo.
-- **`[pause]`** al terminar cada oración dentro de un paso; `pausa-entre-oraciones.cjs` las agrega. Un `[pause]` al
-  final del paso no cuenta: las pausas entre pasos las pone el presentador (0,4 s en el mismo bloque, 1,2 s al cambiar
-  de bloque).
-- **`[warm]`** al abrir la parte. **`[fast]`** en lo mecánico. **`[slow]`** en el resultado o la regla que hay que
-  recordar. **`[curious]`** suave, solo si se le pide pensar. **`[happy]`** solo para felicitar.
-- **Nunca `[serious]`** (Chris: en el error común Coli parecía irritado).
-- **`t` es exactamente `dice` sin etiquetas;** `pasos.cjs` lo revisa.
+### Las etiquetas de voz
+- **K20 · Pocas por paso (1 a 3),** donde cambia el ritmo: `[warm]` al abrir la parte; `[fast]` en lo mecánico; `[pause]` al
+  terminar cada oración dentro de un paso; `[curious]` suave solo si se pide pensar; `[happy]` solo para felicitar.
+  ↳ Lo aplica: quien escribe el guion y `pausa-entre-oraciones.cjs` · Origen: B.14, F.8g.
+- **K21 · `[slow]` solo en la regla o la fórmula que hay que recordar,** nunca en el resultado de una cuenta ni después de un
+  paso con `[fast]`. ↳ Revisión: `pasos.cjs` (rojo, «frenón») · Origen: H12 (la v2 de este documento decía «en el resultado»).
+- **K22 · Nunca `[serious]`.** ↳ Revisión: `feedback.cjs` «serious» (rojo).
+- **K23 · Un paso de menos de 60 letras no lleva `[fast]`,** ni en el guion ni al grabar. ↳ Revisión: `pasos.cjs` (rojo) y
+  `mide-audio.cjs` · Origen: H18.
+- **K24 · `t` es exactamente `dice` sin etiquetas.** ↳ Revisión: `pasos.cjs`.
 
-### La voz «Rápida mexicana» (Chris, 8-dic)
-- **Modelo `eleven_v4_turbo`, idioma `es`, estabilidad 0.65,** con `[mexican accent]` y `[fast]` al inicio de cada
-  paso. Suena a unas 165 palabras por minuto.
-- **Esas dos etiquetas las pone el tutor de Moodle (0.10.5), no el guion.** No las escribas en `dice`. Si un paso ya
-  empieza con `[slow]` o `[fast]`, el tutor respeta el del guion y no agrega `[fast]`.
-- **Ese modelo no hace caso del ajuste de velocidad:** el ritmo sale de las etiquetas.
-- **Una sola voz y un solo modelo para todo.**
-
-### Pasos y audios (GUION B.18)
-- **Cada paso es su propio audio,** con un número fijo `"id": "S1-04"` que no cambia ni se reusa. Lo pone `pasos.cjs`;
-  nunca se escribe a mano.
-- **El audio se llama** `<LECCIÓN>/<LECCIÓN>_<id>__<huella>.mp3`; la huella sale del texto de `dice`.
-- **Para pedir una corrección basta con** «ALG-72, S1-04, dice mal tal palabra». Solo se regraba ese paso.
-- **Con errores de `pasos.cjs`, no se graba.** Se corre `pasos.cjs --todas --simular` cada vez que cambia una página
-  publicada o el motor de Studio.
-- **Se graba por tandas, con el sí de Chris.** La tanda 1 (ARI-01, ARI-16, ALG-12, ALG-65, ALG-72, GEO-11, GEO-45,
-  EST-13, EST-26 y FUN-08) espera su aprobación para liberar la siguiente.
+### Grabar
+- **K25 · La voz «Rápida mexicana»:** modelo `eleven_v4_turbo`, idioma `es`, estabilidad 0.65, una sola voz para todo. El
+  programa que graba (el tutor de Moodle, `voz-probar.php` y `regrabar-pasos.mjs`) agrega `[mexican accent]` a todo paso y
+  `[fast]` al inicio de los pasos de 60 letras o más que no empiezan ya con `[slow]` o `[fast]`. Esas dos no se escriben en
+  `dice`. El ritmo sale de las etiquetas (el modelo no hace caso del ajuste de velocidad).
+  ↳ Origen: 8-dic, H18. La H26 («sin `[fast]` al inicio») se retiró el 13-dic: la prueba con y sin la etiqueta sonó igual.
+- **K26 · Cada tanda grabada pasa por transcripción automática** y se compara con `t`: una palabra que falta o sobra se
+  regraba en ese paso. Después se mide el ritmo con `mide-audio.cjs` (±25 % contra la mediana de la lección).
+  ↳ Lo aplica: quien graba la tanda · Origen: Chris 13-dic (ARI-16, «se brinca una palabra»), H14.
+- **K27 · Cada paso es su propio audio** con su número fijo; se regraba solo el paso que cambió (`por-grabar.cjs`). Con
+  errores de `pasos.cjs`, no se graba; se graba por tandas, con el sí de Chris.
+  ↳ Origen: B.18.
 
 ### El guion por bloque («Pregúntale a Coli»)
-- **Cada guion es autocontenido:** nunca «como vimos arriba», «en el bloque anterior» ni «a continuación». Así, si
-  cambia un bloque, solo se regraba ese.
-- **De 2 a 5 frases** por bloque (unos 250 a 350 caracteres); la presentación de una parte, de 1 a 3 frases.
-- **Valen las mismas reglas de tono y de muletillas** que en «Explícame».
+- **K28 · Cada guion es autocontenido** (nunca «como vimos arriba»), de 2 a 5 frases por bloque; valen las reglas de tono y
+  muletillas. ↳ Revisión: `guiones-bloque.cjs`.
+
+### Lo que hace el presentador (no el guion)
+- **K29 · Resaltar:** lo que Coli señala en negro normal, sin negritas; todo lo demás de la cuenta, también lo ya explicado,
+  en gris claro #AEB6C3; lo invisible (`\phantom`) se queda invisible. ↳ `presentador.js` (`enfocaProc`, `atenua`) · Origen: H24.
+- **K30 · El recuadro de Coli tiene aire** (14 px, 9 en una pieza pequeña) y no se encima a un número de sección. ↳ Origen: H4.
+- **K31 · Al saltar de columna, lo señalado queda a la vista** (a un tercio de la pantalla). ↳ Origen: H6.
+- **K32 · Pausas entre pasos:** 0,4 s en el mismo bloque y 1,2 s al cambiar de bloque o tras el resultado; el `[pause]` al
+  final de un paso no cuenta. ↳ Origen: F.8g.
+- **K33 · Cierre de cada parte:** «Cuando estés listo, pasamos al siguiente tema.» (o «…a la siguiente lección.»); el guion no
+  lo repite. ↳ Origen: F.8i.
 
 ---
 
@@ -471,6 +528,13 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
    **Recomendación:** cambiar los tres primeros a «examen de admisión» (por ejemplo «Nivel examen»), y dejar PAA solo en
    la descripción de Google, que no es parte del curso y sí ayuda a que encuentren la página.
 
+3. **Los 203 ejemplos guiados que siguen el modelo viejo de tarjeta** (B1). Se pasan al modelo nuevo por tandas, con su
+   guion, y se graba una sola vez al final; antes de grabar se le dice a Chris el gasto estimado. Plan:
+   `/mnt/project-files/reglas-mate/` (reporte del 13-dic).
+4. **«Ahora» como conector.** La H19 (10-dic) dio ejemplos con «Ahora que…», y la revisión de muletillas (K16) marca hoy 56
+   lecciones. Este documento deja K16 como manda (sin «Ahora»); se corrige en la misma tanda que el punto 3, para grabar una
+   sola vez.
+
 ---
 
 ## 13. Contradicciones que ya se resolvieron
@@ -485,7 +549,6 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Cuentas largas | 21.6 del DISEÑO: repetir el sujeto | La cadena; repetir solo al despejar | G.3 (5-dic) |
 | Título del paso | 2 a 4 palabras (27.3) | 2 a 5, en infinitivo | G.4 (5-dic) |
 | Texto bajo el título del paso | Hasta 30 palabras (27.5); 3 a 6 en cada paso (E.7) | 6 o menos, solo si hace falta | G.4 corrige la E.7 (5-dic) |
-| Notas del paso en la slide | G.4: 6 palabras | 8 palabras, en la mitad de los pasos como mucho | La G misma dice que la ronda 2 de slides (D.12) gana donde choquen |
 | Nota del resultado | D.12: la comprobación en 12 palabras | La respuesta con sus unidades en la nota verde; «Comprobar» es paso propio | D.17 y G.4 son más específicas y posteriores |
 | Pregunta del planteamiento | 25 palabras (27.2) | En la tarjeta del problema, no en el paso 0 | G.6 y ronda 2 (4 y 5-dic) |
 | Tarjeta del problema | Una por área (`cfig-…`, `cdat-…`, la de Funciones) | Una sola para todas | G.6 (5-dic) |
@@ -500,6 +563,14 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Velocidad de la voz | F.8e: ElevenLabs a 1,2 y siete velocidades | En Moodle, el modelo v4 turbo con `[fast]`; el alumno elige Normal, Rápida o Más rápida | Voz «Rápida mexicana» y tutor 0.10.5 (8-dic). La F.8e describe el prototipo |
 | Quién aprueba grabar | «Hasta que Pato apruebe» (GUION C) | Chris | Desde el 3-dic todas las líneas las lleva la Cuenta Chris, y Chris aprueba la tanda 1 |
 | Git en los hilos | «Sin git: la cabina commitea» (GUION C, contratos de Studio y Lecciones) | Los hilos administran git y fusionan sus PR | Instrucciones del proyecto (diciembre) |
+| Qué muestra una tarjeta del ejemplo guiado | El paso ya hecho (EJEMPLO-GUIADO, la 27; ALG-72) | Lo que hay que hacer (B1) | Chris, 13-dic, decisión 1 |
+| Qué explica Coli en el paso a paso | B.7 y F.8f: cada paso sobre su fórmula | Lo que hay que hacer, donde se hace (K1) | H23 y decisión 1 (13-dic) |
+| El paso 0 | D.12 y D8 de densidad: una nota del primer movimiento sí puede ir | Solo el problema y la pregunta (E3) | Chris, 13-dic, decisión 2 |
+| El énfasis | H3: «con color o negrita»; H15: gris #6b7588; H5: lo ya explicado en negro | Negro normal y gris claro #AEB6C3, sin negritas (B2, K29) | G.2 y H24 (13-dic) |
+| `[slow]` | v2 de este documento: «en el resultado» | Nunca en el resultado (K21) | H12 (10-dic) |
+| `[fast]` al inicio del paso | H26 (13-dic): nunca | El programa que graba lo pone en pasos de 60 letras o más; la transcripción de cada tanda cuida las palabras (K25, K26) | Chris, 13-dic, decisión 3 |
+| Notas del paso en la slide | G.4: 6 palabras, una medida para web y slide | 8 palabras en la slide, en la mitad de los pasos como mucho (S7); 6 en la web (E5) | La ronda 2 de slides (D.12), votada por Chris, gana donde choque con la G |
+| Subtítulo de la slide del problema | D.3: «Problema N de M» | Sin subtítulo (S2) | D.12 (4-dic, noche) |
 | Retro de quizzes | Errores frecuentes (v1.5); descarte de opciones (v1.7) | Solo la respuesta correcta | Manuales v1.6 y v1.8 (27-nov) |
 
 ---
@@ -508,13 +579,14 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 
 | Tema | Archivo |
 |---|---|
-| Reglas de lecciones y de Coli, con las palabras de Chris | `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md` |
+| Historial de las reglas de lecciones y de Coli, con las palabras de Chris (no se lee para trabajar) | `cantu-lessons/voz-coli/REGLAS-DEL-GUION.md` |
 | Las 10 decisiones del 5-dic | `cantu-lessons/docs/referencias/AUDITORIA-DE-REGLAS-2026-12-04.md` |
-| Densidad de la slide | `cantu-lessons/docs/referencias/REGLAS-DE-DENSIDAD-SLIDE.md` |
+| Medidas de densidad de la slide (historial; las reglas, en S8 a S12) | `cantu-lessons/docs/referencias/REGLAS-DE-DENSIDAD-SLIDE.md` |
 | Escritura de Cálculo | `cantu-lessons/docs/referencias/TABLA-DE-ESCRITURA-CALCULO.md` |
 | Procedimientos largos por partes | `cantu-lessons/docs/referencias/REGLA-PROCEDIMIENTOS-POR-PARTES.md` |
 | El porqué de cada regla vieja (regla 29, sistema web y slide) | `cantu-lessons/docs/DISENO-DE-LECCIONES.md` |
-| Guion por bloque y fórmulas en voz alta | `cantu-lessons/voz-coli/GUIA-DE-ESTILO.md` (donde choque con el GUION, manda el GUION) |
+| Guion por bloque y fórmulas en voz alta | `cantu-lessons/voz-coli/GUIA-DE-ESTILO.md` (donde choque, manda este documento) |
+| Por qué se repetían los errores (13-dic) | `/mnt/project-files/reglas-mate/REPORTE-REGLAS-MATE-2026-12-13.md` |
 | Retro de Matemáticas | `cantu-quizzes-latex/PAA/Examen Simulador PAA (Aprende Libre)/manual-retroalimentacion.md` |
 | Retro de Español | `cantu-quizzes-latex/PAA/MANUAL-RETRO-ESPANOL.md` |
 | Contrato de los talleres de quizzes | `cantu-quizzes-latex/AGENTS.md` |

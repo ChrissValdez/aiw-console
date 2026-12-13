@@ -273,8 +273,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   - Bien (GEO-21, el semicírculo): «r = 12/2 = 6 | la mitad del diámetro» → [A = πr²/2] «usamos esta fórmula» →
     «A = π(6²)/2 | r = 6» → «= 36π/2» → «= 18π».
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
-  - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos». La slide lleva los mismos
-    renglones que la web (E10): si no caben, la slide se parte (S10); la fórmula no se esconde en un rótulo.
+  - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
+    renglones que la web (E10); si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
+    por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Rectángulo, \(A = bh\):»).
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
   - **El cuadro de las fórmulas y los datos (Chris, 13-dic):** un solo cuadro blanco con dos columnas, «Las fórmulas» a la
@@ -841,7 +842,7 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Gris y tarjeta en español | Identidad del 25-nov: «tres tintas y nada más», «sin cajas ni tarjetas» | Gris en lo descartado (ESP-L4); tarjeta del ancho de mate (ESP-L28) | Chris, 13-dic, decisión 5 de español |
 | Secciones de una lección de español | ESTR 3: cuatro | De cuatro a seis (ESP-L8) | ESTR 23 (10-dic) |
 | Lección modelo de Coli en español | ESP-06 (`coli/ESP-06.html`) | Los guiones de `coli/guiones/` (ESP-L38) | `coli/LEEME.md` (10-dic) |
-| Fórmula en la slide | C31 v3.4: si no cabe, la fórmula va en el rótulo | Los mismos renglones que la web; si no caben, se parte la slide | E10 y S10, votadas por Chris; el rótulo lo puso un hilo (v3.5) |
+| Fórmula en la slide | C31 v3.5: nunca en el rótulo | En el ejemplo guiado, los mismos renglones que la web (E10); en la slide de una explicación, que resume, la fórmula en el rótulo | E10 es de la sección 4 (ejemplo guiado); la v3.5 la estiró de más (v3.6) |
 | Cómo dice Coli la fórmula en la cuenta | C31 v3.4: «base por altura, doce por cinco» | Lee el renglón tal cual y dice de dónde sale el valor | K2; la pantalla ya trae la fórmula en recuadro (v3.5) |
 | Siglas en voz | K2: leer tal cual | Se dicen completas (K18) | K18 es de Chris (13-dic) y más específica |
 | La frase del dibujo | DISEÑO v152, regla 46.3 | T12, con el mismo texto | El DISEÑO es historial desde la v3 |

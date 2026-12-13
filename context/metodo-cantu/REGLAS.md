@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.4 · 13 de diciembre de 2026 · Cuenta Chris.** Todo problema con fórmulas sigue el método de Chris: primero las
+> fórmulas, escritas; luego los datos; luego el cálculo (C31, nueva). Salió de la corrección de Chris a GEO-21 el 13-dic
+> («todo el procedimiento asume que ya te sabes la fórmula»), y vale también para materias nuevas, como física.
+>
 > **v3.3 · 13 de diciembre de 2026 · Cuenta Chris.** Coli señala y explica toda figura (K35, nueva), de la corrección de
 > Chris a las barras de ARI-16; la pidió agregar el 13-dic.
 >
@@ -232,13 +236,33 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **C30 · Un solo dibujador de gráficas** para web y slide (`plano.mjs`), con ejes con nombre y unidad, escala propia por eje,
   varias curvas con su nombre, punto hueco y relleno, y regiones sombreadas. ↳ Origen: decisión 8 del 5-dic.
 
+
+### Problemas con fórmulas
+- **C31 · Primero las fórmulas, luego los datos, luego el cálculo (Chris, 13-dic).** Todo problema que se resuelve con una o
+  más fórmulas (áreas, perímetros, volúmenes, Pitágoras, pendiente, distancia, interés, media, probabilidad; en física,
+  velocidad o fuerza) va en tres tiempos, en este orden: (1) «La fórmula» o «Las fórmulas»: cada fórmula que se usará,
+  escrita en letras y con su nombre; (2) «Los datos»: lo que da el problema, uno por renglón y con su letra; (3) el cálculo:
+  lo que falta se saca de los datos con esas fórmulas. Ninguna cuenta usa una fórmula que no se haya escrito antes en ese
+  problema, aunque la sección la haya explicado arriba.
+  - Bien (GEO-21, el semicírculo): «Las fórmulas: A = bh (área del rectángulo), A = πr² (área del círculo)» → «Los datos:
+    b = 12, h = 5, d = 12» → «12(5) = 60 | base por altura», «r = 12/2 = 6», «π(6²)/2 | πr², entre 2».
+  - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
+  - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos». En la slide, si no cabe un
+    renglón más, la fórmula va en el rótulo del renglón donde se usa («Semicírculo, mitad de πr²:»).
+  - Coli lee cada fórmula con su nombre al llegar a ella («El área del círculo es a igual a pi por erre al cuadrado») y, en
+    la cuenta, dice qué fórmula usa («base por altura, doce por cinco, da sesenta»).
+  ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
+  quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
+  `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo
+  demás se calcula sobre los datos y las fórmulas»).
 ---
 
 ## 4. El ejemplo guiado
 
 - **E1 · Va al final de la lección,** con el modelo de tarjeta de B1.
-- **E2 · La tarjeta del problema es una sola para todas las áreas:** título = el tema; la instrucción corta (S6); los datos en
-  una losa gris «Los datos», uno por renglón, «dato: valor», sin negritas; la figura si la hay. Con figura: el problema a lo
+- **E2 · La tarjeta del problema es una sola para todas las áreas:** título = el tema; la instrucción corta (S6); si el problema usa
+  fórmulas, arriba de los datos van «La fórmula» o «Las fórmulas» (C31); los datos en una losa gris «Los datos», uno por
+  renglón, «dato: valor», sin negritas; la figura si la hay. Con figura: el problema a lo
   largo arriba con la pregunta en negritas (único texto en negrita fuera del resultado), y abajo los datos a la izquierda y
   la figura a la derecha. En la web, la tarjeta entra en lugar del enunciado suelto.
   ↳ Vale en: web y slide · Origen: G.6.

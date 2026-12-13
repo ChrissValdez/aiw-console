@@ -129,6 +129,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ### Color y negrita (GUION G.2, Chris 3 y 5-dic)
 - **Sin color en la cuenta, en web y slide.** Lo que se trabaja va en negro; lo demás, en gris claro (#AEB6C3).
+- **Cuando Coli resalta (Chris, 13-dic):** lo resaltado en negro normal, sin negritas, y todo lo demás de la cuenta en gris
+  claro (#AEB6C3), también lo ya explicado (GUION H24).
 - **Se acabaron los colores de bloque** y las reglas viejas 356, 372, 159 y 41.12 del DISEÑO.
 - **La negrita, solo en el resultado final** (el renglón del recuadro verde). Ni la pieza que se opera, ni el paso
   entero, ni el planteamiento, ni un número suelto.
@@ -282,6 +284,12 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   la segunda línea, y así. Nunca se salta un renglón (F.6).
 - **Anuncia cada subtítulo de tarjeta** antes de explicar su tarjeta, y narra cada ejemplo (8-dic).
 - **Ningún paso repite al anterior palabra por palabra** (8-dic).
+- **Narra lo que hay que hacer donde se va a hacer (Chris, 13-dic).** En cada tarjeta o renglón Coli dice qué se va a hacer
+  con lo que se ve; al avanzar, ya se ve hecho y Coli arranca desde ese resultado. Nunca narra en una tarjeta lo que se hizo
+  para llegar a ella, ni anuncia en el planteamiento lo que aún no se resuelve. Vale para el ejemplo guiado y para todo
+  procedimiento (GUION H23).
+- **Sus palabras siguen a cómo está escrita la cuenta en ese momento** (con «( … ) ÷ ( … )» ya no es «el numerador»,
+  GUION H25). Sin `[fast]` al inicio de un paso: se come la primera palabra (GUION H26).
 - **En el paso a paso, Coli señala la cuenta del paso,** no la descripción (F.8f). Resalta toda el área gris solo la
   primera vez; las animaciones del paso traen sus recuadros (F.8).
 - **El paso a paso cierra con el resultado final:** Coli pasa a la tarjeta «Resultado final» y lo dice (F.8c).

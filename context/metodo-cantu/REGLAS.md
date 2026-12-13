@@ -1,5 +1,12 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.5 · 13 de diciembre de 2026 · Cuenta Chris.** Revisión de todas las reglas contra las correcciones de Chris del
+> 13-dic (siglas, para qué, figuras, la frase del dibujo y el método de fórmulas), para que ninguna se contradiga. C31 suma
+> «usamos esta fórmula» en recuadro y la sustitución debajo; C3 y C26, el paso intermedio al pasar π a decimal; C10, la
+> excepción del recuadro de la fórmula; C15, la sustitución; K2, las siglas; K19, el tope de 1,800 letras; K35, cómo se
+> agrega la figura sin crecer la parte; y la frase del dibujo entra como T12 (vivía en el DISEÑO, que es historial). Lo pidió
+> Chris el 13-dic («no quiero reglas que se contradigan»). El reporte: `/mnt/project-files/formulas-primero/REVISION-REGLAS-v3.5.pdf`.
+>
 > **v3.4 · 13 de diciembre de 2026 · Cuenta Chris.** Todo problema con fórmulas sigue el método de Chris: primero las
 > fórmulas, escritas; luego los datos; luego el cálculo (C31, nueva). Salió de la corrección de Chris a GEO-21 el 13-dic
 > («todo el procedimiento asume que ya te sabes la fórmula»), y vale también para materias nuevas, como física.
@@ -141,6 +148,11 @@
   ↳ Vale en: web y la slide del problema · Revisión: a mano · Origen: B.16.
 - **T10 · El título de la lección no lleva «Explícame».** ↳ Origen: B.16.
 - **T11 · Sin secciones opcionales nuevas** sin pedirlo a Chris. ↳ Origen: 8-dic.
+- **T12 · Debajo de todo dibujo con medidas va la frase del dibujo,** con este texto exacto: «**Del dibujo solo valen los
+  datos marcados:** las medidas y los ángulos. Medirlo con regla no cuenta.» «Los datos» de un problema (C31) salen solo de
+  lo marcado.
+  ↳ Vale en: web y slide · Lo aplica: quien escribe la pantalla · Origen: DISEÑO v152, regla 46.3 (13-dic), que se trae aquí
+  porque el DISEÑO es historial.
 
 ---
 
@@ -157,7 +169,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` (criba, a mano) · Origen: A.3.
 - **C3 · Una sola cosa por paso,** también con una flecha: pasar a común denominador es un paso y restar es otro.
   - Bien: ¾ − ½ → ¾ − 2/4 → ¼. Mal: ¾ − ½ → ¼.
-  ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` · Origen: Chris 9-dic.
+  - Cambiar una letra o una constante por su valor también es un paso: 60 + 18π → 60 + 18(3.1416) → 60 + 56.55 (C26).
+    Mal (GEO-21 antes): 60 + 18π → 60 + 56.5.
+  ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` · Origen: Chris 9-dic; el ejemplo de π, Chris 13-dic (GEO-21).
 - **C4 · Primero el problema, después el procedimiento.** El primer renglón de un ejemplo es el problema tal cual; dos
   caminos van en dos columnas, cada una con su área gris que empieza con el mismo problema y su título con el concepto
   completo y su sigla.
@@ -179,7 +193,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   flechas en cruz son solo del zigzag.
   ↳ Revisión: a mano · Origen: H21.
 - **C10 · Ningún recuadro fijo además del de Coli.** El énfasis estático de la pantalla va en gris (lo que no cambia) y
-  tinta (lo que cambia), nunca en un borde. Excepciones escritas en el detector (la casilla de ALG-05, los círculos de ALG-65).
+  tinta (lo que cambia), nunca en un borde. Excepciones escritas en el detector (la casilla de ALG-05, los círculos de ALG-65)
+  y el recuadro de la fórmula que se usa en un problema (C31, clase `uf`), que pidió Chris el 13-dic.
   ↳ Revisión: `cajas-fijas.cjs` · Origen: H3 (su frase «con color o negrita» queda sin efecto por G.2).
 - **C11 · Comprobar sale del resultado y lo dice.** El primer renglón de una comprobación dice qué se comprueba con el
   resultado; el comentario del paso «Comprobar» empieza con «Si…».
@@ -193,9 +208,10 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **C14 · Cuando se calcula, cadena:** la partida sola en el primer renglón, en la columna de las expresiones, y cada
   renglón de abajo empieza con «=». Nunca dos «=» en un renglón.
   ↳ Vale en: web y slide · Revisión: regla 29 (rojo) y `cadena-partida-5` · Origen: G.3.
-- **C15 · Se repite el lado izquierdo solo cuando cambia la ecuación entera** (despejar: «5b = 56», luego «b = 11.2»). En el
-  ejemplo guiado, si a la izquierda está la incógnita, cada paso es la ecuación completa.
-  ↳ Origen: G.3 y D.15 (dicen lo mismo).
+- **C15 · Se repite el lado izquierdo solo cuando cambia la ecuación entera** (despejar: «5b = 56», luego «b = 11.2») o al
+  sustituir en una fórmula (C31: debajo de «A = bh» va «A = 12(5)», y de ahí la cadena con «=»). En el ejemplo guiado, si a
+  la izquierda está la incógnita, cada paso es la ecuación completa.
+  ↳ Origen: G.3 y D.15 (dicen lo mismo); la sustitución, Chris 13-dic (GEO-21).
 - **C16 · La leyenda de un renglón va al margen,** con su raya, todas a la misma altura. ↳ Origen: regla 29.
 
 ### Color y negrita
@@ -221,7 +237,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   ↳ Revisión: `feedback.cjs` «fraccion» (rojo).
 - **C25 · Raíz con índice:** `{}^{3}\!\sqrt{…}` con un solo `\!`. **El ±:** `\pm` normal (lo acomoda el motor). ↳ Origen: D.5, D.6.
 - **C26 · El resultado con medida:** la cuenta sin unidad; el resultado exacto y luego «≈» con su unidad; si el problema no
-  dice, a dos decimales.
+  dice, a dos decimales. Al pasar π (o una raíz) a decimal, primero el renglón con el valor puesto y después la cuenta
+  (C3); π vale lo que diga el problema y, si no dice, 3.1416.
+  ↳ Origen: 5-dic; el paso de π, Chris 13-dic (GEO-21: «debió haber cambiado 18 (3.1416) en un paso intermedio»).
 - **C27 · Cálculo integral y Ecuaciones diferenciales:** la tabla T1 a T12 (`cantu-lessons/docs/referencias/
   TABLA-DE-ESCRITURA-CALCULO.md`), con su revisión `escritura-calculo`. En corto: `\operatorname{sen}`, `\ln`, `\log_b`,
   «lim» sin acento, `y'`, `\displaystyle\int … \,dx`, `+ C`, `[F(x)]_a^b`, intervalos con `\cup`, `\to` solo para «tiende a»
@@ -244,13 +262,19 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   escrita en letras y con su nombre; (2) «Los datos»: lo que da el problema, uno por renglón y con su letra; (3) el cálculo:
   lo que falta se saca de los datos con esas fórmulas. Ninguna cuenta usa una fórmula que no se haya escrito antes en ese
   problema, aunque la sección la haya explicado arriba.
-  - Bien (GEO-21, el semicírculo): «Las fórmulas: A = bh (área del rectángulo), A = πr² (área del círculo)» → «Los datos:
-    b = 12, h = 5, d = 12» → «12(5) = 60 | base por altura», «r = 12/2 = 6», «π(6²)/2 | πr², entre 2».
+  - **Al usar una fórmula (Chris, 13-dic):** primero un renglón con la fórmula sola en un recuadro (la excepción de C10) y
+    al margen «usamos esta fórmula»; debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar y al
+    margen de dónde sale cada valor («r = 6»); luego la cadena (C14, C15). Lo que se calcula antes (el radio) va antes del
+    recuadro.
+  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6 | la mitad del diámetro» → [A = πr²/2] «usamos esta fórmula» →
+    «A = π(6²)/2 | r = 6» → «= 36π/2» → «= 18π».
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
-  - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos». En la slide, si no cabe un
-    renglón más, la fórmula va en el rótulo del renglón donde se usa («Semicírculo, mitad de πr²:»).
-  - Coli lee cada fórmula con su nombre al llegar a ella («El área del círculo es a igual a pi por erre al cuadrado») y, en
-    la cuenta, dice qué fórmula usa («base por altura, doce por cinco, da sesenta»).
+  - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos». La slide lleva los mismos
+    renglones que la web (E10): si no caben, la slide se parte (S10); la fórmula no se esconde en un rótulo.
+  - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
+    erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
+  - Dónde va el bloque de «Las fórmulas» y «Los datos» (dos columnas o uno debajo del otro) lo decide Chris (sección 12,
+    punto 5); mientras, vale cualquiera de los dos.
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo
@@ -367,7 +391,8 @@ web (secciones 2 a 5).
   (amarillo) y `senala-paso.cjs` (rojo) · Origen: H23 y H16 (dicen lo mismo; la B.7 y la F.8f, que pedían explicar cada
   paso sobre su fórmula, quedan sin efecto).
 - **K2 · Lo que señala es lo que lee: tal cual, y después comentario.** Coli resalta un renglón y primero lo lee palabra por
-  palabra; después, solo si aporta, un comentario corto. Si hay que decirlo distinto, se corrige la pantalla.
+  palabra; después, solo si aporta, un comentario corto. Si hay que decirlo distinto, se corrige la pantalla. Las siglas,
+  los símbolos y las cifras se leen como se dicen en voz alta (K18): «MCM» en pantalla se lee «mínimo común múltiplo».
   ↳ Revisión: `lee-igual.cjs` · Origen: B.7, B.17, F.5.
 - **K3 · Lo que Coli lee va dentro de lo resaltado.** En un paso con `trozo`, todo lo que dice de la fórmula está en el
   pedazo resaltado, porque lo demás está en gris (B2).
@@ -400,7 +425,10 @@ web (secciones 2 a 5).
   Chris 13-dic, ARI-16 («no explica por qué se multiplica»).
 - **K35 · Toda figura la señala y la explica Coli.** Una figura (dibujo, barras, gráfica, diagrama) nunca se brinca: Coli la
   encierra y dice qué muestra y cómo se lee, parte por parte si tiene varias (en barras, cada barra con su fracción). Cuenta
-  como la explicación de un renglón de procedimiento: si la parte llega al tope de duración, se recorta otra cosa.
+  como la explicación de un renglón de procedimiento: si la parte llega al tope de duración (K19), se recorta otra cosa.
+  - Para no crecer la parte: si ya hay un paso que explica la figura y hoy señala otro renglón de texto, ese paso pasa a
+    señalar la figura en lugar de agregar uno. Un paso que señala una cuenta o un enunciado no se mueve (K5): para la
+    figura se agrega un paso corto.
   - Bien (ARI-16, barras de doceavos): «Cada barra tiene doce partes: un cuarto son tres doceavos» · «Y un sexto son dos» ·
     «Juntos son cinco doceavos», cada frase con su barra encerrada.
   - Mal: leer el texto de abajo de la figura sin encerrarla.
@@ -426,8 +454,11 @@ web (secciones 2 a 5).
   - Una sigla entre paréntesis después de su nombre («mínimo común múltiplo (mcm)») no se lee.
   ↳ Revisión: `pasos.cjs` (cifras y símbolos); `reglas.cjs` (aviso «sigla») y `lee-igual.cjs` (leen «mcm» y «mcd» como el
   término completo) · Origen: Chris 13-dic, ARI-16 («El mcm de cuatro y seis…» → «El mínimo común múltiplo…»).
-- **K19 · La duración de hoy es la base:** una parte no crece más de 15 % salvo por un paso de procedimiento que faltaba.
-  ↳ Revisión: `reglas.cjs` (rojo desde 25 %) · Origen: B.6.
+- **K19 · La duración de hoy es la base:** una parte no crece más de 15 % salvo por un paso que faltaba (de procedimiento,
+  de figura K35 o de fórmula C31), y nunca pasa de 1,800 letras narradas (unos 2 minutos; la meta es 1,500). Si un paso
+  que falta no cabe, se recorta otra cosa de la parte.
+  ↳ Revisión: `reglas.cjs` (rojo desde 25 %) y `pasos.cjs` (rojo arriba de 1,800 letras) · Origen: B.6; el tope, la guía de
+  revisión de la noche (`GUIA-REVISION-NOCHE.md`).
 
 ### Las etiquetas de voz
 - **K20 · Pocas por paso (1 a 3),** donde cambia el ritmo: `[warm]` al abrir la parte; `[fast]` en lo mecánico; `[pause]` al
@@ -758,6 +789,13 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
 4. **«Ahora» como conector.** La H19 (10-dic) dio ejemplos con «Ahora que…», y la revisión de muletillas (K16) marca hoy 56
    lecciones. Este documento deja K16 como manda (sin «Ahora»); se corrige en la misma tanda que el punto 3, para grabar una
    sola vez.
+5. **El bloque de «Las fórmulas» y «Los datos» (C31).** Chris propuso (13-dic) una tabla de dos columnas: las fórmulas a la
+   izquierda y los datos a la derecha; en celular, las fórmulas arriba y los datos abajo. Está de prueba en GEO-21.
+   **Recomendación:** aprobarla para todas las lecciones, porque cabe en celular sin moverse de lado y junta en un vistazo
+   lo que se usa y lo que se tiene.
+6. **La fórmula en la retro de los quizzes de mate.** C31 vale en lecciones y slides; el manual de retro (sección 8) pide
+   «el planteamiento, un dato por renglón», sin la fórmula. **Recomendación:** que las retros nuevas y las que se toquen
+   escriban la fórmula antes de los datos, sin una vuelta en masa a las 5,827, porque el tope de 130 palabras ya va justo.
 
 ---
 
@@ -801,6 +839,11 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Gris y tarjeta en español | Identidad del 25-nov: «tres tintas y nada más», «sin cajas ni tarjetas» | Gris en lo descartado (ESP-L4); tarjeta del ancho de mate (ESP-L28) | Chris, 13-dic, decisión 5 de español |
 | Secciones de una lección de español | ESTR 3: cuatro | De cuatro a seis (ESP-L8) | ESTR 23 (10-dic) |
 | Lección modelo de Coli en español | ESP-06 (`coli/ESP-06.html`) | Los guiones de `coli/guiones/` (ESP-L38) | `coli/LEEME.md` (10-dic) |
+| Fórmula en la slide | C31 v3.4: si no cabe, la fórmula va en el rótulo | Los mismos renglones que la web; si no caben, se parte la slide | E10 y S10, votadas por Chris; el rótulo lo puso un hilo (v3.5) |
+| Cómo dice Coli la fórmula en la cuenta | C31 v3.4: «base por altura, doce por cinco» | Lee el renglón tal cual y dice de dónde sale el valor | K2; la pantalla ya trae la fórmula en recuadro (v3.5) |
+| Siglas en voz | K2: leer tal cual | Se dicen completas (K18) | K18 es de Chris (13-dic) y más específica |
+| La frase del dibujo | DISEÑO v152, regla 46.3 | T12, con el mismo texto | El DISEÑO es historial desde la v3 |
+| Recuadro fijo | C10: ningún borde | Ningún borde salvo las excepciones, ahora con el de la fórmula (C31) | Chris, 13-dic («en recuadro o circulado: utilizamos esta fórmula») |
 
 ---
 

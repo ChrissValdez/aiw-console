@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.6 · 13 de diciembre de 2026 · Cuenta Chris.** Chris aprobó (13-dic, «sí») el cuadro de dos columnas de C31 para
+> todas las lecciones, y que la retro de los quizzes de mate escriba la fórmula antes de los datos solo en las retros nuevas
+> o que se corrijan (sección 8). Salen de la sección 12 los puntos 5 y 6.
+>
 > **v3.5 · 13 de diciembre de 2026 · Cuenta Chris.** Revisión de todas las reglas contra las correcciones de Chris del
 > 13-dic (siglas, para qué, figuras, la frase del dibujo y el método de fórmulas), para que ninguna se contradiga. C31 suma
 > «usamos esta fórmula» en recuadro y la sustitución debajo; C3 y C26, el paso intermedio al pasar π a decimal; C10, la
@@ -273,8 +277,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     renglones que la web (E10): si no caben, la slide se parte (S10); la fórmula no se esconde en un rótulo.
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
-  - Dónde va el bloque de «Las fórmulas» y «Los datos» (dos columnas o uno debajo del otro) lo decide Chris (sección 12,
-    punto 5); mientras, vale cualquiera de los dos.
+  - **El cuadro de las fórmulas y los datos (Chris, 13-dic):** un solo cuadro blanco con dos columnas, «Las fórmulas» a la
+    izquierda y «Los datos» a la derecha, cada renglón con su leyenda al margen («rectángulo», «base»); en celular, las
+    fórmulas arriba y los datos abajo. Pieza de referencia: GEO-21, S1 (clase `.fd`).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo
@@ -526,6 +531,8 @@ web (secciones 2 a 5).
 - **Escritura:** multiplicar con paréntesis, fracciones con `\dfrac`, sin `\div` ni «mod»; las mismas reglas de la
   sección 3.
 - **Lo mecánico lo revisa** `retro.py verificar`.
+- **Problemas con fórmulas (C31, Chris 13-dic):** en el planteamiento, la fórmula va antes de los datos. Vale para las
+  retros nuevas y las que se corrijan; no hay vuelta en masa a las que ya están.
 
 ### Español (manual v1.8, Chris 27-nov)
 - **Cuatro piezas, en orden:** Tipo de pregunta · Dónde lo dice el texto · Por qué (solo si hace falta) · Respuesta.
@@ -789,13 +796,8 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
 4. **«Ahora» como conector.** La H19 (10-dic) dio ejemplos con «Ahora que…», y la revisión de muletillas (K16) marca hoy 56
    lecciones. Este documento deja K16 como manda (sin «Ahora»); se corrige en la misma tanda que el punto 3, para grabar una
    sola vez.
-5. **El bloque de «Las fórmulas» y «Los datos» (C31).** Chris propuso (13-dic) una tabla de dos columnas: las fórmulas a la
-   izquierda y los datos a la derecha; en celular, las fórmulas arriba y los datos abajo. Está de prueba en GEO-21.
-   **Recomendación:** aprobarla para todas las lecciones, porque cabe en celular sin moverse de lado y junta en un vistazo
-   lo que se usa y lo que se tiene.
-6. **La fórmula en la retro de los quizzes de mate.** C31 vale en lecciones y slides; el manual de retro (sección 8) pide
-   «el planteamiento, un dato por renglón», sin la fórmula. **Recomendación:** que las retros nuevas y las que se toquen
-   escriban la fórmula antes de los datos, sin una vuelta en masa a las 5,827, porque el tope de 130 palabras ya va justo.
+5. **El cuadro de dos columnas (C31) y la fórmula en la retro de los quizzes.** *Resueltos el 13-dic:* Chris aprobó las dos
+   recomendaciones («sí»): el cuadro en todas las lecciones (C31) y la fórmula solo en retros nuevas o corregidas (sección 8).
 
 ---
 

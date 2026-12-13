@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.3 · 13 de diciembre de 2026 · Cuenta Chris.** Coli señala y explica toda figura (K35, nueva), de la corrección de
+> Chris a las barras de ARI-16; la pidió agregar el 13-dic.
+>
 > **v3.2 · 13 de diciembre de 2026 · Cuenta Chris.** Coli no lee siglas en voz (K18: «mínimo común múltiplo», no «mcm») y
 > toda transformación dice para qué se hace (K34, nueva). Salieron de las correcciones de Chris a ARI-16 el 13-dic, cuando
 > preguntó si ameritaba actualizar alguna regla; se agregaron por recomendación del hilo, y Chris las puede quitar.
@@ -371,6 +374,15 @@ web (secciones 2 a 5).
   - Si la pantalla trae dos caminos, el paso que abre el segundo dice que cambia la estrategia.
   ↳ Vale en: Coli, en explicaciones, ejemplos y ejemplo guiado · Lo aplica: quien escribe el guion · Revisión: a mano · Origen:
   Chris 13-dic, ARI-16 («no explica por qué se multiplica»).
+- **K35 · Toda figura la señala y la explica Coli.** Una figura (dibujo, barras, gráfica, diagrama) nunca se brinca: Coli la
+  encierra y dice qué muestra y cómo se lee, parte por parte si tiene varias (en barras, cada barra con su fracción). Cuenta
+  como la explicación de un renglón de procedimiento: si la parte llega al tope de duración, se recorta otra cosa.
+  - Bien (ARI-16, barras de doceavos): «Cada barra tiene doce partes: un cuarto son tres doceavos» · «Y un sexto son dos» ·
+    «Juntos son cinco doceavos», cada frase con su barra encerrada.
+  - Mal: leer el texto de abajo de la figura sin encerrarla.
+  ↳ Vale en: Coli, en todas las áreas (sobre todo Geometría) · Lo aplica: quien escribe el guion, y el presentador, que
+  vuelve renglón cada figura · Revisión: `extrae-renglones.cjs` lista las figuras de cada lección y los renglones que las
+  tocan · Origen: Chris 13-dic, ARI-16 («Coli se salta explicar la figura… se volverá más evidente en geometría»).
 - **K12 · Lo que Coli dice está en pantalla;** no agrega advertencias, ejemplos, números ni trucos que no estén ahí.
   ↳ Revisión: `reglas.cjs` (trozos) · Origen: 9-dic, B.14.
 - **K13 · El paso a paso cierra con el resultado final.** ↳ Origen: F.8c.

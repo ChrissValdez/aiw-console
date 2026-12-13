@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.1 · 13 de diciembre de 2026 · Cuenta Chris.** La sección 9 (lecciones de español) se reescribió por tema, igual
+> que las de mate, con claves ESP-L1 a ESP-L46. Español tiene sus propias reglas de pantalla: las secciones 2 a 6 no le
+> valen, y de la 7 valen las de Coli que dice ESP-L34. `cantu-espanol/docs/ESTRUCTURA-LECCION.md` pasa a historial. Lo
+> aprobó Chris el 13-dic («sí a tus recomendaciones»).
+>
 > **v3 · 13 de diciembre de 2026 · Cuenta Chris.** Las secciones 2 a 7 (lecciones de mate, web y slide, y Coli) se
 > reescribieron por tema: cada regla con su clave, dónde vale, quién la aplica, cómo se revisa y de dónde salió. Ya no
 > hay otro documento vigente para las lecciones de mate: el GUION, el DISEÑO, DENSIDAD, el sistema de diseño de la slide y
@@ -17,6 +22,8 @@
 
 - **Es la fuente única.** Antes de preguntarle a Chris algo de formato, de guion, de quizzes o de cómo se escribe una
   cuenta, búscalo aquí. Si la respuesta está aquí, no se pregunta.
+- **Para las lecciones de español tampoco (v3.1, 13-dic):** `ESTRUCTURA-LECCION.md` es historial; las reglas están en la
+  sección 9.
 - **Para las lecciones de mate no hay otro documento vigente (v3, 13-dic).** El GUION (`REGLAS-DEL-GUION.md`), el
   DISEÑO, DENSIDAD, el sistema de diseño de la slide y las guías de área son historial: guardan las palabras de Chris y el
   porqué. Donde digan otra cosa, manda este documento, siempre. Solo siguen como detalle vigente las tablas que este
@@ -438,6 +445,8 @@ web (secciones 2 a 5).
   renglón del pasaje.
 - **Se retiró el «Descarte de las otras opciones».**
 - **El tipo de pregunta se nombra con un sustantivo** («localizar un dato explícito»), nunca con una oración suelta.
+- **La evidencia en Redacción** es aquello contra lo que se juzga la opción, no el sitio donde está escrita
+  (`cantu-quizzes-latex/PAA/ANEXO-REDACCION-FORMATO.md`).
 - **Atajos de superficie:** que la opción más larga no sea casi siempre la correcta, y que los marcadores absolutos
   («siempre», «solo», «todos») no vayan casi solo en los distractores.
 
@@ -455,14 +464,167 @@ web (secciones 2 a 5).
 
 ## 9. Lecciones de español (Línea C)
 
-- **Valen las secciones 2, 5, 7 y 10** de este documento: texto ligero, pocos errores comunes y notas, las reglas de
-  Coli y lo que ve el alumno.
-- **El guion de Coli de español** sigue las mismas reglas de mate, con pasos de número fijo y un audio por paso.
-  Lección modelo: ESP-06, Elisión (`cantu-espanol/coli/ESP-06.html`).
-- **La evidencia en Redacción** es aquello contra lo que se juzga la opción, no el sitio donde está escrita
-  (`cantu-quizzes-latex/PAA/ANEXO-REDACCION-FORMATO.md`).
-- **Falta:** español no tiene todavía revisión automática de formato ni reglas propias de pantalla. Hasta que las
-  tenga, se usan las de mate donde apliquen.
+> **v3.1 · 13-dic · Chris aprobó** («sí a tus recomendaciones») que español tenga su propia sección, escrita igual que las
+> de mate: cada regla con su clave (ESP-L1…), dónde vale, quién la aplica, cómo se revisa y de dónde salió. El «Origen» da
+> el número de la regla en `cantu-espanol/docs/ESTRUCTURA-LECCION.md` (ESTR), que desde hoy es historial y es el número que
+> todavía citan las revisiones. «La lección» es la web (`lecciones/ESP-xx/guion-web.html`); la diapositiva sale de ella.
+
+### Las bases
+- **ESP-L1 · Español tiene sus propias reglas de pantalla.** Las secciones 2 a 6 (pantalla de mate, cuentas, ejemplo guiado
+  de tarjetas, errores comunes y slides de mate) **no valen** para español. Valen la sección 7 de Coli en lo que dice
+  ESP-L34, la 10 (lo que ve el alumno) y la 11 (cómo se trabaja).
+  ↳ Vale en: todo español · Origen: Chris, 13-dic (decisión 2 del reporte de reglas de español).
+- **ESP-L2 · Letra de libro.** Lo que el alumno lee (títulos, prosa, pasajes) va en Literata; la letra de la interfaz queda
+  para lo del margen: notas, rótulos, la pregunta del examen y «Trampa:».
+  ↳ Vale en: lección y diapositiva · Lo aplica: `lecciones/_estilo/espanol.css` · Revisión: a mano · Origen: identidad (Pato, 25-nov).
+- **ESP-L3 · Las tres tintas.** Ámbar (marcatextos) para lo que se estudia o se marca, verde para la pista y lo correcto, rojo
+  para la trampa y lo incorrecto. El texto, en tinta café. Sin azules.
+  ↳ Vale en: lección y diapositiva · Lo aplica: `espanol.css` y `colores.css` (ninguna variante de color cambia el verde ni el
+  rojo) · Revisión: a mano · Origen: identidad (25-nov).
+- **ESP-L4 · El gris es de lo descartado.** El círculo de la letra en «Por qué no las otras» va en gris, y en la prueba de
+  «Cómo encontrar la respuesta» van en gris las opciones que no tienen sentido.
+  ↳ Vale en: lección · Lo aplica: `espanol.css` · Revisión: a mano · Origen: ESTR 12 y 15 (Chris, 9-dic); manda sobre el «sin
+  grises» de la identidad de noviembre (Chris, 13-dic).
+- **ESP-L5 · La negrita marca la acción y la respuesta.** Va en la acción de cada paso, en la opción de la respuesta y de la
+  prueba, y en las preguntas de una pregunta de dos partes. No es el resaltado de Coli: B2 y K29 son de las cuentas de mate y
+  no valen aquí.
+  ↳ Vale en: lección y diapositiva · Origen: ESTR 15, 17, 20 y 40; Chris, 13-dic (decisión 4).
+- **ESP-L6 · Nada se tacha.** Lo que se quita en Elisión va con onda roja (`.sobra`), nunca con `<del>`. Única excepción: en el
+  ejemplo paso a paso la opción descartada se tacha en su paso (`.pp-fuera`), porque el alumno ya leyó por qué.
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 10 y 28.
+
+### La lección y sus secciones
+- **ESP-L7 · La portada:** el título, una frase de qué vas a aprender y el mini índice «Aquí veremos» con los nombres de las
+  secciones. Sin ejemplos ni índice grande. («Aquí veremos» no es la muletilla de T8: es el nombre del índice).
+  ↳ Lo aplica: `direcciones.js` (pone el índice) · Revisión: a mano · Origen: ESTR 1 y 19.
+- **ESP-L8 · Las secciones, en orden:** «Qué pregunta el examen», de una a tres de explicación (cada una con el tema en su
+  título, nunca «Tema 1»), «Cómo encontrar la respuesta» y «Ejemplo paso a paso». Si el tema no tiene una prueba propia
+  (ESP-14), «Cómo encontrar la respuesta» no va.
+  ↳ Revisión: a mano · Origen: ESTR 2, 3, 23 y 25 (la 3 decía «cuatro» porque ESP-02 tiene una sola explicación).
+- **ESP-L9 · Sin «Lo que te llevas»** y sin fondo propio en ninguna sección.
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 18 y 21.
+- **ESP-L10 · Cada sección se entiende sola.** La idea abre la sección sin rótulo «La idea», escrita completa, y toda palabra
+  técnica o ejemplo se presenta antes de usarse.
+  - Bien: «Cuando el examen te pregunta por el significado de una palabra por su contexto, no te pregunta qué significa la
+    palabra en general, sino qué significa en esa frase».
+  - Mal: «El examen no pregunta qué significa una palabra, sino qué significa en esa frase».
+  ↳ Revisión: `revisar-estructura.mjs` (el rótulo, rojo) y a mano · Origen: ESTR 4 y 16.
+- **ESP-L11 · La primera frase nombra el tipo de pregunta.** Si llega de varias formas, van numeradas (`.dos-formas`).
+  - Bien: «Las preguntas de elegir la mejor evidencia aparecen de dos formas en el examen».
+  - Mal: «Hay dos formas…», «Este tipo de pregunta…».
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 39 y 24. (No vale T9 de mate.)
+- **ESP-L12 · La prosa de cada sección cabe en 60 palabras,** sin frases repetidas entre la prosa y la respuesta.
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) y la plantilla las marca en rojo · Origen: ESTR 41.
+- **ESP-L13 · Los rótulos son conectores** («Por ejemplo», «Para contestarla», «Respuesta», «Cuidado con las trampas»), no
+  etiquetas, y se pegan a lo que introducen: 36 px arriba y 8 abajo. Ningún rótulo sin nada debajo.
+  ↳ Lo aplica: `espanol.css` · Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 5 y 22.
+- **ESP-L14 · De «tú» en toda la lección,** con el alumno como quien lee: «Lee qué te preguntan», «Busca la pista». (No vale
+  T7 de mate.) ↳ Origen: ESTR 4, 26 y Chris, 13-dic (decisión 2).
+- **ESP-L15 · Nada remite a lo que viene después** como si ya se hubiera visto: se dice «el ejemplo paso a paso», no «el
+  ejemplo de arriba». ↳ Revisión: a mano · Origen: ESTR 27.
+- **ESP-L16 · Un ejemplo se resuelve completo** antes de pasar a otro, y su pasaje trae la línea de la pista.
+  ↳ Revisión: a mano · Origen: ESTR 6 y 8.
+
+### La pregunta, sus opciones y la respuesta
+- **ESP-L17 · La pregunta va aparte del pasaje,** en su bloque (`.pregunta-ex`): línea dorada al lado, «Pregunta» arriba y las
+  opciones en lista. ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 7.
+- **ESP-L18 · La letra de una opción va siempre en círculo:** con borde en la pregunta, verde relleno en la respuesta (la
+  opción en negritas en su renglón y la explicación debajo) y gris en los descartes. Nunca «A,» en texto plano.
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 12.
+- **ESP-L19 · «Respuesta» y «Por qué no las otras».** La respuesta dice qué línea da la pista y qué dice; debajo, un renglón
+  por cada opción incorrecta con su porqué y «Trampa: …».
+  ↳ Vale en: la lección (la retro de los quizzes de español no lleva descartes, sección 8) · Revisión: `revisar-estructura.mjs`
+  · Origen: ESTR 6, 10, 13 y 24.
+- **ESP-L20 · «Trampa: …» se lee fácil:** letra de la interfaz, cursiva, peso normal y un poco más chica, en su propio renglón.
+  ↳ Lo aplica: `espanol.css` · Origen: ESTR 35.
+- **ESP-L21 · «Cómo encontrar la respuesta» es la prueba del tema.** En vocabulario, cada una de las cuatro opciones en el
+  lugar de la palabra (`ul.prueba`), con «Tiene sentido» / «No tiene sentido» y su porqué; en inferir, «¿qué líneas la
+  sostienen?»; en elisión, leer sin el recorte; en generalización, «¿caben las demás debajo?»; en comparar, cada mitad en su
+  texto. Las trampas, al final, bajo «Cuidado con las trampas». Nunca se prueba una palabra que la sección no presentó.
+  ↳ Revisión: a mano · Origen: ESTR 15 y 25.
+- **ESP-L22 · Dos frases frente a frente, en tres niveles:** lo que se compara como rótulo pequeño arriba (`.par-tema` o
+  `.par-et`), la frase como cita (`.par-cita`) y el veredicto con ícono (`.par-ver`) y su porqué debajo. Los íconos van en el
+  primer renglón de su texto.
+  ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 34 y 43.
+- **ESP-L23 · Una pregunta de dos partes se lee en tres renglones:** «Pregunta 1», «Respuesta 1», «Pregunta 2»; las preguntas en
+  negritas y la respuesta en verde. ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 40.
+- **ESP-L24 · Números de línea sin cero a la izquierda** en las opciones y el texto («(9)», «Líneas 6-7»); los del margen de la
+  lectura se quedan «01, 02…». ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 46.
+
+### El ejemplo paso a paso
+- **ESP-L25 · Escenario fijo en una columna:** arriba el pasaje con su altura completa (sin scroll propio), debajo la pregunta
+  con sus opciones en 2 × 2 (una columna en el celular) y al final la franja del paso. Cada paso solo cambia marcas (pregunta,
+  líneas, pista, descartada, correcta); la página nunca se mueve sola y nada va fijo.
+  ↳ Lo aplica: `interaccion.js` · Revisión: `revisar-pasoapaso.mjs` P1–P3 y `revisar-margenes.mjs` M4 (rojo) · Origen: ESTR 17.
+- **ESP-L26 · Cada paso dice lo que hay que hacer y lo marca en ese mismo paso.** El orden es siempre: «Esta es una pregunta
+  de …» (sin marcar nada), «Lee qué te preguntan», «Busca la pista» (o «Así se decide»), una opción descartada por paso con
+  su trampa, y «Queda la …», que es la respuesta. Cada paso que cita una línea la señala. Es K1 dicho para español: Coli dice
+  la acción mientras la franja la muestra (Chris, 13-dic, decisión 3).
+  - Bien: «Descarta la A. Prueba lo contrario: que rehacerlo sí hace falta. Trampa: invertir la dirección.», y la A se tacha.
+  - Mal: un paso «Busca la pista» sin la pista subrayada, o uno que la subraya y habla de otra cosa.
+  ↳ Lo aplica: quien escribe la lección · Revisión: `revisar-pasoapaso.mjs` P1 y `revisar-estructura.mjs` (rojo) ·
+  Origen: ESTR 26 y 33.
+- **ESP-L27 · Sin párrafo de entrada y sin instrucciones:** después del título va directo el pasaje; ningún paso habla de
+  flechas, botones o clics, y no hay paso 0 de uso. ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 30 y 32.
+- **ESP-L28 · Márgenes y tarjeta.** La lección va en la tarjeta del ancho de mate (1120 px por fuera en la compu); el pasaje,
+  la pregunta y la franja empiezan y terminan donde el título y el texto; la raya dorada de la pregunta cae en la raya de los
+  números del pasaje; cada renglón numerado cabe en uno solo en la compu; la línea dorada de avance va de orilla a orilla.
+  ↳ Lo aplica: `capitulos.css` e `interaccion.css` · Revisión: `revisar-margenes.mjs` M1–M3 y M7 (rojo) · Origen: ESTR 29 y
+  36; manda sobre el «sin tarjetas» de la identidad de noviembre (Chris, 13-dic).
+- **ESP-L29 · Se ve entero en una pantalla** de 1366 × 768 y de 1920 × 1080 dentro del dashboard: pasaje con interlineado 1.6,
+  opciones en 2 × 2 con aire, franja baja. Al abrir, nada resaltado; la pregunta resaltada deja 10 px arriba y abajo.
+  ↳ Revisión: `revisar-margenes.mjs` M5 y M6 (rojo) · Origen: ESTR 31 y 33.
+- **ESP-L30 · El texto del paso va en la franja,** sin caja, sin rótulo ni título repetido, en dos niveles: la acción sola en
+  negritas arriba, y debajo su porqué y la trampa. Se queda la franja (P1); la nota (P2) y la barra (P3) siguen en el menú
+  «Diseño» solo como prueba, y salen cuando alguien toque ese código. ↳ Lo aplica: `interaccion.js` y `.css` · Revisión:
+  `revisar-pasoapaso.mjs` P7 · Origen: ESTR 17; la elección quedó en la franja (reporte del 13-dic).
+- **ESP-L31 · Los estados no se rompen:** la bocinita no cambia el paso; cuando Coli explica la parte, la lista no se despliega
+  y la franja sigue a Coli; al terminar vuelve el paso donde iba el alumno; al recargar, vuelve al paso 1.
+  ↳ Lo aplica: `interaccion.js` y `presentador.js` (evento `pp-coli`, repo del dashboard) · Revisión: `revisar-pasoapaso.mjs`
+  P4–P8 (rojo), antes de fusionar cualquier cambio a `interaccion.js` · Origen: ESTR 17 (10 y 11-dic).
+- **ESP-L32 · «Escuchar la lectura»:** junto al pasaje va la bocinita que lee los renglones uno por uno y marca el que va
+  leyendo; en el dashboard la lee Coli en vivo, fuera, la voz del navegador. No es un paso de Coli ni sale en la diapositiva.
+  ↳ Lo aplica: `interaccion.js` · Revisión: `revisar-estructura.mjs` · Origen: ESTR 44.
+
+### La diapositiva
+- **ESP-L33 · La diapositiva sale de la web, nunca a mano:** `python3 tools/slides_desde_web.py [ESP-xx]`, con las mismas
+  secciones, texto y orden; el pasaje (o la figura) y su pregunta lado a lado; el ejemplo paso a paso en una sola escena que
+  avanza con →. Diseño «S2 · Mate en papel». Sin punto y coma en el texto.
+  ↳ Lo aplica: `slides_desde_web.py` (se detiene con un punto y coma) · Origen: ESTR 37.
+
+### Coli en español
+- **ESP-L34 · Qué reglas de Coli de la sección 7 valen.** Valen K1, K2, K4, K6, K12 a K15, K17, K18, K20 a K24, K32 y K33; K16
+  vale, menos el «Queda la …» del último paso, que es su renglón y Coli lo lee tal cual (K2). No valen las de cuentas y
+  fórmulas (K3, K5, K7 a K11, K29 a K31). K25 a K27 valen cuando se grabe (ESP-L39).
+  ↳ Origen: Chris, 13-dic (decisión 2).
+- **ESP-L35 · Sigue el orden de la sección:** lee la idea, dice cada conector al llegar a su parte, lee la pregunta con sus
+  opciones y explica la respuesta señalando la línea de la pista. No agrega rótulos que no están en pantalla.
+  ↳ Lo aplica: quien escribe el guion · Revisión: a mano · Origen: ESTR 11 y 42.
+- **ESP-L36 · En el ejemplo paso a paso no lee la lectura:** un solo paso la señala completa (`"toda": true`), dice de qué trata
+  y pide leerla; después señala solo las líneas que deciden. ↳ Revisión: `revisar-estructura.mjs` · Origen: ESTR 44.
+- **ESP-L37 · El recuadro de Coli queda dentro de su renglón** de la lectura, sin pasar al de arriba ni al de abajo.
+  ↳ Lo aplica: `presentador.js` (repo del dashboard) · Revisión: a mano · Origen: ESTR 45.
+- **ESP-L38 · El guion vive en `cantu-espanol/coli/guiones/ESP-xx.json`,** sobre la lección de siempre: cada paso con `id`
+  fijo, `dice` con etiquetas, `t` y `ver` (el renglón que señala; `vez` si se repite). Si la lección cambia, el guion se
+  reescribe en el mismo cambio. Lo mete al prototipo `metodo-cantu-dashboard/prototipo-unico/armar.mjs`.
+  ↳ Origen: `coli/LEEME.md` (9 y 10-dic). `coli/ESP-06.html` es la página vieja de referencia, ya no el modelo.
+- **ESP-L39 · Sin voz grabada por ahora:** suena con la voz del navegador, o Coli en vivo dentro del dashboard. Grabar se
+  consulta antes con Chris, con el gasto estimado. ↳ Origen: ESTR 44 y `coli/LEEME.md`.
+- **ESP-L40 · Lo que Coli señala está en la lección y lo que dice es lo que se ve.**
+  ↳ Revisión: `revisar-coli.mjs` R1 (rojo: cada `ver` existe en su lección) y a mano en el dashboard · Origen: ESTR 42.
+- **ESP-L41 · `t` es `dice` sin etiquetas** (K24). ↳ Revisión: `revisar-coli.mjs` A1 (amarillo). Hoy avisa en 29 pasos, casi
+  todos los que piden leer la lectura y los de ESP-12; se corrigen la próxima vez que se toque esa lección.
+- **ESP-L42 · Sin cifras ni símbolos en lo que dice** (K18): «líneas seis a siete». ↳ Revisión: `revisar-coli.mjs` R2 (rojo).
+- **ESP-L43 · Sin muletillas al arrancar una frase** (K16). ↳ Revisión: `revisar-coli.mjs` A2 (amarillo); hoy avisa en 7 pasos
+  («Aquí», «Mira», «Ahora»).
+- **ESP-L44 · Nunca «PAA», «el Banco» ni «la retro»** frente al alumno: en la lección, la diapositiva y la voz; las notas
+  internas (`.anot`) sí pueden. ↳ Revisión: `revisar-estructura.mjs` y `revisar-coli.mjs` R3 (rojo) · Origen: ESTR 38 y sección 10.
+
+### Cómo se revisa
+- **ESP-L45 · Una sola orden:** `node herramientas/revisar-todo.mjs` (en `cantu-espanol`) corre `revisar-estructura`,
+  `revisar-coli`, `revisar-margenes` y `revisar-pasoapaso`; `--rapido` salta las dos del navegador. Se corre antes de fusionar
+  cualquier cambio a una lección, a un guion de Coli o a `lecciones/_estilo/`, y una revisión nueva entra ahí el día que se crea.
+- **ESP-L46 · Una regla nueva de español se escribe aquí,** en su lugar y con su clave, no en `ESTRUCTURA-LECCION.md`.
 
 ---
 
@@ -572,6 +734,11 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Notas del paso en la slide | G.4: 6 palabras, una medida para web y slide | 8 palabras en la slide, en la mitad de los pasos como mucho (S7); 6 en la web (E5) | La ronda 2 de slides (D.12), votada por Chris, gana donde choque con la G |
 | Subtítulo de la slide del problema | D.3: «Problema N de M» | Sin subtítulo (S2) | D.12 (4-dic, noche) |
 | Retro de quizzes | Errores frecuentes (v1.5); descarte de opciones (v1.7) | Solo la respuesta correcta | Manuales v1.6 y v1.8 (27-nov) |
+| Reglas de pantalla de español | §9 v2: «valen las secciones 2, 5, 7 y 10» de mate | Español tiene las suyas (ESP-L1); «Queda la …», «Aquí veremos» y el «tú» sí valen | Chris, 13-dic, decisión 2 de español |
+| Dónde viven las reglas de español | `ESTRUCTURA-LECCION.md` y las cabeceras de `_estilo/` | La sección 9 | Chris, 13-dic, decisión 1 de español |
+| Gris y tarjeta en español | Identidad del 25-nov: «tres tintas y nada más», «sin cajas ni tarjetas» | Gris en lo descartado (ESP-L4); tarjeta del ancho de mate (ESP-L28) | Chris, 13-dic, decisión 5 de español |
+| Secciones de una lección de español | ESTR 3: cuatro | De cuatro a seis (ESP-L8) | ESTR 23 (10-dic) |
+| Lección modelo de Coli en español | ESP-06 (`coli/ESP-06.html`) | Los guiones de `coli/guiones/` (ESP-L38) | `coli/LEEME.md` (10-dic) |
 
 ---
 
@@ -588,6 +755,8 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Guion por bloque y fórmulas en voz alta | `cantu-lessons/voz-coli/GUIA-DE-ESTILO.md` (donde choque, manda este documento) |
 | Por qué se repetían los errores (13-dic) | `/mnt/project-files/reglas-mate/REPORTE-REGLAS-MATE-2026-12-13.md` |
 | Retro de Matemáticas | `cantu-quizzes-latex/PAA/Examen Simulador PAA (Aprende Libre)/manual-retroalimentacion.md` |
+| Historial de las reglas de español, con las palabras de Chris (no se lee para trabajar) | `cantu-espanol/docs/ESTRUCTURA-LECCION.md` |
+| Por qué se ordenaron las reglas de español (13-dic) | `/mnt/project-files/reglas-espanol/REPORTE-REGLAS-ESPANOL-2026-12-13.md` |
 | Retro de Español | `cantu-quizzes-latex/PAA/MANUAL-RETRO-ESPANOL.md` |
 | Contrato de los talleres de quizzes | `cantu-quizzes-latex/AGENTS.md` |
 | La voz en Moodle | `metodo-cantu-dashboard/moodle/migracion/etapa-83.md` y `metodo-cantu-tutor/classes/voz.php` |

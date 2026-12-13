@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.2 · 13 de diciembre de 2026 · Cuenta Chris.** Coli no lee siglas en voz (K18: «mínimo común múltiplo», no «mcm») y
+> toda transformación dice para qué se hace (K34, nueva). Salieron de las correcciones de Chris a ARI-16 el 13-dic, cuando
+> preguntó si ameritaba actualizar alguna regla; se agregaron por recomendación del hilo, y Chris las puede quitar.
+>
 > **v3.1 · 13 de diciembre de 2026 · Cuenta Chris.** La sección 9 (lecciones de español) se reescribió por tema, igual
 > que las de mate, con claves ESP-L1 a ESP-L46. Español tiene sus propias reglas de pantalla: las secciones 2 a 6 no le
 > valen, y de la 7 valen las de Coli que dice ESP-L34. `cantu-espanol/docs/ESTRUCTURA-LECCION.md` pasa a historial. Lo
@@ -358,6 +362,15 @@ web (secciones 2 a 5).
   ↳ Origen: H25.
 - **K11 · Una inversión nunca pasa sin aviso:** Coli dice que la fracción se voltea y que la división se vuelve
   multiplicación. ↳ Origen: H21.
+- **K34 · Toda transformación dice para qué se hace.** Cuando Coli multiplica o divide arriba y abajo, convierte o pasa algo
+  a otra forma, dice en el mismo paso qué se busca con eso; no basta con decir por cuánto se multiplica.
+  - Bien: «Para igualar denominadores, cada una se multiplica arriba y abajo por el denominador de la otra: el cuarto, por
+    seis, y el sexto, por cuatro»; «Para tener doce abajo, el cuarto se multiplica por tres arriba y abajo, y el sexto, por
+    dos».
+  - Mal: «El cuarto va por seis arriba y abajo, y el sexto, por cuatro».
+  - Si la pantalla trae dos caminos, el paso que abre el segundo dice que cambia la estrategia.
+  ↳ Vale en: Coli, en explicaciones, ejemplos y ejemplo guiado · Lo aplica: quien escribe el guion · Revisión: a mano · Origen:
+  Chris 13-dic, ARI-16 («no explica por qué se multiplica»).
 - **K12 · Lo que Coli dice está en pantalla;** no agrega advertencias, ejemplos, números ni trucos que no estén ahí.
   ↳ Revisión: `reglas.cjs` (trozos) · Origen: 9-dic, B.14.
 - **K13 · El paso a paso cierra con el resultado final.** ↳ Origen: F.8c.
@@ -371,8 +384,12 @@ web (secciones 2 a 5).
   ↳ Revisión: `reglas.cjs` (rojo) · Origen: B.9.
 - **K17 · Tono plano y explicativo, ritmo ágil;** sin preguntas retóricas; emoción solo para felicitar; el error común con
   tono tranquilo («Un error común es…; lo correcto es…»). ↳ Origen: B.10 a B.12, B.14.
-- **K18 · De «tú», español mexicano,** sin «¡Hola!» ni «Soy Coli». Todo como se dice en voz alta: sin símbolos ni cifras.
-  ↳ Revisión: `pasos.cjs`.
+- **K18 · De «tú», español mexicano,** sin «¡Hola!» ni «Soy Coli». Todo como se dice en voz alta: sin símbolos ni cifras,
+  y sin siglas: en voz se dice el término completo, aunque la pantalla lleve la sigla.
+  - Bien: pantalla «Buscar el mcm», Coli «…el mínimo común múltiplo». Mal: «el mcm» o «el eme ce eme».
+  - Una sigla entre paréntesis después de su nombre («mínimo común múltiplo (mcm)») no se lee.
+  ↳ Revisión: `pasos.cjs` (cifras y símbolos); `reglas.cjs` (aviso «sigla») y `lee-igual.cjs` (leen «mcm» y «mcd» como el
+  término completo) · Origen: Chris 13-dic, ARI-16 («El mcm de cuatro y seis…» → «El mínimo común múltiplo…»).
 - **K19 · La duración de hoy es la base:** una parte no crece más de 15 % salvo por un paso de procedimiento que faltaba.
   ↳ Revisión: `reglas.cjs` (rojo desde 25 %) · Origen: B.6.
 

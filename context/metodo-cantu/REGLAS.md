@@ -89,6 +89,9 @@
   Origen: H23 y decisión 1 del reporte del 13-dic.
   - Bien (ARI-16): tarjeta 1 «Igualar los denominadores» con ¾ − ½; tarjeta 2 «Restar los cuartos» con ¾ − 2/4.
   - Mal (el modelo viejo, ALG-72): tarjeta «Multiplicar» que ya muestra \(\sqrt{8x^4}\), el resultado de multiplicar.
+  - Vale también (Chris, 13-dic): una tarjeta puede hacer la cuenta completa si la operación va escrita, con la cuenta de
+    antes en gris y lo que se opera en negro (por ejemplo «2x = 24 − 10» y luego «2x = 14»). Lo que no vale es mostrar el
+    resultado sin la operación que lo da.
   - El «203 de 216» del 13-dic salió de una cuenta automática que no sirve. La revisión a mano de las cinco áreas quedó
     hecha el 13-dic (ver la sección 12, punto 3).
 - **B2 · Resaltar no es poner negrita.** «Resaltar» es lo que hace Coli al explicar: lo que señala va en negro normal y todo
@@ -696,8 +699,8 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
    cantu-revisiones #171 a #177. Cada planteamiento trae la pregunta, cada tarjeta muestra la cuenta antes de su paso y
    el guion va con ella. `reglas.cjs --todas` solo marca ARI-16 (la lleva otra tarea) y `feedback.cjs --todo` ya no da
    avisos de planteamiento. Quedan dos cosas: ALG-69 no publica su web por un color de diseño que ya estaba en rojo
-   («No todo frío», sección 2), y falta que Chris diga si una tarjeta puede hacer la cuenta completa con la operación
-   escrita en gris y el resultado en negro (se dejó así, como se recomendó). Se graba una sola vez al final; antes de
+   («No todo frío», sección 2), y Chris confirmó (13-dic) que una tarjeta puede hacer la cuenta completa si la
+   operación va escrita (B1). Se graba una sola vez al final; antes de
    grabar se le dice a Chris el gasto estimado.
 4. **«Ahora» como conector.** La H19 (10-dic) dio ejemplos con «Ahora que…», y la revisión de muletillas (K16) marca hoy 56
    lecciones. Este documento deja K16 como manda (sin «Ahora»); se corrige en la misma tanda que el punto 3, para grabar una

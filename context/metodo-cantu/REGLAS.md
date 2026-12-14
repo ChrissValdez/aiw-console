@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.7 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de las fórmulas y los datos de C31 va sin la raya «|»
+> entre cada fórmula o dato y su leyenda: la leyenda, en gris pequeño a su lado (Chris, 14-dic). Las notas al margen de
+> una cuenta conservan su raya.
+>
 > **v3.6 · 13 de diciembre de 2026 · Cuenta Chris.** Chris aprobó (13-dic, «sí») el cuadro de dos columnas de C31 para
 > todas las lecciones, y que la retro de los quizzes de mate escriba la fórmula antes de los datos solo en las retros nuevas
 > o que se corrijan (sección 8). Salen de la sección 12 los puntos 5 y 6.
@@ -279,8 +283,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
   - **El cuadro de las fórmulas y los datos (Chris, 13-dic):** un solo cuadro blanco con dos columnas, «Las fórmulas» a la
-    izquierda y «Los datos» a la derecha, cada renglón con su leyenda al margen («rectángulo», «base»); en celular, las
-    fórmulas arriba y los datos abajo. Pieza de referencia: GEO-21, S1 (clase `.fd`).
+    izquierda y «Los datos» a la derecha, cada renglón con su leyenda («rectángulo», «base») en gris pequeño a su lado,
+    **sin raya «|»** (Chris, 14-dic: la raya «hace que la tabla se vea menos limpia y entendible»); en celular, las
+    fórmulas arriba y los datos abajo. Es una tabla, no un renglón de cuenta: la raya de la columna al margen (la de
+    REGLA-COLUMNA-AL-MARGEN, «usamos esta fórmula» y las notas del despeje) sigue igual. Pieza de referencia: GEO-21, S1
+    (clase `.fd`).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo

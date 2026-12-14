@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.10 · 14 de diciembre de 2026 · Cuenta Chris.** Solo el cuadro de fórmulas y datos de C31 va en tarjeta; los ejemplos y
+> los procedimientos, sin tarjeta ni franja, y lo que se compara lleva su frío o su cálido solo en el título (Chris, GEO-11).
+>
 > **v3.9 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de C31 pasa a dos tarjetas sobrias: blancas, borde gris fino
 > y una franja delgada arriba (azul las fórmulas, arena los datos), con el nombre antes, en gris (Chris, 14-dic).
 >
@@ -295,6 +298,10 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     limpia») ni el nombre suelto a la derecha («se ve como texto flotante»), y sin fondos de color fuertes (Chris pidió
     «más sutiles y sobrios»). En celular, una tarjeta debajo de la otra. Pieza de referencia: GEO-21, S1 (clases `.fd`,
     `.fd-c`, `.fd-f` y `.fd-d`).
+  - **Solo el cuadro de fórmulas y datos va en tarjeta (Chris, 14-dic, GEO-11: «porque pusiste en tarjetas todo el
+    procedimiento, es too much»).** Los ejemplos resueltos, sus figuras y sus procedimientos van sueltos sobre el gris de la
+    lámina, sin tarjeta ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), el color va
+    solo en su título: azul el frío, ámbar el cálido.
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo

@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.18 · 14 de diciembre de 2026 · Cuenta Chris.** La figura se explica desde lo que piden, no se describe (T2, K35);
+> cada fórmula lleva su nombre formal y cada medida es su propio dato, aunque valgan lo mismo (C31). Revisadas T2, T12,
+> K35, C31 y E2 para que no se contradigan (Chris, GEO-21).
+>
 > **v3.17 · 14 de diciembre de 2026 · Cuenta Chris.** Una sola regla de alineación para todo procedimiento: la misma
 > orilla izquierda y el «=» de la cadena colgado (C14), también en los ejemplos de dos columnas (Chris votó la A).
 >
@@ -169,8 +173,13 @@
 
 - **T1 · Texto ligero.** Breve, pero se entiende sin el audio de Coli; lo que sobra se quita y no se pasa a la narración.
   ↳ Vale en: web · Lo aplica: quien escribe la pantalla · Revisión: a mano (`paquete.cjs L --sin-guion`) · Origen: A.1.
-- **T2 · Párrafos de 1 a 2 frases cortas;** una figura se describe en una frase.
-  ↳ Vale en: web · Revisión: a mano · Origen: A.1.
+- **T2 · Párrafos de 1 a 2 frases cortas.** El texto de una figura es una frase que dice qué se busca y qué hay que ver
+  en ella para sacarlo, no una descripción de lo que el alumno ya está viendo (Chris, 14-dic, GEO-21: «la descripción de la
+  figura debe ser enfocada a lo que te preguntan»; «no empezar a describir la figura como si no pudiera verla»).
+  - Bien (GEO-21): «Nos piden el perímetro: el borde de afuera son tres lados del cuadrado y medio círculo.»
+  - Mal (GEO-21 antes): «En el dibujo, el borde de afuera va en azul: tres lados del cuadrado y la media vuelta.»
+  - La descripción completa de la figura solo va en su texto para lector de pantalla (`aria-label`), que no se ve.
+  ↳ Vale en: web, slide y Coli (K35) · Revisión: a mano · Origen: A.1; Chris 14-dic, GEO-21.
 - **T3 · Definiciones, reglas y fórmulas van completas,** dichas con menos palabras.
   ↳ Vale en: web y slide · Revisión: a mano · Origen: A.1, E.2.
 - **T4 · No forzar un solo formato.** Una lección bien diseñada con otro formato se conserva y solo se pule; ante la duda,
@@ -306,7 +315,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **C31 · Primero las fórmulas, luego los datos, luego el cálculo (Chris, 13-dic).** Todo problema que se resuelve con una o
   más fórmulas (áreas, perímetros, volúmenes, Pitágoras, pendiente, distancia, interés, media, probabilidad; en física,
   velocidad o fuerza) va en tres tiempos, en este orden: (1) «La fórmula» o «Las fórmulas»: cada fórmula que se usará,
-  escrita en letras y con su nombre; (2) «Los datos»: lo que da el problema, uno por renglón y con su letra; (3) el cálculo:
+  escrita en letras y con su nombre formal; (2) «Los datos»: lo que da el problema, uno por renglón y con su letra; (3) el cálculo:
   lo que falta se saca de los datos con esas fórmulas. Ninguna cuenta usa una fórmula que no se haya escrito antes en ese
   problema, aunque la sección la haya explicado arriba.
   - **Al usar una fórmula (Chris, 13 y 14-dic):** primero un renglón con la fórmula sola en un recuadro (la excepción de
@@ -317,6 +326,15 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   - Bien (GEO-21, el semicírculo): «r = 12/2 = 6» → [A = πr²/2] → «A = π(6²)/2» →
     «= 36π/2» → «= 18π».
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
+  - **El nombre formal de la fórmula (Chris, 14-dic, GEO-21: «por qué dice vuelta del círculo, por qué esa expresión tan
+    informal»).** Cada fórmula se nombra como en el libro: «Perímetro del cuadrado: P = 4l», «Perímetro del círculo: C = πd»,
+    «Área del triángulo: A = bh/2»; nunca «la vuelta del círculo» ni otro apodo, ni en pantalla ni en Coli. Si el problema
+    usa dos fórmulas, se escriben las dos, aunque de una solo se tome una parte (tres lados, medio círculo); esa parte se
+    dice en el cálculo. Los títulos de los pasos también usan el nombre formal («Medio círculo», no «La media vuelta»).
+  - **Cada medida es su propio dato (Chris, 14-dic, GEO-21: «tenemos dos datos técnicamente, l = 8, d = 8; esos detalles
+    importan»).** Si una misma longitud cumple dos papeles (el lado del cuadrado y el diámetro del semicírculo), van dos
+    renglones en «Los datos», cada uno con su nombre y su letra: «Lado: l = 8» y «Diámetro: d = 8». Coli dice por qué
+    valen lo mismo («el diámetro también mide ocho, porque va sobre ese lado»). Ningún dato se saca a mitad del cálculo.
   - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
     renglones que la web (E10); si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
     por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Rectángulo, \(A = bh\):»).
@@ -503,14 +521,19 @@ web (secciones 2 a 5).
   ↳ Vale en: Coli, en explicaciones, ejemplos y ejemplo guiado · Lo aplica: quien escribe el guion · Revisión: a mano · Origen:
   Chris 13-dic, ARI-16 («no explica por qué se multiplica»).
 - **K35 · Toda figura la señala y la explica Coli.** Una figura (dibujo, barras, gráfica, diagrama) nunca se brinca: Coli la
-  encierra y dice qué muestra y cómo se lee, parte por parte si tiene varias (en barras, cada barra con su fracción). Cuenta
+  encierra y dice qué se busca y qué hay que ver en ella para sacarlo, parte por parte si tiene varias (en barras, cada barra
+  con su fracción). No la describe como si el alumno no la viera (T2; Chris, 14-dic, GEO-21). Cuenta
   como la explicación de un renglón de procedimiento: si la parte llega al tope de duración (K19), se recorta otra cosa.
   - Para no crecer la parte: si ya hay un paso que explica la figura y hoy señala otro renglón de texto, ese paso pasa a
     señalar la figura en lugar de agregar uno. Un paso que señala una cuenta o un enunciado no se mueve (K5): para la
     figura se agrega un paso corto.
   - Bien (ARI-16, barras de doceavos): «Cada barra tiene doce partes: un cuarto son tres doceavos» · «Y un sexto son dos» ·
     «Juntos son cinco doceavos», cada frase con su barra encerrada.
-  - Mal: leer el texto de abajo de la figura sin encerrarla.
+  - Bien (GEO-21): «Nos piden el perímetro. La figura es un cuadrado con un semicírculo encima, así que el borde de afuera
+    tiene dos partes: tres lados del cuadrado y la mitad del círculo. El lado de arriba del cuadrado queda adentro y no
+    cuenta.»
+  - Mal: leer el texto de abajo de la figura sin encerrarla; o describirla («en el dibujo, el borde va en azul») sin decir
+    para qué sirve.
   ↳ Vale en: Coli, en todas las áreas (sobre todo Geometría) · Lo aplica: quien escribe el guion, y el presentador, que
   vuelve renglón cada figura · Revisión: `extrae-renglones.cjs` lista las figuras de cada lección y los renglones que las
   tocan · Origen: Chris 13-dic, ARI-16 («Coli se salta explicar la figura… se volverá más evidente en geometría»).
@@ -924,6 +947,8 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Notas al margen del procedimiento | C16: la leyenda de cada renglón al margen, con su raya | En los problemas con fórmulas (C31), sin notas | Chris, 14-dic (tarjeta «B: Sin notas», GEO-11) |
 | Cómo se alinea un procedimiento | Cada bloque de los ejemplos de dos columnas en su propia orilla | Una sola orilla y el «=» de la cadena colgado (C14) | Chris, 14-dic (tarjeta «A: Una orilla, el = colgado») |
 | Dónde va el resultado | El «Resultado» centrado aparte bajo la cuenta | En la misma orilla que los pasos (C31, E9) | Chris, 14-dic («no se ve alineado al resto del procedimiento») |
+| Cómo se explica una figura | T2: «una figura se describe en una frase»; K35: «dice qué muestra» | Se dice qué se busca y qué hay que ver para sacarlo (T2, K35); la descripción solo en el `aria-label` | Chris, 14-dic, GEO-21 («no empezar a describir la figura como si no pudiera verla») |
+| Nombre de la fórmula y datos repetidos | C31: «con su nombre» (se colaban apodos como «vuelta del círculo»); una medida que sirve dos veces, un dato | Nombre formal; cada papel de una medida es su propio dato («l = 8» y «d = 8») | Chris, 14-dic, GEO-21 («esos detalles importan») |
 | Estilo del cuadro de fórmulas y datos | C31 v3.9: tarjetas blancas con franja azul o arena | Recuadros estilo «Buscar el mcm», sin franja, a la misma altura | Chris, 14-dic («no me está gustando esta tarjeta blanca»; «en el buscar mcm se veía bien») |
 
 ---

@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.9 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de C31 pasa a dos tarjetas sobrias: blancas, borde gris fino
+> y una franja delgada arriba (azul las fórmulas, arena los datos), con el nombre antes, en gris (Chris, 14-dic).
+>
 > **v3.8 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de las fórmulas y los datos de C31 lleva el nombre antes, en
 > negritas y con dos puntos («Base: b = 12»): la forma A que eligió Chris entre tres propuestas.
 >
@@ -285,14 +288,13 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Rectángulo, \(A = bh\):»).
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
-  - **El cuadro de las fórmulas y los datos (Chris, 13-dic):** un solo cuadro blanco con dos columnas, «Las fórmulas» a la
-    izquierda y «Los datos» a la derecha. Cada renglón lleva su nombre **antes**, en negritas y con dos puntos, alineado a
-    los dos puntos: «Rectángulo: A = bh», «Base: b = 12» (Chris, 14-dic, la forma A de tres propuestas). Sin raya «|» (la
-    raya «hace que la tabla se vea menos limpia y entendible») y sin el nombre suelto a la derecha (se veía «como texto
-    flotante, no como descriptor»). Es la misma forma «Altura: 12 cm» de la tarjeta del problema. En celular, las
-    fórmulas arriba y los datos abajo, con la misma forma. Es una tabla, no un renglón de cuenta: la raya de la columna al margen (la de
-    REGLA-COLUMNA-AL-MARGEN, «usamos esta fórmula» y las notas del despeje) sigue igual. Pieza de referencia: GEO-21, S1
-    (clase `.fd`).
+  - **El cuadro de las fórmulas y los datos (Chris, 13 y 14-dic):** dos tarjetas lado a lado, «Las fórmulas» a la
+    izquierda y «Los datos» a la derecha: blancas, con borde gris fino y una franja delgada arriba, azul la de las fórmulas
+    y arena la de los datos, con el título en ese color. Cada renglón lleva su nombre **antes**, en gris y con dos puntos,
+    alineado a los dos puntos: «Rectángulo: A = bh», «Base: b = 12». Sin raya «|» (la raya «hace que la tabla se vea menos
+    limpia») ni el nombre suelto a la derecha («se ve como texto flotante»), y sin fondos de color fuertes (Chris pidió
+    «más sutiles y sobrios»). En celular, una tarjeta debajo de la otra. Pieza de referencia: GEO-21, S1 (clases `.fd`,
+    `.fd-c`, `.fd-f` y `.fd-d`).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo

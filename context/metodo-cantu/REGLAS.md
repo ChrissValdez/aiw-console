@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.13 · 14 de diciembre de 2026 · Cuenta Chris.** En los ejemplos que se comparan, la figura va dentro del área gris
+> con la cuenta, y la fórmula, sin la nota «usamos esta fórmula» a la derecha (Chris, GEO-11).
+>
 > **v3.12 · 14 de diciembre de 2026 · Cuenta Chris.** Lo blanco con franja es solo del cuadro de fórmulas y datos; la cuenta
 > de los ejemplos va en gris suave sobre blanco, como «Las áreas grises» de ALG-16 (Chris, GEO-11, «se ve horrible»).
 >
@@ -312,6 +315,10 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     enunciado debajo en gris, la figura suelta y la cuenta en un bloque gris suave, sin borde, sobre fondo blanco, alineada a
     la misma altura en las dos columnas: es «Las áreas grises» de ALG-16, S1 («¿Directa o inversa?»). En celular, una columna
     debajo de la otra. Pieza de referencia: GEO-11, S2 (clases `.gc.fr` y `.gc.ca`).
+  - **En los ejemplos que se comparan, la figura va dentro del área gris (Chris, 14-dic, GEO-11: «que las figuras sean parte
+    del área gris, se ve raro que estén afuera»).** La figura y la cuenta forman una sola área gris; el título y el enunciado
+    quedan arriba, fuera. Ahí la fórmula va en su recuadro sin la nota «usamos esta fórmula» a la derecha («y la fórmula sin
+    la nota a la derecha»). Clase `.gc-z`, en GEO-11, S2.
   - **Lo blanco con franja es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
     solo lo aprobé para que sutilmente diga arriba las fórmulas y los datos, no para que lo metas en los procedimientos»).**
     Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta.

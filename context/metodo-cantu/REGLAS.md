@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.14 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de fórmulas y datos copia el recuadro «Buscar el mcm» de
+> ARI-16 (sin franja ni color, los dos a la misma altura, con aire), el recuadro de la fórmula gana aire arriba y abajo y
+> se quita «usamos esta fórmula» en todas las lecciones (Chris, 14-dic). Revisadas C10, C31 y la tabla de reemplazos para que
+> no se contradigan: C10 suma el cuadro como excepción y la tabla anota las dos reglas que quedan atrás.
+>
 > **v3.13 · 14 de diciembre de 2026 · Cuenta Chris.** En los ejemplos que se comparan, la figura va dentro del área gris
 > con la cuenta, y la fórmula, sin la nota «usamos esta fórmula» a la derecha (Chris, GEO-11).
 >
@@ -220,7 +225,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   ↳ Revisión: a mano · Origen: H21.
 - **C10 · Ningún recuadro fijo además del de Coli.** El énfasis estático de la pantalla va en gris (lo que no cambia) y
   tinta (lo que cambia), nunca en un borde. Excepciones escritas en el detector (la casilla de ALG-05, los círculos de ALG-65)
-  y el recuadro de la fórmula que se usa en un problema (C31, clase `uf`), que pidió Chris el 13-dic.
+  el recuadro de la fórmula que se usa en un problema (C31, clase `uf`), que pidió Chris el 13-dic, y el cuadro de las
+  fórmulas y los datos (C31, clase `.fd-c`), con el estilo de «Buscar el mcm» de C5 (Chris, 14-dic).
   ↳ Revisión: `cajas-fijas.cjs` · Origen: H3 (su frase «con color o negrita» queda sin efecto por G.2).
 - **C11 · Comprobar sale del resultado y lo dice.** El primer renglón de una comprobación dice qué se comprueba con el
   resultado; el comentario del paso «Comprobar» empieza con «Si…».
@@ -288,11 +294,12 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   escrita en letras y con su nombre; (2) «Los datos»: lo que da el problema, uno por renglón y con su letra; (3) el cálculo:
   lo que falta se saca de los datos con esas fórmulas. Ninguna cuenta usa una fórmula que no se haya escrito antes en ese
   problema, aunque la sección la haya explicado arriba.
-  - **Al usar una fórmula (Chris, 13-dic):** primero un renglón con la fórmula sola en un recuadro (la excepción de C10) y
-    al margen «usamos esta fórmula»; debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar y al
+  - **Al usar una fórmula (Chris, 13 y 14-dic):** primero un renglón con la fórmula sola en un recuadro (la excepción de
+    C10), con aire arriba y abajo para que no se vea apretada, y **sin nota al margen** (Chris, 14-dic: «la fórmula sin la
+    nota a la derecha»; ya no se escribe «usamos esta fórmula»); debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar y al
     margen de dónde sale cada valor («r = 6»); luego la cadena (C14, C15). Lo que se calcula antes (el radio) va antes del
     recuadro.
-  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6 | la mitad del diámetro» → [A = πr²/2] «usamos esta fórmula» →
+  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6 | la mitad del diámetro» → [A = πr²/2] →
     «A = π(6²)/2 | r = 6» → «= 36π/2» → «= 18π».
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
   - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
@@ -300,16 +307,17 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Rectángulo, \(A = bh\):»).
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
-  - **El cuadro de las fórmulas y los datos (Chris, 13 y 14-dic):** dos tarjetas lado a lado, «Las fórmulas» a la
-    izquierda y «Los datos» a la derecha: blancas, con borde gris fino y una franja delgada arriba, azul la de las fórmulas
-    y arena la de los datos, con el título en ese color. Cada renglón lleva su nombre **antes**, en gris y con dos puntos,
-    alineado a los dos puntos: «Rectángulo: A = bh», «Base: b = 12». Sin raya «|» (la raya «hace que la tabla se vea menos
-    limpia») ni el nombre suelto a la derecha («se ve como texto flotante»), y sin fondos de color fuertes (Chris pidió
-    «más sutiles y sobrios»). En celular, una tarjeta debajo de la otra. Pieza de referencia: GEO-21, S1 (clases `.fd`,
-    `.fd-c`, `.fd-f` y `.fd-d`).
-  - **Solo el cuadro de fórmulas y datos va en tarjeta (Chris, 14-dic, GEO-11: «porque pusiste en tarjetas todo el
+  - **El cuadro de las fórmulas y los datos (Chris, 13 y 14-dic):** dos recuadros lado a lado, «Las fórmulas» a la
+    izquierda y «Los datos» a la derecha, con el estilo del recuadro «Buscar el mcm» de ARI-16 (Chris, 14-dic: «era sobrio
+    y se veía bien dentro del área gris»): casi blancos, borde gris muy fino, **sin franja ni color**, el título pequeño en
+    mayúsculas y gris, con aire por dentro, y **los dos a la misma altura** («cuando pones los dos recuadros, que tengan la
+    misma altura»). Cada renglón lleva su nombre **antes**, en gris y con dos puntos, alineado a los dos puntos:
+    «Rectángulo: A = bh», «Base: b = 12». Sin raya «|» (la raya «hace que la tabla se vea menos limpia») ni el nombre
+    suelto a la derecha («se ve como texto flotante»). En celular, un recuadro debajo del otro y nada se sale del borde.
+    Pieza de referencia: GEO-11, S1, y EST-11, S1 (clases `.fd`, `.fd-c`, `.fd-f` y `.fd-d`).
+  - **Solo el cuadro de fórmulas y datos va en recuadro (Chris, 14-dic, GEO-11: «porque pusiste en tarjetas todo el
     procedimiento, es too much»).** Los ejemplos resueltos, sus figuras y sus procedimientos van sueltos sobre el gris de la
-    lámina, sin tarjeta ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), cada uno es
+    lámina, sin tarjeta, recuadro ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), cada uno es
     una columna bien definida (Chris, 14-dic: «se ve todo amontonado… como se separan las columnas se siente mejor definida
     la división»): una raya fina de color a la izquierda (azul el frío, arena el cálido), el título en negritas y oscuro, el
     enunciado debajo en gris, la figura suelta y la cuenta en un bloque gris suave, sin borde, sobre fondo blanco, alineada a
@@ -317,11 +325,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     debajo de la otra. Pieza de referencia: GEO-11, S2 (clases `.gc.fr` y `.gc.ca`).
   - **En los ejemplos que se comparan, la figura va dentro del área gris (Chris, 14-dic, GEO-11: «que las figuras sean parte
     del área gris, se ve raro que estén afuera»).** La figura y la cuenta forman una sola área gris; el título y el enunciado
-    quedan arriba, fuera. Ahí la fórmula va en su recuadro sin la nota «usamos esta fórmula» a la derecha («y la fórmula sin
-    la nota a la derecha»). Clase `.gc-z`, en GEO-11, S2.
-  - **Lo blanco con franja es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
+    quedan arriba, fuera. Clase `.gc-z`, en GEO-11, S2.
+  - **El recuadro claro es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
     solo lo aprobé para que sutilmente diga arriba las fórmulas y los datos, no para que lo metas en los procedimientos»).**
-    Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta.
+    Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta. Las únicas
+    cajas dentro de una cuenta son las de C10 (el recuadro de la fórmula, «Buscar el mcm» de C5).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo
@@ -888,6 +896,8 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Siglas en voz | K2: leer tal cual | Se dicen completas (K18) | K18 es de Chris (13-dic) y más específica |
 | La frase del dibujo | DISEÑO v152, regla 46.3 | T12, con el mismo texto | El DISEÑO es historial desde la v3 |
 | Recuadro fijo | C10: ningún borde | Ningún borde salvo las excepciones, ahora con el de la fórmula (C31) | Chris, 13-dic («en recuadro o circulado: utilizamos esta fórmula») |
+| Nota junto a la fórmula | C31 v3.5: «usamos esta fórmula» al margen del recuadro | La fórmula sola en su recuadro, sin nota | Chris, 14-dic («la fórmula sin la nota a la derecha»; tarjeta «Sí, en todas») |
+| Estilo del cuadro de fórmulas y datos | C31 v3.9: tarjetas blancas con franja azul o arena | Recuadros estilo «Buscar el mcm», sin franja, a la misma altura | Chris, 14-dic («no me está gustando esta tarjeta blanca»; «en el buscar mcm se veía bien») |
 
 ---
 

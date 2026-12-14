@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.11 · 14 de diciembre de 2026 · Cuenta Chris.** Los ejemplos que se comparan en C31 van en columnas: raya fina de
+> color a la izquierda, título oscuro, enunciado debajo y la cuenta en un bloque blanco (Chris, GEO-11, «amontonado»).
+>
 > **v3.10 · 14 de diciembre de 2026 · Cuenta Chris.** Solo el cuadro de fórmulas y datos de C31 va en tarjeta; los ejemplos y
 > los procedimientos, sin tarjeta ni franja, y lo que se compara lleva su frío o su cálido solo en el título (Chris, GEO-11).
 >
@@ -300,8 +303,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     `.fd-c`, `.fd-f` y `.fd-d`).
   - **Solo el cuadro de fórmulas y datos va en tarjeta (Chris, 14-dic, GEO-11: «porque pusiste en tarjetas todo el
     procedimiento, es too much»).** Los ejemplos resueltos, sus figuras y sus procedimientos van sueltos sobre el gris de la
-    lámina, sin tarjeta ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), el color va
-    solo en su título: azul el frío, ámbar el cálido.
+    lámina, sin tarjeta ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), cada uno es
+    una columna bien definida (Chris, 14-dic: «se ve todo amontonado… como se separan las columnas se siente mejor definida
+    la división»): una raya fina de color a la izquierda (azul el frío, arena el cálido), el título en negritas y oscuro, el
+    enunciado debajo en gris, la figura suelta y la cuenta en un bloque blanco suave. En celular, una columna debajo de la
+    otra. Pieza de referencia: GEO-11, S2 (clases `.gc.fr` y `.gc.ca`).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo

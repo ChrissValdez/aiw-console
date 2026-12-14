@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.12 · 14 de diciembre de 2026 · Cuenta Chris.** Lo blanco con franja es solo del cuadro de fórmulas y datos; la cuenta
+> de los ejemplos va en gris suave sobre blanco, como «Las áreas grises» de ALG-16 (Chris, GEO-11, «se ve horrible»).
+>
 > **v3.11 · 14 de diciembre de 2026 · Cuenta Chris.** Los ejemplos que se comparan en C31 van en columnas: raya fina de
 > color a la izquierda, título oscuro, enunciado debajo y la cuenta en un bloque blanco (Chris, GEO-11, «amontonado»).
 >
@@ -306,8 +309,12 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     lámina, sin tarjeta ni franja. Cuando se comparan dos ejemplos (la regla 10: uno en frío y otro en cálido), cada uno es
     una columna bien definida (Chris, 14-dic: «se ve todo amontonado… como se separan las columnas se siente mejor definida
     la división»): una raya fina de color a la izquierda (azul el frío, arena el cálido), el título en negritas y oscuro, el
-    enunciado debajo en gris, la figura suelta y la cuenta en un bloque blanco suave. En celular, una columna debajo de la
-    otra. Pieza de referencia: GEO-11, S2 (clases `.gc.fr` y `.gc.ca`).
+    enunciado debajo en gris, la figura suelta y la cuenta en un bloque gris suave, sin borde, sobre fondo blanco, alineada a
+    la misma altura en las dos columnas: es «Las áreas grises» de ALG-16, S1 («¿Directa o inversa?»). En celular, una columna
+    debajo de la otra. Pieza de referencia: GEO-11, S2 (clases `.gc.fr` y `.gc.ca`).
+  - **Lo blanco con franja es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
+    solo lo aprobé para que sutilmente diga arriba las fórmulas y los datos, no para que lo metas en los procedimientos»).**
+    Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta.
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo

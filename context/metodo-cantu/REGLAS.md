@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.15 · 14 de diciembre de 2026 · Cuenta Chris.** En los problemas con fórmulas (C31), el procedimiento va **sin notas
+> a la derecha** (Chris votó la opción B en GEO-11), el título lleva aire antes de la fórmula, el resultado y su frase
+> empiezan en la misma orilla que los pasos, y en los ejemplos que se comparan el área gris ocupa toda la columna, con los
+> pasos alineados a los datos y más interlineado. Revisadas C16, C31, E9 y la tabla de reemplazos para que no se contradigan.
+>
 > **v3.14 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de fórmulas y datos copia el recuadro «Buscar el mcm» de
 > ARI-16 (sin franja ni color, los dos a la misma altura, con aire), el recuadro de la fórmula gana aire arriba y abajo y
 > se quita «usamos esta fórmula» en todas las lecciones (Chris, 14-dic). Revisadas C10, C31 y la tabla de reemplazos para que
@@ -245,6 +250,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   la izquierda está la incógnita, cada paso es la ecuación completa.
   ↳ Origen: G.3 y D.15 (dicen lo mismo); la sustitución, Chris 13-dic (GEO-21).
 - **C16 · La leyenda de un renglón va al margen,** con su raya, todas a la misma altura. ↳ Origen: regla 29.
+  **Excepción:** en los problemas con fórmulas (C31) el procedimiento va sin leyendas al margen (Chris, 14-dic).
 
 ### Color y negrita
 - **C17 · Sin color en la cuenta.** Lo que cambia en el paso va en tinta y lo demás en gris claro #AEB6C3. Se acabaron los
@@ -296,11 +302,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   problema, aunque la sección la haya explicado arriba.
   - **Al usar una fórmula (Chris, 13 y 14-dic):** primero un renglón con la fórmula sola en un recuadro (la excepción de
     C10), con aire arriba y abajo para que no se vea apretada, y **sin nota al margen** (Chris, 14-dic: «la fórmula sin la
-    nota a la derecha»; ya no se escribe «usamos esta fórmula»); debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar y al
-    margen de dónde sale cada valor («r = 6»); luego la cadena (C14, C15). Lo que se calcula antes (el radio) va antes del
+    nota a la derecha»; ya no se escribe «usamos esta fórmula»); debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar
+    (de dónde sale cada valor lo dice Coli, no una nota); luego la cadena (C14, C15). Lo que se calcula antes (el radio) va antes del
     recuadro.
-  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6 | la mitad del diámetro» → [A = πr²/2] →
-    «A = π(6²)/2 | r = 6» → «= 36π/2» → «= 18π».
+  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6» → [A = πr²/2] → «A = π(6²)/2» →
+    «= 36π/2» → «= 18π».
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
   - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
     renglones que la web (E10); si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
@@ -326,6 +332,13 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   - **En los ejemplos que se comparan, la figura va dentro del área gris (Chris, 14-dic, GEO-11: «que las figuras sean parte
     del área gris, se ve raro que estén afuera»).** La figura y la cuenta forman una sola área gris; el título y el enunciado
     quedan arriba, fuera. Clase `.gc-z`, en GEO-11, S2.
+  - **El procedimiento, sin notas a la derecha y alineado (Chris, 14-dic, GEO-11: «el resultado no se ve alineado al resto
+    del procedimiento»; «se ve súper amontonado el interlineado»; «tanto espacio desperdiciado»; votó quitar las notas).**
+    Los pasos van solos, sin leyenda ni raya al margen (la excepción de C16); el título del procedimiento lleva aire antes
+    del recuadro de la fórmula; el título, los pasos, el «Resultado» y su frase empiezan en la misma orilla izquierda (en
+    pantalla ancha, una columna centrada; en celular, a la orilla). En los ejemplos que se comparan, el área gris ocupa todo
+    el ancho de su columna, el texto y la cuenta empiezan en su orilla izquierda, los pasos quedan alineados con los datos
+    y con interlineado holgado. Pieza de referencia: GEO-11, S1 y S2.
   - **El recuadro claro es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
     solo lo aprobé para que sutilmente diga arriba las fórmulas y los datos, no para que lo metas en los procedimientos»).**
     Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta. Las únicas
@@ -364,6 +377,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   En Cálculo, se deriva lo que se integró.
 - **E9 · El resultado, solo y en su forma más simple:** un paso «Resultado» con solo el valor final, en negrita, en el
   recuadro verde. En un problema con texto, abajo una nota verde sin etiqueta que responde con sus unidades («Quedan $32.»).
+  En los problemas con fórmulas (C31), el «Resultado» y su frase van en la misma orilla que los pasos, no centrados aparte.
   ↳ Revisión: `resultado-simple` (D11 de densidad) · Origen: D.16, D.17.
 - **E10 · La slide sale de la web:** los mismos renglones, el mismo modelo de tarjeta (B1) y el mismo error común. Puede
   partir un paso en dos tarjetas, nunca saltarse un renglón ni cambiar un número.
@@ -897,6 +911,8 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | La frase del dibujo | DISEÑO v152, regla 46.3 | T12, con el mismo texto | El DISEÑO es historial desde la v3 |
 | Recuadro fijo | C10: ningún borde | Ningún borde salvo las excepciones, ahora con el de la fórmula (C31) | Chris, 13-dic («en recuadro o circulado: utilizamos esta fórmula») |
 | Nota junto a la fórmula | C31 v3.5: «usamos esta fórmula» al margen del recuadro | La fórmula sola en su recuadro, sin nota | Chris, 14-dic («la fórmula sin la nota a la derecha»; tarjeta «Sí, en todas») |
+| Notas al margen del procedimiento | C16: la leyenda de cada renglón al margen, con su raya | En los problemas con fórmulas (C31), sin notas | Chris, 14-dic (tarjeta «B: Sin notas», GEO-11) |
+| Dónde va el resultado | El «Resultado» centrado aparte bajo la cuenta | En la misma orilla que los pasos (C31, E9) | Chris, 14-dic («no se ve alineado al resto del procedimiento») |
 | Estilo del cuadro de fórmulas y datos | C31 v3.9: tarjetas blancas con franja azul o arena | Recuadros estilo «Buscar el mcm», sin franja, a la misma altura | Chris, 14-dic («no me está gustando esta tarjeta blanca»; «en el buscar mcm se veía bien») |
 
 ---

@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.16 · 14 de diciembre de 2026 · Cuenta Chris.** En los ejemplos que se comparan, la cuenta va centrada como bloque
+> dentro del área gris (no a la orilla) y con más interlineado (Chris, GEO-11).
+>
 > **v3.15 · 14 de diciembre de 2026 · Cuenta Chris.** En los problemas con fórmulas (C31), el procedimiento va **sin notas
 > a la derecha** (Chris votó la opción B en GEO-11), el título lleva aire antes de la fórmula, el resultado y su frase
 > empiezan en la misma orilla que los pasos, y en los ejemplos que se comparan el área gris ocupa toda la columna, con los
@@ -337,8 +340,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     Los pasos van solos, sin leyenda ni raya al margen (la excepción de C16); el título del procedimiento lleva aire antes
     del recuadro de la fórmula; el título, los pasos, el «Resultado» y su frase empiezan en la misma orilla izquierda (en
     pantalla ancha, una columna centrada; en celular, a la orilla). En los ejemplos que se comparan, el área gris ocupa todo
-    el ancho de su columna, el texto y la cuenta empiezan en su orilla izquierda, los pasos quedan alineados con los datos
-    y con interlineado holgado. Pieza de referencia: GEO-11, S1 y S2.
+    el ancho de su columna; el texto va a su orilla izquierda y la cuenta (fórmula, datos y pasos) va **centrada como bloque**,
+    con sus renglones desde el mismo borde y con interlineado holgado (Chris, 14-dic: «debería ser alineado al centro el bloque
+    de procedimiento como siempre»; «todavía falta espacio de interlineado»). Pieza de referencia: GEO-11, S1 y S2.
   - **El recuadro claro es exclusivo del cuadro de fórmulas y datos (Chris, 14-dic: «el recuadro blanco se ve horrible;
     solo lo aprobé para que sutilmente diga arriba las fórmulas y los datos, no para que lo metas en los procedimientos»).**
     Ningún procedimiento, cuenta o ejemplo lleva tarjeta ni bloque blanco: la cuenta va en gris suave o suelta. Las únicas

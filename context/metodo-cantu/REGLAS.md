@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.8 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de las fórmulas y los datos de C31 lleva el nombre antes, en
+> negritas y con dos puntos («Base: b = 12»): la forma A que eligió Chris entre tres propuestas.
+>
 > **v3.7 · 14 de diciembre de 2026 · Cuenta Chris.** El cuadro de las fórmulas y los datos de C31 va sin la raya «|»
 > entre cada fórmula o dato y su leyenda: la leyenda, en gris pequeño a su lado (Chris, 14-dic). Las notas al margen de
 > una cuenta conservan su raya.
@@ -283,9 +286,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
   - **El cuadro de las fórmulas y los datos (Chris, 13-dic):** un solo cuadro blanco con dos columnas, «Las fórmulas» a la
-    izquierda y «Los datos» a la derecha, cada renglón con su leyenda («rectángulo», «base») en gris pequeño a su lado,
-    **sin raya «|»** (Chris, 14-dic: la raya «hace que la tabla se vea menos limpia y entendible»); en celular, las
-    fórmulas arriba y los datos abajo. Es una tabla, no un renglón de cuenta: la raya de la columna al margen (la de
+    izquierda y «Los datos» a la derecha. Cada renglón lleva su nombre **antes**, en negritas y con dos puntos, alineado a
+    los dos puntos: «Rectángulo: A = bh», «Base: b = 12» (Chris, 14-dic, la forma A de tres propuestas). Sin raya «|» (la
+    raya «hace que la tabla se vea menos limpia y entendible») y sin el nombre suelto a la derecha (se veía «como texto
+    flotante, no como descriptor»). Es la misma forma «Altura: 12 cm» de la tarjeta del problema. En celular, las
+    fórmulas arriba y los datos abajo, con la misma forma. Es una tabla, no un renglón de cuenta: la raya de la columna al margen (la de
     REGLA-COLUMNA-AL-MARGEN, «usamos esta fórmula» y las notas del despeje) sigue igual. Pieza de referencia: GEO-21, S1
     (clase `.fd`).
   ↳ Vale en: web, slide y Coli, en todas las áreas y en cualquier materia nueva · Lo aplica: quien escribe la pantalla y

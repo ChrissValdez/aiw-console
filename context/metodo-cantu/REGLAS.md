@@ -1,5 +1,8 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.17 · 14 de diciembre de 2026 · Cuenta Chris.** Una sola regla de alineación para todo procedimiento: la misma
+> orilla izquierda y el «=» de la cadena colgado (C14), también en los ejemplos de dos columnas (Chris votó la A).
+>
 > **v3.16 · 14 de diciembre de 2026 · Cuenta Chris.** En los ejemplos que se comparan, la cuenta va centrada como bloque
 > dentro del área gris (no a la orilla) y con más interlineado (Chris, GEO-11).
 >
@@ -247,6 +250,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 ### La cadena
 - **C14 · Cuando se calcula, cadena:** la partida sola en el primer renglón, en la columna de las expresiones, y cada
   renglón de abajo empieza con «=». Nunca dos «=» en un renglón.
+  **Una sola orilla (Chris, 14-dic, tarjeta «A: Una orilla, el = colgado»):** en todo procedimiento, los renglones
+  empiezan en la misma orilla izquierda y el «=» de la cadena cuelga a la izquierda de esa orilla; vale en la lámina y en
+  los ejemplos de dos columnas (datos, cadena y pasos, en el mismo borde). No se alinea por el «=». Pieza: GEO-11, S3.
   ↳ Vale en: web y slide · Revisión: regla 29 (rojo) y `cadena-partida-5` · Origen: G.3.
 - **C15 · Se repite el lado izquierdo solo cuando cambia la ecuación entera** (despejar: «5b = 56», luego «b = 11.2») o al
   sustituir en una fórmula (C31: debajo de «A = bh» va «A = 12(5)», y de ahí la cadena con «=»). En el ejemplo guiado, si a
@@ -916,6 +922,7 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Recuadro fijo | C10: ningún borde | Ningún borde salvo las excepciones, ahora con el de la fórmula (C31) | Chris, 13-dic («en recuadro o circulado: utilizamos esta fórmula») |
 | Nota junto a la fórmula | C31 v3.5: «usamos esta fórmula» al margen del recuadro | La fórmula sola en su recuadro, sin nota | Chris, 14-dic («la fórmula sin la nota a la derecha»; tarjeta «Sí, en todas») |
 | Notas al margen del procedimiento | C16: la leyenda de cada renglón al margen, con su raya | En los problemas con fórmulas (C31), sin notas | Chris, 14-dic (tarjeta «B: Sin notas», GEO-11) |
+| Cómo se alinea un procedimiento | Cada bloque de los ejemplos de dos columnas en su propia orilla | Una sola orilla y el «=» de la cadena colgado (C14) | Chris, 14-dic (tarjeta «A: Una orilla, el = colgado») |
 | Dónde va el resultado | El «Resultado» centrado aparte bajo la cuenta | En la misma orilla que los pasos (C31, E9) | Chris, 14-dic («no se ve alineado al resto del procedimiento») |
 | Estilo del cuadro de fórmulas y datos | C31 v3.9: tarjetas blancas con franja azul o arena | Recuadros estilo «Buscar el mcm», sin franja, a la misma altura | Chris, 14-dic («no me está gustando esta tarjeta blanca»; «en el buscar mcm se veía bien») |
 

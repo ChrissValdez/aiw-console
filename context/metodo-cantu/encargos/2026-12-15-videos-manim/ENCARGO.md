@@ -24,9 +24,14 @@ sigue con lo que no necesita voz (guion y animación).
 
 - Horizontal 1920×1080, 30 fps, de 60 a 120 segundos.
 - Manim, sincronizado con la voz (un paso de guion = una escena o un movimiento).
-- Voz de Coli «Rápida mexicana» (regla K25 de `context/metodo-cantu/REGLAS.md`): voz `DGqQmo441r9TwJq0migX`, modelo
-  `eleven_v4_turbo`, idioma `es`, stability 0.65, speed 1.2, `[mexican accent]` al inicio de todo paso y `[fast]` en los
-  pasos de 60 letras o más. Programa de referencia: `metodo-cantu-dashboard/herramientas/regrabar-pasos.mjs` (rama `main`).
+- Voz de Coli «Rápida mexicana» (regla K25 de `context/metodo-cantu/REGLAS.md`): voz `DGqQmo441r9TwJq0migX`, idioma
+  `es`, stability 0.65, speed 1.2, `[mexican accent]` al inicio de todo paso y `[fast]` en los pasos de 60 letras o más.
+- **Corrección de Chris (15 dic, 23:33 UTC): el modelo es el v4 normal, no el turbo, y la voz se genera por el MCP de
+  ElevenLabs** (*«usaremos modelo v4 normal con mcp recuerdas?»*). En el MCP es `model_id: eleven_v4`. Si el MCP no deja
+  fijar stability o speed, usa sus etiquetas de voz (`[mexican accent]`, `[fast]`) y anota en tu aviso qué ajuste no se
+  pudo poner. Sigue las instrucciones del propio conector sobre cuántas tomas genera y no repitas una llamada para
+  reintentar (cada llamada cobra). El programa de antes (`metodo-cantu-dashboard/herramientas/regrabar-pasos.mjs`, con
+  `eleven_v4_turbo` por la API) queda solo como referencia de cómo se parte el guion en pasos.
 - Guion con las reglas de Coli (sección 7 de REGLAS.md): de tú, sin siglas ni cifras en voz (K18), lo que dice está en
   pantalla (K12), toda transformación dice para qué se hace (K34). Cada paso es su propio audio (K27), para regrabar solo uno.
 - Transcripción automática de cada audio contra el texto (K26) antes de animar.

@@ -1,5 +1,13 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.21 · 15 de diciembre de 2026 · Cuenta Chris.** Siete decisiones de Chris tras la revisión de ARI-23 («arregla las
+> recomendaciones», 15-dic): la letra que se define va con su «=» (C14); negrita también en el resultado de cada explicación
+> (C18); franjas de las piezas del motor sí, cajitas de color en una cuenta no (C10); el rótulo de periodo («AÑO 1») junto a
+> su cuenta (C1, C16); el gris fijo solo para la cuenta de antes completa, nunca para un trozo de la que se opera (B2, C17); el
+> color de los signos de ARI-03 se queda (C17); y el resultado de un redondeo se escribe exacto (C26). C17 ya tiene revisión
+> en rojo (`color-en-cuenta.cjs`, dentro de `compila-web` y `compila-slide`): la regla quitó el color el 5-dic, pero sin
+> revisión sobrevivió en 35 lecciones. S3 aclara cuándo no va la slide P1 de S2.
+>
 > **v3.20 · 15 de diciembre de 2026 · Cuenta Chris.** El ejemplo paso a paso con fórmulas sigue el mismo formato que las
 > explicaciones (C31): cada dato con su letra, el paso que usa la fórmula escribe la sustitución con su letra («A = 16(20)»)
 > y sin comentario a la derecha (Chris eligió «Sí, mismo formato», 15-dic). Revisadas C31, E2, E5 y E6.
@@ -169,8 +177,9 @@
   - El «203 de 216» del 13-dic salió de una cuenta automática que no sirve. La revisión a mano de las cinco áreas quedó
     hecha el 13-dic (ver la sección 12, punto 3).
 - **B2 · Resaltar no es poner negrita.** «Resaltar» es lo que hace Coli al explicar: lo que señala va en negro normal y todo
-  lo demás de la cuenta en gris claro #AEB6C3. La «negrita» es solo del resultado final. El gris fijo de una fórmula (lo que
-  no cambia en un paso) es parte de la pantalla y no depende de Coli.
+  lo demás de la cuenta en gris claro #AEB6C3. La «negrita» es solo del resultado (C18). El gris fijo escrito en la
+  pantalla solo se usa para la cuenta de antes completa, arriba del paso (B1); nunca para un trozo de la cuenta que se opera
+  (el «10,000» gris de ARI-23: Chris, 15-dic). Atenuar un trozo es trabajo de Coli al señalar.
   ↳ Vale en: web y slide · Lo aplica: el presentador de Coli (`enfocaProc` y `atenua`) y quien escribe la pantalla ·
   Revisión: `trozo-lee.cjs` (amarillo) y `feedback.cjs` regla «negrita» (amarillo) · Origen: G.2, H24.
 - **B3 · Un paso de Coli.** Un paso de «Explícame» es una frase corta (2 a 9 segundos) con su número fijo («S1-04»), que se
@@ -259,6 +268,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   ALG-65); el recuadro del cálculo auxiliar (C5, «Buscar el mcm», clase `.fs-mcm`) y el contorno punteado de «Aparte» (C29);
   el recuadro de la fórmula que se usa en un problema (C31, clase `uf`), que pidió Chris el 13-dic, y el cuadro de las
   fórmulas y los datos (C31, clase `.fd-c`), con el estilo de «Buscar el mcm» de C5 (Chris, 14-dic).
+  **Franjas sí, cajitas no (Chris, 15-dic):** la franja de color de las piezas del motor (la tarjeta de la fórmula, la tabla,
+  las tarjetas de la slide y los pasos del ejemplo guiado) se queda. Lo que no va es una cajita de color alrededor de un
+  número dentro de una cuenta (los «+100», «+105» de ARI-23).
   ↳ Revisión: `cajas-fijas.cjs` · Origen: H3 (su frase «con color o negrita» queda sin efecto por G.2).
 - **C11 · Comprobar sale del resultado y lo dice.** El primer renglón de una comprobación dice qué se comprueba con el
   resultado; el comentario del paso «Comprobar» empieza con «Si…».
@@ -271,23 +283,32 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 ### La cadena
 - **C14 · Cuando se calcula, cadena:** la partida sola en el primer renglón, en la columna de las expresiones, y cada
   renglón de abajo empieza con «=». Nunca dos «=» en un renglón.
+  **La letra que se define (Chris, 15-dic, ARI-23 S2):** cuando la cadena calcula una letra, la letra va con su «=» en el
+  primer renglón («i = 0.12 ÷ 2», debajo «= 0.06»), no sola arriba. La partida sola queda para las cadenas que parten de una
+  expresión («2,000(1.05)(1.05)(1.05)», debajo «= 2,000(1.05)³»).
   **Una sola orilla (Chris, 14-dic, tarjeta «A: Una orilla, el = colgado»):** en todo procedimiento, los renglones
   empiezan en la misma orilla izquierda y el «=» de la cadena cuelga a la izquierda de esa orilla; vale en la lámina y en
   los ejemplos de dos columnas (datos, cadena y pasos, en el mismo borde). No se alinea por el «=». Pieza: GEO-11, S3.
-  ↳ Vale en: web y slide · Revisión: regla 29 (rojo) y `cadena-partida-5` · Origen: G.3.
+  ↳ Vale en: web y slide · Revisión: regla 29 (rojo) y `cadena-partida-5`; la letra que se define la acepta
+  `formaCuenta.mjs` (15-dic) · Origen: G.3.
 - **C15 · Se repite el lado izquierdo solo cuando cambia la ecuación entera** (despejar: «5b = 56», luego «b = 11.2») o al
   sustituir en una fórmula (C31: debajo de «A = bh» va «A = 12(5)», y de ahí la cadena con «=»). En el ejemplo guiado, si a
   la izquierda está la incógnita, cada paso es la ecuación completa.
   ↳ Origen: G.3 y D.15 (dicen lo mismo); la sustitución, Chris 13-dic (GEO-21).
 - **C16 · La leyenda de un renglón va al margen,** con su raya, todas a la misma altura. ↳ Origen: regla 29.
+  **Excepción (Chris, 15-dic):** el rótulo corto de un periodo en una tabla de periodos («AÑO 1», «AÑO 2») va junto a su
+  cuenta, a la izquierda, como en ARI-23 S1; no cuenta como texto para C1. ↳ Revisión: a mano (revisión profunda).
   **Excepción:** en los problemas con fórmulas (C31) el procedimiento va sin leyendas al margen (Chris, 14-dic).
 
 ### Color y negrita
-- **C17 · Sin color en la cuenta.** Lo que cambia en el paso va en tinta y lo demás en gris claro #AEB6C3. Se acabaron los
-  colores de bloque (las reglas viejas 356, 372, 159 y 41.12).
-  ↳ Vale en: web y slide · Revisión: `foco-del-paso` (rojo: negrita fuera del resultado; ya no exige el color de bloque) ·
-  Origen: G.2.
-- **C18 · La negrita, solo en el resultado final** (el renglón del recuadro verde). Ni la pieza que se opera, ni el paso,
+- **C17 · Sin color en la cuenta.** Lo que cambia en el paso va en tinta y lo demás en gris claro #AEB6C3 (solo la cuenta
+  de antes completa: B2). Se acabaron los colores de bloque (las reglas viejas 356, 372, 159 y 41.12). Excepciones: la raya
+  de lo que se cancela (C19), el zigzag (C20) y los signos en rojo y verde de ARI-03, que son el tema de esa lección (Chris,
+  15-dic).
+  ↳ Vale en: web y slide · Revisión: `color-en-cuenta.cjs` (rojo, dentro de `compila-web` y `compila-slide`, desde el
+  15-dic) y `foco-del-paso` (rojo: negrita fuera del resultado) · Origen: G.2.
+- **C18 · La negrita, solo en el resultado.** El resultado final del ejemplo (el recuadro verde) y el resultado que cierra
+  cada explicación («= 2,315.25», «C = 1,000»; Chris, 15-dic): uno por explicación. Ni la pieza que se opera, ni el paso,
   ni el planteamiento, ni un número suelto.
   ↳ Revisión: `feedback.cjs` «negrita» (amarillo) y `foco-del-paso` · Origen: G.2.
 - **C19 · Lo que se cancela** lleva una raya fina en gris oscuro solo sobre el número. ↳ Origen: 5-dic.
@@ -307,6 +328,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **C26 · El resultado con medida:** la cuenta sin unidad; el resultado exacto y luego «≈» con su unidad; si el problema no
   dice, a dos decimales. Al pasar π (o una raíz) a decimal, primero el renglón con el valor puesto y después la cuenta
   (C3); π vale lo que diga el problema y, si no dice, 3.1416.
+  **Un decimal largo en medio de una cuenta (Chris, 15-dic, ARI-23):** se escribe exacto para que el resultado no cambie,
+  y Coli lo lee redondeado a tres decimales («más o menos uno punto uno cinco ocho»). ↳ Revisión: a mano (revisión profunda).
   ↳ Origen: 5-dic; el paso de π, Chris 13-dic (GEO-21: «debió haber cambiado 18 (3.1416) en un paso intermedio»).
 - **C27 · Cálculo integral y Ecuaciones diferenciales:** la tabla T1 a T12 (`cantu-lessons/docs/referencias/
   TABLA-DE-ESCRITURA-CALCULO.md`), con su revisión `escritura-calculo`. En corto: `\operatorname{sen}`, `\ln`, `\log_b`,
@@ -463,7 +486,8 @@ web (secciones 2 a 5).
   el paso 0. La frase de entrada de la sección (T9) va en esta tarjeta, sin etiqueta.
   ↳ Lo aplica: `slide-formatos.cjs` (etiqueta `problema-p1`) · Origen: D.3, D.12, G.6 (la D.3 pedía subtítulo «Problema N
   de M»; desde la D.12 va sin subtítulo).
-- **S3 · Problemas razonados** (enunciado con datos y pregunta): la tarjeta de E2 (`problema-slide`), sin P1.
+- **S3 · Problemas razonados** (enunciado con datos y pregunta): la tarjeta de E2 (`problema-slide`), sin P1. La P1 de S2
+  es solo para el problema directo (una cuenta sin enunciado); si el ejemplo tiene enunciado, manda S3 (15-dic, ARI-23).
 - **S4 · No resolver dos veces:** una slide que ya resuelve el ejemplo va después del paso a paso, como cierre. ↳ Origen: D.7.
 - **S5 · El paso a paso de la slide** sigue B1 y E4 a E9: la tarjeta muestra lo que hay que hacer, su título lo nombra y la
   siguiente muestra el resultado.
@@ -880,6 +904,17 @@ web (secciones 2 a 5).
 - **Las páginas se publican** en la plataforma de revisión (`cantu-revisiones`) y suben a Moodle por etapas, cada una
   con el sí de Chris.
 - **No se graba audio en masa** sin el sí de Chris, y nunca con errores de `pasos.cjs`.
+- **Cómo se revisa una lección a fondo (Chris, 15-dic, tras ARI-23: «otra vez se brincó la revisión errores obvios»).**
+  Las revisiones sí veían los errores; lo que fallaba era el paso de los hallazgos a la corrección. Desde hoy:
+  - Fotos frescas: la web y cada pantalla de la slide se fotografían en el momento, nunca desde carpetas guardadas
+    (`miniaturas/` no se actualiza al compilar); en la web, cada tarjeta del ejemplo abierta.
+  - Cinco revisores en paralelo, uno por grupo de reglas (texto, cuentas, ejemplo y notas, slide, voz de Coli), sobre la
+    lección completa, web y slide.
+  - Una sola tabla con todos los hallazgos, sin repetidos, y cada uno con su destino: **corrijo**, **decide Chris** (choca
+    con una regla o un diseño aprobado) o **no aplica** con su razón. Ninguno queda en «sigue». Chris ve la tabla completa.
+  - Se corrige la causa, no el síntoma, y por cada hallazgo se pregunta por qué no lo atrapó una revisión automática; si se
+    puede, se agrega esa revisión en rojo en el mismo cambio.
+  - La lección no se da por terminada hasta que una verificación nueva, con fotos nuevas, deja la tabla sin «corrijo».
 - **Moodle se trabaja con Opus 5.5 en esfuerzo extra (xhigh).**
 
 ---

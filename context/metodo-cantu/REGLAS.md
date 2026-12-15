@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.24 · 15 de diciembre de 2026 · Cuenta Chris.** C17 también se revisa en lo que pinta el estilo de la página
+> (`color-en-cuenta-web.cjs`, rojo dentro de `compila-web`): la revisión de antes solo leía el color escrito dentro de las
+> fórmulas, y el azul de las cuentas armadas a mano se colaba (Chris en ARI-19: «la palabra inicial está de otro color,
+> otra vez»). Encontró 66 lecciones; 64 ya se limpiaron y ARI-01 queda anotada.
+>
 > **v3.23 · 15 de diciembre de 2026 · Cuenta Chris.** T13 nueva, «Lo que cambia se dibuja», con su aviso en amarillo
 > (`apoyo-visual.cjs`). Sale de las gráficas de crecimiento y depreciación de ARI-23 (Chris: «sí, adelante»). Se aplica
 > primero a 7 lecciones (ARI-19, ARI-22, ALG-42, EST-23, FUN-11, FUN-28 y FUN-29), una por una y con boceto aprobado.
@@ -332,7 +337,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   de antes completa: B2). Se acabaron los colores de bloque (las reglas viejas 356, 372, 159 y 41.12). Excepciones: la raya
   de lo que se cancela (C19), el zigzag (C20) y los signos en rojo y verde de ARI-03, que son el tema de esa lección (Chris,
   15-dic).
-  ↳ Vale en: web y slide · Revisión: `color-en-cuenta.cjs` (rojo, dentro de `compila-web` y `compila-slide`, desde el
+  ↳ Vale en: web y slide · Revisión: `color-en-cuenta-web.cjs` (rojo, en `compila-web`: el color que pinta el navegador en
+  cada cuenta, también el que pone el estilo) y `color-en-cuenta.cjs` (rojo, dentro de `compila-web` y `compila-slide`, desde el
   15-dic) y `foco-del-paso` (rojo: negrita fuera del resultado) · Origen: G.2.
 - **C18 · La negrita, solo en el resultado.** El resultado final del ejemplo (el recuadro verde) y el resultado que cierra
   cada explicación («= 2,315.25», «C = 1,000»; Chris, 15-dic): uno por explicación. Ni la pieza que se opera, ni el paso,

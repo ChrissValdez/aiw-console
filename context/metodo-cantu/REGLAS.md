@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.23 · 15 de diciembre de 2026 · Cuenta Chris.** T13 nueva, «Lo que cambia se dibuja», con su aviso en amarillo
+> (`apoyo-visual.cjs`). Sale de las gráficas de crecimiento y depreciación de ARI-23 (Chris: «sí, adelante»). Se aplica
+> primero a 7 lecciones (ARI-19, ARI-22, ALG-42, EST-23, FUN-11, FUN-28 y FUN-29), una por una y con boceto aprobado.
+>
 > **v3.22 · 15 de diciembre de 2026 · Cuenta Chris.** Las revisiones de la slide, con lo que se aprendió de por qué fallan
 > las de la web (Chris: «analiza todo lo que descubrimos de por qué fallan las revisiones y aplícalo a slide también»; plan
 > aprobado: «Sí, todo el plan»). E10 pasa a rojo renglón por renglón (`slide-igual-web.cjs`), S3 y S4 tienen revisión en
@@ -232,6 +236,20 @@
   lo marcado.
   ↳ Vale en: web y slide · Lo aplica: quien escribe la pantalla · Origen: DISEÑO v152, regla 46.3 (13-dic), que se trae aquí
   porque el DISEÑO es historial.
+- **T13 · Lo que cambia se dibuja (Chris, 15-dic, ARI-23: «quitar contenido no es la solución ideal»; con las gráficas,
+  «mucho mejor»; la regla, «sí, adelante»).** Cuando una sección explica cómo cambia una cantidad, o compara cantidades, lleva
+  un dibujo sencillo en lugar de texto repetido: barras que crecen o bajan, dos grupos lado a lado, una recta con puntos.
+  - Los datos se escogen para que el cambio se note a simple vista (en ARI-23, 20 % y 15 % en 5 periodos, no 2 % en 2).
+  - Se marca lo que se suma o se pierde; el dibujo lleva 7 números o menos (los extremos y lo que importa).
+  - La fórmula va abajo del dibujo, y el texto queda en una frase. Va igual en la web y en la slide (E10); si en la slide
+    no cabe con letra de 29,3 px o más (S8), va en dos slides.
+  - El dibujo reemplaza texto (N1), nunca se agrega encima; una sección que ya se entiende se queda (T4).
+  - Cada dibujo es un bloque hecho a mano con su fila en `BLOQUES-PROVISIONALES.md`.
+  - Bien (ARI-23, «Crecimiento y depreciación»): 1,000 bacterias al 20 % por hora y un auto de $300,000 que pierde el 15 % al
+    año, 5 barras cada uno, con lo que se suma o se pierde marcado.
+  - Cada lección nueva con este dibujo pasa por un boceto que Chris aprueba antes de aplicarlo.
+  ↳ Vale en: web y slide · Revisión: `apoyo-visual.cjs` (amarillo: una sección con dos o más palabras de cambio y sin
+  dibujo; el revisor de texto decide «corrijo» o «no aplica») · Origen: 15-dic, ARI-23.
 
 ---
 

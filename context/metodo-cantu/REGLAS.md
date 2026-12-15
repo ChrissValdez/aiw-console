@@ -1,5 +1,11 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.19 · 15 de diciembre de 2026 · Cuenta Chris.** Revisión a ciegas de las reglas de mate tras la v3.18 (lo pidió
+> Chris el 15-dic: «lo nuevo… aseguránd[o]te que no haga problema con reglas viejas»). Sin reglas nuevas: se corrigen
+> ejemplos y frases que la v3.18 dejó atrás (C31: «Área del rectángulo:», el medio círculo en el cálculo), C10 nombra
+> las cajas de C5 y C29, C6 remite a C14, E2 pide la letra de cada dato (C31), C8 y C22 dicen que el «÷» de simplificar
+> sí vale, y la sección 8 nombra bien la versión vigente de la retro de mate (v1.7).
+>
 > **v3.18 · 14 de diciembre de 2026 · Cuenta Chris.** La figura se explica desde lo que piden, no se describe (T2, K35);
 > cada fórmula lleva su nombre formal y cada medida es su propio dato, aunque valgan lo mismo (C31). Revisadas T2, T12,
 > K35, C31 y E2 para que no se contradigan (Chris, GEO-21).
@@ -230,21 +236,23 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **C5 · Un cálculo auxiliar va en un solo recuadro** dentro del procedimiento (el mcm y sus múltiplos), y Coli lo explica
   en un paso.
   ↳ Revisión: `feedback.cjs` «caja-paso» (rojo) · Origen: H8.
-- **C6 · Las cuentas arrancan del mismo borde** y el «=» cuelga a su izquierda; un «=» no cuelga bajo un renglón que empieza
-  con palabras.
+- **C6 · Las cuentas arrancan del mismo borde** y el «=» cuelga a su izquierda (es la «una sola orilla» de C14); un «=» no
+  cuelga bajo un renglón que empieza con palabras.
   ↳ Revisión: `feedback.cjs` «etiqueta-igual» (amarillo) y la alineación de `compila-web.cjs` · Origen: H9.
 - **C7 · Una cuenta por renglón.** Dos fórmulas con operación no van seguidas separadas por «:» o «,»; un dato y su cuenta
   tampoco («Con x = 2:» arriba, la cuenta abajo). Una lista de datos sueltos sí cabe en un renglón.
   ↳ Vale en: web y slide · Revisión: `cuentas-seguidas` (D9 de densidad) · Origen: D.14.
 - **C8 · Simplificar se ve como operación:** la fracción que se simplifica lleva su renglón \(\dfrac{15 \div 3}{24 \div 3}\)
-  antes del resultado. Sin notas al pie que expliquen un renglón intermedio.
+  antes del resultado. Sin notas al pie que expliquen un renglón intermedio. Ese «÷» dentro de la fracción es parte de la
+  regla y no choca con C22.
   ↳ Revisión: a mano · Origen: H20.
 - **C9 · Una fracción que se invierte se ve invertida,** dentro de la expresión completa (nunca sola en su renglón), con la
   flecha curva solo sobre la fracción que se voltea; luego la multiplicación por el recíproco escrito como fracción. Las
   flechas en cruz son solo del zigzag.
   ↳ Revisión: a mano · Origen: H21.
 - **C10 · Ningún recuadro fijo además del de Coli.** El énfasis estático de la pantalla va en gris (lo que no cambia) y
-  tinta (lo que cambia), nunca en un borde. Excepciones escritas en el detector (la casilla de ALG-05, los círculos de ALG-65)
+  tinta (lo que cambia), nunca en un borde. Excepciones: las escritas en el detector (la casilla de ALG-05, los círculos de
+  ALG-65); el recuadro del cálculo auxiliar (C5, «Buscar el mcm», clase `.fs-mcm`) y el contorno punteado de «Aparte» (C29);
   el recuadro de la fórmula que se usa en un problema (C31, clase `uf`), que pidió Chris el 13-dic, y el cuadro de las
   fórmulas y los datos (C31, clase `.fd-c`), con el estilo de «Buscar el mcm» de C5 (Chris, 14-dic).
   ↳ Revisión: `cajas-fijas.cjs` · Origen: H3 (su frase «con color o negrita» queda sin efecto por G.2).
@@ -285,8 +293,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 ### Cómo se escribe la matemática
 - **C21 · Multiplicar con paréntesis:** `2(3)(5)`, sin «·» ni «×» (salvo donde el signo es el tema).
 - **C22 · Dividir con fracción** (`\dfrac`); «÷» solo en la división en columna o donde el signo es el tema (orden de
-  operaciones, división de fracciones, notación científica).
-  ↳ Revisión: `feedback.cjs` «division» (amarillo).
+  operaciones, división de fracciones, notación científica). El «÷» de arriba y abajo al simplificar una fracción (C8) sí va.
+  ↳ Revisión: `feedback.cjs` «division» (amarillo; no marca el «÷» dentro de una fracción).
 - **C23 · Números:** punto decimal, coma de miles y el menos «−».
 - **C24 · Fracciones:** en una cuenta, con `\dfrac`; en una oración, en palabras («un medio») o como fórmula (`\tfrac`), nunca
   «1/2». Los exponentes (`x^{3/2}`) sí llevan diagonal.
@@ -323,8 +331,9 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     nota a la derecha»; ya no se escribe «usamos esta fórmula»); debajo, la sustitución, con lo que ya se tiene o se calculó puesto en su lugar
     (de dónde sale cada valor lo dice Coli, no una nota); luego la cadena (C14, C15). Lo que se calcula antes (el radio) va antes del
     recuadro.
-  - Bien (GEO-21, el semicírculo): «r = 12/2 = 6» → [A = πr²/2] → «A = π(6²)/2» →
-    «= 36π/2» → «= 18π».
+  - Bien (GEO-21, el semicírculo): «r = 12/2» → «= 6» → [A = πr²] → «A = π(6²)» → «= 36π», y la mitad en el
+    cálculo: «36π/2» → «= 18π» (el recuadro lleva la fórmula del libro, como en «Las fórmulas»; la parte que se toma se
+    dice en el cálculo).
   - Mal (GEO-21 antes): «π(6²)/2 = 36π/2» sin haber escrito A = πr² en ningún lado.
   - **El nombre formal de la fórmula (Chris, 14-dic, GEO-21: «por qué dice vuelta del círculo, por qué esa expresión tan
     informal»).** Cada fórmula se nombra como en el libro: «Perímetro del cuadrado: P = 4l», «Perímetro del círculo: C = πd»,
@@ -337,7 +346,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     valen lo mismo («el diámetro también mide ocho, porque va sobre ese lado»). Ningún dato se saca a mitad del cálculo.
   - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
     renglones que la web (E10); si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
-    por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Rectángulo, \(A = bh\):»).
+    por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Área del rectángulo, \(A = bh\):»).
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
   - **El cuadro de las fórmulas y los datos (Chris, 13 y 14-dic):** dos recuadros lado a lado, «Las fórmulas» a la
@@ -345,7 +354,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     y se veía bien dentro del área gris»): casi blancos, borde gris muy fino, **sin franja ni color**, el título pequeño en
     mayúsculas y gris, con aire por dentro, y **los dos a la misma altura** («cuando pones los dos recuadros, que tengan la
     misma altura»). Cada renglón lleva su nombre **antes**, en gris y con dos puntos, alineado a los dos puntos:
-    «Rectángulo: A = bh», «Base: b = 12». Sin raya «|» (la raya «hace que la tabla se vea menos limpia») ni el nombre
+    «Área del rectángulo: A = bh», «Base: b = 12». Sin raya «|» (la raya «hace que la tabla se vea menos limpia») ni el nombre
     suelto a la derecha («se ve como texto flotante»). En celular, un recuadro debajo del otro y nada se sale del borde.
     Pieza de referencia: GEO-11, S1, y EST-11, S1 (clases `.fd`, `.fd-c`, `.fd-f` y `.fd-d`).
   - **Solo el cuadro de fórmulas y datos va en recuadro (Chris, 14-dic, GEO-11: «porque pusiste en tarjetas todo el
@@ -382,7 +391,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **E1 · Va al final de la lección,** con el modelo de tarjeta de B1.
 - **E2 · La tarjeta del problema es una sola para todas las áreas:** título = el tema; la instrucción corta (S6); si el problema usa
   fórmulas, arriba de los datos van «La fórmula» o «Las fórmulas» (C31); los datos en una losa gris «Los datos», uno por
-  renglón, «dato: valor», sin negritas; la figura si la hay. Con figura: el problema a lo
+  renglón, «dato: valor», sin negritas (si el problema usa fórmulas, cada medida es su propio dato y lleva su letra,
+  «Base: b = 12», como pide C31); la figura si la hay. Con figura: el problema a lo
   largo arriba con la pregunta en negritas (único texto en negrita fuera del resultado), y abajo los datos a la izquierda y
   la figura a la derecha. En la web, la tarjeta entra en lugar del enunciado suelto.
   ↳ Vale en: web y slide · Origen: G.6.
@@ -650,7 +660,7 @@ web (secciones 2 a 5).
 - **Una pregunta que solo enseñaba una sección que se quitó, sale del banco** y del Diagnóstico (8-dic).
 - **Los finales de línea de cada archivo se respetan** tal cual estén (unos son LF y otros CRLF, a propósito).
 - **Simulador, Diagnóstico, Aprende Libre, Cálculo y Geometría analítica** siguen en las versiones anteriores de la
-  retro (v1.5 y v1.7) hasta que se sincronicen. Lo que se escriba nuevo ya sigue la v1.6 y la v1.8.
+  retro hasta que se sincronicen. Lo que se escriba nuevo ya sigue la v1.7 de mate (9-dic) y la v1.8 de español.
 
 ---
 

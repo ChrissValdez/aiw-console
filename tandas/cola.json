@@ -5965,6 +5965,50 @@
         "CUENTAS": "`alumno.prueba2` (`.clave-prueba2`, la de `pruebas.mjs`), `alumno.piloto` (`.clave-piloto`), `alumno.prueba1` (`.clave-prueba1`) y `maestro.piloto` (`.clave-maestro`)",
         "COPIA_REPORTE": "moodle/migracion/reportes/pruebas-moodle.md"
       }
+    },
+    {
+      "lote": "reglas-uanl",
+      "tipo": "claude",
+      "linea": "I",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "r-uanl",
+      "rama": "tanda/reglas-uanl/r-uanl",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Las reglas nuevas de mate (REGLAS v3 a v3.23) en Cálculo diferencial y Geometría analítica (Líneas I y J)",
+      "repo": "metodo-cantu-uanl",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/reglas-uanl.md",
+      "tope_usd": 120,
+      "permisos_extra": [
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(sort *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(bash *)",
+        "Bash(sh *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/reglas-uanl/cantu-lessons",
+        "_tandas/reglas-uanl/cantu-studio"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/reglas-uanl",
+        "TRABAJO": "{{MC}}/_tandas/registro/reglas-uanl/r-uanl",
+        "DESDE": "origin/main",
+        "LESSONS": "{{MC}}/_tandas/reglas-uanl/cantu-lessons",
+        "STUDIO": "{{MC}}/_tandas/reglas-uanl/cantu-studio",
+        "COPIA_REPORTE": "calculo-diferencial/reglas-15dic-calculo-geometria.md"
+      }
     }
   ]
 }

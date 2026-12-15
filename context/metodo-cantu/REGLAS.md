@@ -1,5 +1,14 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.22 · 15 de diciembre de 2026 · Cuenta Chris.** Las revisiones de la slide, con lo que se aprendió de por qué fallan
+> las de la web (Chris: «analiza todo lo que descubrimos de por qué fallan las revisiones y aplícalo a slide también»; plan
+> aprobado: «Sí, todo el plan»). E10 pasa a rojo renglón por renglón (`slide-igual-web.cjs`), S3 y S4 tienen revisión en
+> rojo (`slide-problema.cjs`), y C17 ya se revisa también en la slide. Lo que ya fallaba el 15-dic queda anotado como
+> pendiente (amarillo) y se arregla por tandas; lo nuevo sale en rojo, así que ninguna lección empeora («trinquete»). C28
+> dice cómo va en la web el ejemplo partido en partes, con su revisión (`linea-del-ejemplo.cjs`). La sección 11 agrega a la revisión
+> a fondo las fotos frescas de cada pantalla de la slide, un sexto revisor que compara web contra slide, y que todo aviso
+> amarillo entra a la tabla con su destino.
+>
 > **v3.21 · 15 de diciembre de 2026 · Cuenta Chris.** Siete decisiones de Chris tras la revisión de ARI-23 («arregla las
 > recomendaciones», 15-dic): la letra que se define va con su «=» (C14); negrita también en el resultado de cada explicación
 > (C18); franjas de las piezas del motor sí, cajitas de color en una cuenta no (C10); el rótulo de periodo («AÑO 1») junto a
@@ -338,8 +347,12 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ### Procedimientos largos y la gráfica
 - **C28 · Un ejemplo de más de 6 pasos se parte** en partes con nombre (verbo en infinitivo), de 6 pasos o menos; la última
-  es «Comprobar». Numeración 1.1, 1.2, 2.1…; el planteamiento es el 0 y el Resultado no lleva número. Hoy solo la slide
-  lleva partes (`<lección>.partes.json`); el detalle, en `REGLA-PROCEDIMIENTOS-POR-PARTES.md`.
+  es «Comprobar». Numeración 1.1, 1.2, 2.1…; el planteamiento es el 0 y el Resultado no lleva número. La slide lleva sus
+  partes en `<lección>.partes.json`; la web, en `data-partes` del bloque del planteamiento, y el ejemplo se ve como uno solo:
+  la línea va sin cortes del paso 0 al Resultado, con el nombre de cada parte entre rayas finas (Chris, 15-dic: «el paso 0
+  no conecta con 1.1»). El detalle, en `REGLA-PROCEDIMIENTOS-POR-PARTES.md`.
+  ↳ Revisión: `linea-del-ejemplo.cjs` (rojo, en `compila-web`): la línea toca cada punto, y dos ejemplos seguidos sin
+  partes salen en rojo.
 - **C29 · «Aparte»:** una cuenta al lado cuyo resultado entra en un paso, con título «Aparte: <qué se calcula>», contorno
   punteado e ícono de calculadora; siempre visible.
 - **C30 · Un solo dibujador de gráficas** para web y slide (`plano.mjs`), con ejes con nombre y unidad, escala propia por eje,
@@ -455,7 +468,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   ↳ Revisión: `resultado-simple` (D11 de densidad) · Origen: D.16, D.17.
 - **E10 · La slide sale de la web:** los mismos renglones, el mismo modelo de tarjeta (B1) y el mismo error común. Puede
   partir un paso en dos tarjetas, nunca saltarse un renglón ni cambiar un número.
-  ↳ Revisión: `web-slide` (amarillo) · Origen: G.5.
+  ↳ Revisión: `slide-igual-web.cjs` (rojo, dentro de `compila-web` y `compila-slide`): cada renglón de cuenta del ejemplo
+  guiado de la web se busca en su slide; las notas de un paso (S7) y los datos sueltos («b = 12») no cuentan. Las faltas
+  que ya había el 15-dic (86 lecciones, casi todas un renglón de en medio de una cadena o la simplificación «(8÷4)/(20÷4)»)
+  están en `slide-igual-web.pendientes.json` y salen en amarillo hasta arreglarse; `web-slide` (amarillo) sigue para los
+  números sueltos · Origen: G.5, 15-dic.
 
 ---
 
@@ -488,7 +505,10 @@ web (secciones 2 a 5).
   de M»; desde la D.12 va sin subtítulo).
 - **S3 · Problemas razonados** (enunciado con datos y pregunta): la tarjeta de E2 (`problema-slide`), sin P1. La P1 de S2
   es solo para el problema directo (una cuenta sin enunciado); si el ejemplo tiene enunciado, manda S3 (15-dic, ARI-23).
-- **S4 · No resolver dos veces:** una slide que ya resuelve el ejemplo va después del paso a paso, como cierre. ↳ Origen: D.7.
+  ↳ Revisión: `slide-problema.cjs` (rojo, en `compila-slide`): una P1 con pregunta o con más de 12 palabras de prosa.
+- **S4 · No resolver dos veces:** una slide que ya resuelve el ejemplo va después del paso a paso, como cierre.
+  ↳ Revisión: `slide-problema.cjs` (rojo, en `compila-slide`): una slide del mismo tema, antes de su paso a paso, que ya
+  trae el renglón del «Resultado» · Origen: D.7.
 - **S5 · El paso a paso de la slide** sigue B1 y E4 a E9: la tarjeta muestra lo que hay que hacer, su título lo nombra y la
   siguiente muestra el resultado.
 
@@ -511,11 +531,16 @@ web (secciones 2 a 5).
 - **S10 · El aire se reparte en orden:** si la tarjeta va apretada y hay lugar, primero más hueco entre renglones (hasta 1,6
   em), luego más relleno; si no alcanza, la slide se parte. Cuando se quita algo, se devuelve el aire.
 - **S11 · Renglones apilados de una cuenta, 1 em entre ellos.** ↳ Lo aplica: `slide-formatos.cjs` · Origen: D.8.
-- **S12 · Cada renglón dice solo lo nuevo;** la frase que se repite va una vez. ↳ Origen: D2 de densidad.
-- **S13 · Sin color en la cuenta** (C17), igual que en la web.
+- **S12 · Cada renglón dice solo lo nuevo;** la frase que se repite va una vez.
+  ↳ Revisión: el revisor de la slide (sección 11). Una revisión automática daba 93 avisos en 68 lecciones, casi todos el
+  enunciado repetido a propósito, así que no se usa · Origen: D2 de densidad.
+- **S13 · Sin color en la cuenta** (C17), igual que en la web. ↳ Revisión: `color-en-cuenta.cjs` (rojo, en `compila-slide`).
+- **S5 y S10 no tienen revisión automática:** las ve el revisor de la slide de la sección 11.
 
 ### Publicar
 - **S14 · Se compila solo lo que cambió** (`compila-slide.cjs` con su huella); las vueltas grandes, de 3 en 3. ↳ Origen: D.9.
+  Una slide en rojo no se publica y la de antes se queda en la plataforma sin aviso: por eso cada vuelta grande deja la
+  lista de las que salieron en rojo, y esa lista entra a los pendientes de la línea (15-dic).
 - **S15 · La galería marca «Cambió»** cada slide nueva o distinta, que entra a «Por votar» hasta que Chris la vota. ↳ Origen: D.10.
 - **S16 · Los votos de Chris son la referencia** donde se repite la misma pregunta; si una regla de este documento contradice
   un voto, gana la regla. ↳ Origen: E.6.
@@ -907,9 +932,14 @@ web (secciones 2 a 5).
 - **Cómo se revisa una lección a fondo (Chris, 15-dic, tras ARI-23: «otra vez se brincó la revisión errores obvios»).**
   Las revisiones sí veían los errores; lo que fallaba era el paso de los hallazgos a la corrección. Desde hoy:
   - Fotos frescas: la web y cada pantalla de la slide se fotografían en el momento, nunca desde carpetas guardadas
-    (`miniaturas/` no se actualiza al compilar); en la web, cada tarjeta del ejemplo abierta.
-  - Cinco revisores en paralelo, uno por grupo de reglas (texto, cuentas, ejemplo y notas, slide, voz de Coli), sobre la
-    lección completa, web y slide.
+    (`miniaturas/` no se actualiza al compilar); en la web, cada tarjeta del ejemplo abierta; en la slide, cada pantalla del
+    mazo recién compilado (`slide-mazo.html`), y si la slide sale en rojo, se dice antes de revisar, porque la publicada es
+    la vieja.
+  - Seis revisores en paralelo, uno por grupo de reglas (texto, cuentas, ejemplo y notas, slide, voz de Coli, y web contra
+    slide), sobre la lección completa. El de la slide ve S5, S10 y S12; el de web contra slide pone cada sección de la web
+    junto a sus pantallas y busca lo que falta, sobra o cambia (E10).
+  - Todo aviso amarillo de `compila-web` y `compila-slide` entra a la tabla como un hallazgo más: un amarillo nunca se deja
+    pasar sin destino.
   - Una sola tabla con todos los hallazgos, sin repetidos, y cada uno con su destino: **corrijo**, **decide Chris** (choca
     con una regla o un diseño aprobado) o **no aplica** con su razón. Ninguno queda en «sigue». Chris ve la tabla completa.
   - Se corrige la causa, no el síntoma, y por cada hallazgo se pregunta por qué no lo atrapó una revisión automática; si se

@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-12-09",
+  "actualizada": "2026-12-15",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -5908,6 +5908,62 @@
         "CUENTAS": "`alumno.piloto` (`.clave-piloto`; tiene un quiz aprobado con la vara de antes), `alumno.prueba1` (`.clave-prueba1`) y `alumno.prueba3` (`.clave-prueba3`)",
         "TAREA": "1. Lee `{{MC}}/_tandas/registro/ux-moodle-7/REPORTE-FINAL-7.md`, `{{MC}}/_tandas/registro/ux-moodle-7/v-remate.md` y el reporte `{{MC}}/_tandas/registro/ux-moodle-8/t-tema.md`, con sus fotos.\n2. **Comprueba en el sitio cada punto,** a 390 y a 1366: la revisión de un intento aprobado con la vara de antes (la banda dice «Aprobado» y por qué, y lleva a su siguiente paso); los errores frecuentes en la revisión con 19 respuestas (no sale nada, ni el título) y con 20 (sale, con «Tú también la elegiste» cuando va), pintados en memoria; el verde de «Aprobado (se pedía 60)»; la fecha con año en «Ajustar mi ruta»; y que las tres pruebas puestas al día (progreso, portada-simulador e historial-simulador) pasen y comprueben algo de verdad. «Bien», «A medias» o «No quedó», con foto o medida.\n3. **Que nada se rompió:** recorre otra vez, rápido, las páginas del alumno y del maestro en 390 y 1366 (estado HTTP, errores de JavaScript, que nada se salga a lo ancho, axe), y corre `moodle/pruebas/pruebas.mjs` y `correr-probar.mjs`. Los candados siguen prendidos: compruébalo también.",
         "ENTREGA": "1. **`{{MC}}/_tandas/registro/ux-moodle-8/REPORTE-FINAL-8.md`, para Chris:** **En corto** (cinco viñetas); **Cada punto,** una o dos frases con lo que cambió y una foto de antes y una de después (con su ruta); **Lo que sigue abierto** y por qué; **Lo que necesita tu decisión** (solo si hay algo nuevo, a lo mucho tres); **Para después**; y **Las ramas que hay que fusionar** (con la versión instalada de cada complemento).\n2. **Tu reporte:** la tabla de cada punto con «Bien», «A medias» o «No quedó» y su evidencia, y lo que se rompió, si algo."
+      }
+    },
+    {
+      "lote": "pruebas-moodle",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "p-todo",
+      "rama": "tanda/pruebas-moodle/p-todo",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Una sola orden que prueba todo Moodle, sin GitHub Actions (y comprueba el diagnóstico a medias del maestro)",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/pruebas-moodle.md",
+      "tope_usd": 60,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "metodo-cantu-tutor",
+        "cantu-lessons/tools/render"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REGC": "{{MC}}/_tandas/registro/candados",
+        "REGISTRO": "{{MC}}/_tandas/registro/pruebas-moodle",
+        "TRABAJO": "{{MC}}/_tandas/registro/pruebas-moodle/p-todo",
+        "DESDE": "origin/migracion",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "CUENTAS": "`alumno.prueba2` (`.clave-prueba2`, la de `pruebas.mjs`), `alumno.piloto` (`.clave-piloto`), `alumno.prueba1` (`.clave-prueba1`) y `maestro.piloto` (`.clave-maestro`)",
+        "COPIA_REPORTE": "moodle/migracion/reportes/pruebas-moodle.md"
       }
     }
   ]

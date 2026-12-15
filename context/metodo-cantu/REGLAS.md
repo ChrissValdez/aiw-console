@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.20 · 15 de diciembre de 2026 · Cuenta Chris.** El ejemplo paso a paso con fórmulas sigue el mismo formato que las
+> explicaciones (C31): cada dato con su letra, el paso que usa la fórmula escribe la sustitución con su letra («A = 16(20)»)
+> y sin comentario a la derecha (Chris eligió «Sí, mismo formato», 15-dic). Revisadas C31, E2, E5 y E6.
+>
 > **v3.19 · 15 de diciembre de 2026 · Cuenta Chris.** Revisión a ciegas de las reglas de mate tras la v3.18 (lo pidió
 > Chris el 15-dic: «lo nuevo… aseguránd[o]te que no haga problema con reglas viejas»). Sin reglas nuevas: se corrigen
 > ejemplos y frases que la v3.18 dejó atrás (C31: «Área del rectángulo:», el medio círculo en el cálculo), C10 nombra
@@ -345,7 +349,14 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     renglones en «Los datos», cada uno con su nombre y su letra: «Lado: l = 8» y «Diámetro: d = 8». Coli dice por qué
     valen lo mismo («el diámetro también mide ocho, porque va sobre ese lado»). Ningún dato se saca a mitad del cálculo.
   - En el ejemplo guiado, la fórmula va en la tarjeta del problema (E2), arriba de «Los datos», y la slide lleva los mismos
-    renglones que la web (E10); si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
+    renglones que la web (E10). **Los pasos siguen el mismo formato que las explicaciones (Chris, 15-dic, «Sí, mismo
+    formato»):** cada dato con su nombre y su letra, una medida por renglón; el paso que usa una fórmula escribe la
+    sustitución con su letra a la izquierda («A = 16(20)», luego «= 320»), nunca la cuenta suelta («16(20) = 320»); y sin
+    comentario a la derecha (la excepción de E5 y E6). La frase verde del resultado (E9) sí va.
+    - Bien (GEO-21): datos «Largo del jardín: b = 16», «Ancho del jardín: h = 12», «Ancho del sendero: s = 2»; paso
+      «Calcular el área grande» con «A = 20(16)» y «= 320».
+    - Mal (GEO-21 antes): «Jardín: 12 m por 16 m» y el paso «16(20) = 320» con la nota «Se multiplica largo por ancho».
+    - Si no caben, si no caben, la slide se parte (S10). La slide de una explicación resume la parte («Parte
     por parte»): ahí cada renglón que usa una fórmula la escribe en su rótulo («Área del rectángulo, \(A = bh\):»).
   - Coli lee la fórmula tal cual (K2) y dice para qué se usa (K34): «Para el área del semicírculo usamos a igual a pi por
     erre al cuadrado, entre dos»; en la sustitución lee el renglón y dice de dónde sale el valor («con erre igual a seis»).
@@ -392,7 +403,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 - **E2 · La tarjeta del problema es una sola para todas las áreas:** título = el tema; la instrucción corta (S6); si el problema usa
   fórmulas, arriba de los datos van «La fórmula» o «Las fórmulas» (C31); los datos en una losa gris «Los datos», uno por
   renglón, «dato: valor», sin negritas (si el problema usa fórmulas, cada medida es su propio dato y lleva su letra,
-  «Base: b = 12», como pide C31); la figura si la hay. Con figura: el problema a lo
+  «Base: b = 12», y los pasos siguen C31: sustitución con su letra y sin comentario); la figura si la hay. Con figura: el problema a lo
   largo arriba con la pregunta en negritas (único texto en negrita fuera del resultado), y abajo los datos a la izquierda y
   la figura a la derecha. En la web, la tarjeta entra en lugar del enunciado suelto.
   ↳ Vale en: web y slide · Origen: G.6.
@@ -405,10 +416,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   (B1).
   - Bien: «Igualar los denominadores» sobre ¾ − ½. Mal: «Resolver el numerador» (no dice qué se hace).
   ↳ Origen: G.4, decisión 1 del 13-dic.
-- **E5 · Sin descripción del paso.** Solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
+- **E5 · Sin descripción del paso.** En un problema con fórmulas, nunca (C31, Chris 15-dic). En los demás, solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
   repita la fórmula (en la slide, la nota del paso: S7). El de «Comprobar» empieza con «Si…» (C11).
   ↳ Origen: A.2 y G.4 (la E.7, «un comentario en cada paso», ya no vale).
-- **E6 · En la web, columnas 61/39** en escritorio: la fórmula a la izquierda y el comentario a la derecha. ↳ Origen: E.7.
+- **E6 · En la web, columnas 61/39** en escritorio: la fórmula a la izquierda y el comentario a la derecha, cuando lo hay
+  (E5); en un problema con fórmulas no hay comentario. ↳ Origen: E.7.
 - **E7 · Un cambio por paso** y un solo «=» por renglón; si un renglón tendría dos, va un paso extra.
   ↳ Revisión: `un-igual-por-renglon` (D10 de densidad) · Origen: G.4, D.15.
 - **E8 · «Comprobar» es paso propio en todas las áreas:** se sustituye el resultado en el problema; no se repite la cuenta.
@@ -959,6 +971,7 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | Dónde va el resultado | El «Resultado» centrado aparte bajo la cuenta | En la misma orilla que los pasos (C31, E9) | Chris, 14-dic («no se ve alineado al resto del procedimiento») |
 | Cómo se explica una figura | T2: «una figura se describe en una frase»; K35: «dice qué muestra» | Se dice qué se busca y qué hay que ver para sacarlo (T2, K35); la descripción solo en el `aria-label` | Chris, 14-dic, GEO-21 («no empezar a describir la figura como si no pudiera verla») |
 | Nombre de la fórmula y datos repetidos | C31: «con su nombre» (se colaban apodos como «vuelta del círculo»); una medida que sirve dos veces, un dato | Nombre formal; cada papel de una medida es su propio dato («l = 8» y «d = 8») | Chris, 14-dic, GEO-21 («esos detalles importan») |
+| El ejemplo paso a paso con fórmulas | E5 y E6: comentario a la derecha; E2: «dato: valor»; la cuenta suelta («16(20) = 320») | El mismo formato que las explicaciones de C31: dato con letra, sustitución con letra, sin comentario | Chris, 15-dic («Sí, mismo formato») |
 | Estilo del cuadro de fórmulas y datos | C31 v3.9: tarjetas blancas con franja azul o arena | Recuadros estilo «Buscar el mcm», sin franja, a la misma altura | Chris, 14-dic («no me está gustando esta tarjeta blanca»; «en el buscar mcm se veía bien») |
 
 ---

@@ -6009,6 +6009,93 @@
         "STUDIO": "{{MC}}/_tandas/reglas-uanl/cantu-studio",
         "COPIA_REPORTE": "calculo-diferencial/reglas-15dic-calculo-geometria.md"
       }
+    },
+    {
+      "lote": "noche-15dic",
+      "tipo": "claude",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "linea": "C",
+      "id": "esp-t1",
+      "rama": "tanda/noche-15dic/esp-t1",
+      "titulo": "La revisión a fondo de la tanda 1 de español (ESP-02, 04, 06, 10 y 12), como en mate",
+      "repo": "cantu-espanol",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/noche-15dic-espanol.md",
+      "tope_usd": 120,
+      "permisos_extra": [
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(sort *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(bash *)",
+        "Bash(sh *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/noche-15dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/noche-15dic/esp-t1",
+        "DESDE": "origin/main",
+        "REGLAS": "{{MC}}/_tandas/registro/noche-15dic/REGLAS.md",
+        "COPIA_REPORTE": "revision/tanda1-a-fondo-15dic.md"
+      }
+    },
+    {
+      "lote": "noche-15dic",
+      "tipo": "claude",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "linea": "I",
+      "id": "uanl-2",
+      "rama": "tanda/noche-15dic/uanl-2",
+      "titulo": "Cálculo y Geometría: la excepción de las dos fórmulas, el gris sin rodeo y los bocetos de CAL-41 (Líneas I y J)",
+      "repo": "metodo-cantu-uanl",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/noche-15dic-uanl.md",
+      "tope_usd": 60,
+      "permisos_extra": [
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(sort *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(bash *)",
+        "Bash(sh *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/reglas-uanl/cantu-lessons",
+        "_tandas/noche-15dic/cantu-lessons",
+        "_tandas/noche-15dic/cantu-studio"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/noche-15dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/noche-15dic/uanl-2",
+        "DESDE": "origin/main",
+        "REGLAS": "{{MC}}/_tandas/registro/noche-15dic/REGLAS.md",
+        "LESSONS": "{{MC}}/_tandas/noche-15dic/cantu-lessons",
+        "STUDIO": "{{MC}}/_tandas/noche-15dic/cantu-studio",
+        "COPIA_REPORTE": "calculo-diferencial/votos-15dic-calculo-geometria.md"
+      }
     }
   ]
 }

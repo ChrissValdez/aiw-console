@@ -352,7 +352,8 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
     renglones que la web (E10). **Los pasos siguen el mismo formato que las explicaciones (Chris, 15-dic, «Sí, mismo
     formato»):** cada dato con su nombre y su letra, una medida por renglón; el paso que usa una fórmula escribe la
     sustitución con su letra a la izquierda («A = 16(20)», luego «= 320»), nunca la cuenta suelta («16(20) = 320»); y sin
-    comentario a la derecha (la excepción de E5 y E6). La frase verde del resultado (E9) sí va.
+    comentario a la derecha (la excepción de E5 y E6), salvo el «Si…» de «Comprobar» (C11). La frase verde del resultado
+    (E9) sí va.
     - Bien (GEO-21): datos «Largo del jardín: b = 16», «Ancho del jardín: h = 12», «Ancho del sendero: s = 2»; paso
       «Calcular el área grande» con «A = 20(16)» y «= 320».
     - Mal (GEO-21 antes): «Jardín: 12 m por 16 m» y el paso «16(20) = 320» con la nota «Se multiplica largo por ancho».
@@ -416,7 +417,7 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   (B1).
   - Bien: «Igualar los denominadores» sobre ¾ − ½. Mal: «Resolver el numerador» (no dice qué se hace).
   ↳ Origen: G.4, decisión 1 del 13-dic.
-- **E5 · Sin descripción del paso.** En un problema con fórmulas, nunca (C31, Chris 15-dic). En los demás, solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
+- **E5 · Sin descripción del paso.** En un problema con fórmulas, solo el «Si…» de «Comprobar» (C31, Chris 15-dic). En los demás, solo si el paso no se entiende sin ella, un comentario de 6 palabras o menos que no
   repita la fórmula (en la slide, la nota del paso: S7). El de «Comprobar» empieza con «Si…» (C11).
   ↳ Origen: A.2 y G.4 (la E.7, «un comentario en cada paso», ya no vale).
 - **E6 · En la web, columnas 61/39** en escritorio: la fórmula a la izquierda y el comentario a la derecha, cuando lo hay

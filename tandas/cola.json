@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-12-15",
+  "actualizada": "2026-12-16",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -6095,6 +6095,96 @@
         "LESSONS": "{{MC}}/_tandas/noche-15dic/cantu-lessons",
         "STUDIO": "{{MC}}/_tandas/noche-15dic/cantu-studio",
         "COPIA_REPORTE": "calculo-diferencial/votos-15dic-calculo-geometria.md"
+      }
+    },
+    {
+      "lote": "decisiones-16dic",
+      "tipo": "claude",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "linea": "C",
+      "id": "esp-d",
+      "rama": "tanda/decisiones-16dic/esp-d",
+      "titulo": "Las 30 decisiones de Chris sobre la tanda 1 de español, como se recomendaron",
+      "repo": "cantu-espanol",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/decisiones-16dic-espanol.md",
+      "tope_usd": 120,
+      "permisos_extra": [
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(sort *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(bash *)",
+        "Bash(sh *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "cantu-quizzes-latex",
+        "metodo-cantu-dashboard"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/decisiones-16dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/decisiones-16dic/esp-d",
+        "DESDE": "origin/main",
+        "REGLAS": "{{MC}}/_tandas/registro/decisiones-16dic/REGLAS.md",
+        "COPIA_REPORTE": "revision/decisiones-tanda1-16dic.md"
+      }
+    },
+    {
+      "lote": "decisiones-16dic",
+      "tipo": "claude",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "linea": "I",
+      "id": "cal41",
+      "rama": "tanda/decisiones-16dic/cal41",
+      "titulo": "CAL-41: la recta de signos (boceto A) en «El signo en cada tramo» (Línea I)",
+      "repo": "metodo-cantu-uanl",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/decisiones-16dic-cal41.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(sort *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(bash *)",
+        "Bash(sh *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/reglas-uanl/cantu-lessons",
+        "_tandas/decisiones-16dic/cantu-lessons",
+        "_tandas/decisiones-16dic/cantu-studio"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/decisiones-16dic",
+        "REG_NOCHE": "{{MC}}/_tandas/registro/noche-15dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/decisiones-16dic/cal41",
+        "DESDE": "origin/main",
+        "REGLAS": "{{MC}}/_tandas/registro/decisiones-16dic/REGLAS.md",
+        "LESSONS": "{{MC}}/_tandas/decisiones-16dic/cantu-lessons",
+        "STUDIO": "{{MC}}/_tandas/decisiones-16dic/cantu-studio",
+        "COPIA_REPORTE": "calculo-diferencial/cal41-recta-de-signos-16dic.md"
       }
     }
   ]

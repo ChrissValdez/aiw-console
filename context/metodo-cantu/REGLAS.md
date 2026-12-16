@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.25 · 15 de diciembre de 2026 · Cuenta Chris.** C32 nueva, «El piso de la cuenta en la web, con una excepción»:
+> la distancia entre dos puntos y la longitud de la tangente, en GAN-02, GAN-09, GAN-16 y GAN-20, se escriben enteras
+> aunque en el celular queden bajo el piso de 24,3 px (Chris, 15-dic: «es la forma que el alumno ve en el examen»). La
+> aplica `excepciones.py` de metodo-cantu-uanl (PR 89); todo lo demás bajo el piso sigue en rojo.
+>
 > **v3.24 · 15 de diciembre de 2026 · Cuenta Chris.** C17 también se revisa en lo que pinta el estilo de la página
 > (`color-en-cuenta-web.cjs`, rojo dentro de `compila-web`): la revisión de antes solo leía el color escrito dentro de las
 > fórmulas, y el azul de las cuentas armadas a mano se colaba (Chris en ARI-19: «la palabra inicial está de otro color,
@@ -456,6 +461,15 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   quien escribe el guion · Revisión: `formulas-primero.cjs` (amarillo, criba: el caso se confirma a mano), también en
   `feedback.cjs --todo` · Origen: Chris 13-dic, GEO-21 («primero se muestran las fórmulas, se identifican los datos y lo
   demás se calcula sobre los datos y las fórmulas»).
+- **C32 · El piso de la cuenta en la web, con una excepción (Chris, 15-dic).** Ninguna cuenta de la web se pinta con letra
+  de menos de 24,3 px, ni en pantalla ancha (1366) ni en el celular (380); si no cabe, se parte por el «=» o se reacomoda,
+  nunca se encoge. **Excepción (Chris, 15-dic: «es la forma que el alumno ve en el examen»):** la distancia entre dos
+  puntos, \(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\), y la longitud de la tangente,
+  \(t^2 = x_1^2 + y_1^2 + Dx_1 + Ey_1 + F\), en la lámina con fórmula de GAN-02, GAN-09, GAN-16 y GAN-20, se escriben
+  enteras aunque en el celular queden bajo el piso. Solo ellas: cualquier otro renglón bajo el piso sigue en rojo.
+  ↳ Vale en: web · Revisión: «El piso de la cuenta» de `tools/revision` en cantu-lessons (rojo); la excepción la aplica
+  `geometria-analitica/herramientas/gan/excepciones.py` de metodo-cantu-uanl al traer el informe (PR 89) · Origen: la
+  349; la excepción, Chris 15-dic.
 ---
 
 ## 4. El ejemplo guiado

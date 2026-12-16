@@ -1,5 +1,11 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.26 · 15 de diciembre de 2026 · Cuenta Chris.** Español: ESP-L2, ESP-L3, ESP-L13, ESP-L21, ESP-L30, ESP-L35 y ESP-L36
+> dicen lo que Chris aprobó sobre la revisión a fondo de la tanda 1 («vamos a tus recomendaciones»): la slide con Roboto
+> Slab e Inter, los rótulos y la acción en tinta café, la trampa pegada a su opción en vocabulario, la acción en el mismo
+> renglón que su porqué, Coli sin leer «Aquí veremos» y un paso «toda» por lectura. Lo aplicó cantu-espanol (lote
+> decisiones-16dic).
+>
 > **v3.25 · 15 de diciembre de 2026 · Cuenta Chris.** C32 nueva, «El piso de la cuenta en la web, con una excepción»:
 > la distancia entre dos puntos y la longitud de la tangente, en GAN-02, GAN-09, GAN-16 y GAN-20, se escriben enteras
 > aunque en el celular queden bajo el piso de 24,3 px (Chris, 15-dic: «es la forma que el alumno ve en el examen»). La
@@ -777,12 +783,15 @@ web (secciones 2 a 5).
   ESP-L34, la 10 (lo que ve el alumno) y la 11 (cómo se trabaja).
   ↳ Vale en: todo español · Origen: Chris, 13-dic (decisión 2 del reporte de reglas de español).
 - **ESP-L2 · Letra de libro.** Lo que el alumno lee (títulos, prosa, pasajes) va en Literata; la letra de la interfaz queda
-  para lo del margen: notas, rótulos, la pregunta del examen y «Trampa:».
-  ↳ Vale en: lección y diapositiva · Lo aplica: `lecciones/_estilo/espanol.css` · Revisión: a mano · Origen: identidad (Pato, 25-nov).
+  para lo del margen: notas, rótulos, la pregunta del examen y «Trampa:». En la diapositiva manda el diseño «S2 · Mate en
+  papel»: los títulos van en Roboto Slab y la idea que abre cada sección en Inter; los pasajes y las frases, en Literata.
+  ↳ Vale en: lección y diapositiva · Lo aplica: `lecciones/_estilo/espanol.css` y `slide.css` · Revisión: a mano · Origen:
+  identidad (Pato, 25-nov); la diapositiva, Chris 16-dic (decisión 15).
 - **ESP-L3 · Las tres tintas.** Ámbar (marcatextos) para lo que se estudia o se marca, verde para la pista y lo correcto, rojo
-  para la trampa y lo incorrecto. El texto, en tinta café. Sin azules.
+  para la trampa y lo incorrecto. El texto, en tinta café. Sin azules: los rótulos («Por ejemplo», «Para contestarla») y la
+  acción del paso, también en tinta café sobre papel (Chris, 16-dic, decisión 13).
   ↳ Vale en: lección y diapositiva · Lo aplica: `espanol.css` y `colores.css` (ninguna variante de color cambia el verde ni el
-  rojo) · Revisión: a mano · Origen: identidad (25-nov).
+  rojo) · Revisión: a mano · Origen: identidad (25-nov); los rótulos y la acción, Chris 16-dic.
 - **ESP-L4 · El gris es de lo descartado.** El círculo de la letra en «Por qué no las otras» va en gris, y en la prueba de
   «Cómo encontrar la respuesta» van en gris las opciones que no tienen sentido.
   ↳ Vale en: lección · Lo aplica: `espanol.css` · Revisión: a mano · Origen: ESTR 12 y 15 (Chris, 9-dic); manda sobre el «sin
@@ -817,9 +826,10 @@ web (secciones 2 a 5).
   ↳ Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 39 y 24. (No vale T9 de mate.)
 - **ESP-L12 · La prosa de cada sección cabe en 60 palabras,** sin frases repetidas entre la prosa y la respuesta.
   ↳ Revisión: `revisar-estructura.mjs` (rojo) y la plantilla las marca en rojo · Origen: ESTR 41.
-- **ESP-L13 · Los rótulos son conectores** («Por ejemplo», «Para contestarla», «Respuesta», «Cuidado con las trampas»), no
-  etiquetas, y se pegan a lo que introducen: 36 px arriba y 8 abajo. Ningún rótulo sin nada debajo.
-  ↳ Lo aplica: `espanol.css` · Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 5 y 22.
+- **ESP-L13 · Los rótulos son conectores** («Por ejemplo», «Para contestarla», «Respuesta», «Cuidado con las trampas», o
+  «Cuidado con la trampa» si es una), no etiquetas, y se pegan a lo que introducen: 36 px arriba y 8 abajo. Ningún rótulo
+  sin nada debajo.
+  ↳ Lo aplica: `espanol.css` · Revisión: `revisar-estructura.mjs` (rojo) · Origen: ESTR 5 y 22; la trampa en singular, 16-dic.
 - **ESP-L14 · De «tú» en toda la lección,** con el alumno como quien lee: «Lee qué te preguntan», «Busca la pista». (No vale
   T7 de mate.) ↳ Origen: ESTR 4, 26 y Chris, 13-dic (decisión 2).
 - **ESP-L15 · Nada remite a lo que viene después** como si ya se hubiera visto: se dice «el ejemplo paso a paso», no «el
@@ -842,8 +852,9 @@ web (secciones 2 a 5).
 - **ESP-L21 · «Cómo encontrar la respuesta» es la prueba del tema.** En vocabulario, cada una de las cuatro opciones en el
   lugar de la palabra (`ul.prueba`), con «Tiene sentido» / «No tiene sentido» y su porqué; en inferir, «¿qué líneas la
   sostienen?»; en elisión, leer sin el recorte; en generalización, «¿caben las demás debajo?»; en comparar, cada mitad en su
-  texto. Las trampas, al final, bajo «Cuidado con las trampas». Nunca se prueba una palabra que la sección no presentó.
-  ↳ Revisión: a mano · Origen: ESTR 15 y 25.
+  texto. Las trampas, al final, bajo «Cuidado con las trampas»; en vocabulario no: cada trampa va pegada a su opción en la
+  prueba («Trampa: …»). Nunca se prueba una palabra que la sección no presentó.
+  ↳ Revisión: a mano · Origen: ESTR 15 y 25; vocabulario, Chris 16-dic (decisión 18).
 - **ESP-L22 · Dos frases frente a frente, en tres niveles:** lo que se compara como rótulo pequeño arriba (`.par-tema` o
   `.par-et`), la frase como cita (`.par-cita`) y el veredicto con ícono (`.par-ver`) y su porqué debajo. Los íconos van en el
   primer renglón de su texto.
@@ -876,10 +887,12 @@ web (secciones 2 a 5).
 - **ESP-L29 · Se ve entero en una pantalla** de 1366 × 768 y de 1920 × 1080 dentro del dashboard: pasaje con interlineado 1.6,
   opciones en 2 × 2 con aire, franja baja. Al abrir, nada resaltado; la pregunta resaltada deja 10 px arriba y abajo.
   ↳ Revisión: `revisar-margenes.mjs` M5 y M6 (rojo) · Origen: ESTR 31 y 33.
-- **ESP-L30 · El texto del paso va en la franja,** sin caja, sin rótulo ni título repetido, en dos niveles: la acción sola en
-  negritas arriba, y debajo su porqué y la trampa. Se queda la franja (P1); la nota (P2) y la barra (P3) siguen en el menú
-  «Diseño» solo como prueba, y salen cuando alguien toque ese código. ↳ Lo aplica: `interaccion.js` y `.css` · Revisión:
-  `revisar-pasoapaso.mjs` P7 · Origen: ESTR 17; la elección quedó en la franja (reporte del 13-dic).
+- **ESP-L30 · El texto del paso va en la franja,** sin caja, sin rótulo ni título repetido: la acción en negritas y tinta
+  café, y en el mismo renglón su porqué; la trampa, debajo. (La acción sola arriba no cabe: con ella, 6 lecciones ya no
+  entran en 1366 × 768). Se queda la franja (P1); la nota (P2) y la barra (P3) siguen en el menú «Diseño» solo como prueba,
+  y salen cuando alguien toque ese código. ↳ Lo aplica: `interaccion.js` y `.css` · Revisión: `revisar-pasoapaso.mjs` P7 ·
+  Origen: ESTR 17; la elección quedó en la franja (reporte del 13-dic); la acción en el mismo renglón que su porqué, Chris
+  16-dic (decisión 17).
 - **ESP-L31 · Los estados no se rompen:** la bocinita no cambia el paso; cuando Coli explica la parte, la lista no se despliega
   y la franja sigue a Coli; al terminar vuelve el paso donde iba el alumno; al recargar, vuelve al paso 1.
   ↳ Lo aplica: `interaccion.js` y `presentador.js` (evento `pp-coli`, repo del dashboard) · Revisión: `revisar-pasoapaso.mjs`
@@ -900,10 +913,13 @@ web (secciones 2 a 5).
   fórmulas (K3, K5, K7 a K11, K29 a K31). K25 a K27 valen cuando se grabe (ESP-L39).
   ↳ Origen: Chris, 13-dic (decisión 2).
 - **ESP-L35 · Sigue el orden de la sección:** lee la idea, dice cada conector al llegar a su parte, lee la pregunta con sus
-  opciones y explica la respuesta señalando la línea de la pista. No agrega rótulos que no están en pantalla.
-  ↳ Lo aplica: quien escribe el guion · Revisión: a mano · Origen: ESTR 11 y 42.
-- **ESP-L36 · En el ejemplo paso a paso no lee la lectura:** un solo paso la señala completa (`"toda": true`), dice de qué trata
-  y pide leerla; después señala solo las líneas que deciden. ↳ Revisión: `revisar-estructura.mjs` · Origen: ESTR 44.
+  opciones y explica la respuesta señalando la línea de la pista. No agrega rótulos que no están en pantalla. No lee el
+  índice «Aquí veremos» de la portada: cada parte empieza con el título de su sección.
+  ↳ Lo aplica: quien escribe el guion · Revisión: a mano y `revisar-coli.mjs` R15 (el índice y el título) · Origen: ESTR 11
+  y 42; el índice, Chris 16-dic (decisión 20).
+- **ESP-L36 · En el ejemplo paso a paso no lee la lectura:** un paso la señala completa (`"toda": true`), dice de qué trata
+  y pide leerla; con dos lecturas, un paso así por cada una. Después señala solo las líneas que deciden.
+  ↳ Revisión: `revisar-estructura.mjs` · Origen: ESTR 44; dos lecturas, Chris 16-dic (decisión 19).
 - **ESP-L37 · El recuadro de Coli queda dentro de su renglón** de la lectura, sin pasar al de arriba ni al de abajo.
   ↳ Lo aplica: `presentador.js` (repo del dashboard) · Revisión: a mano · Origen: ESTR 45.
 - **ESP-L38 · El guion vive en `cantu-espanol/coli/guiones/ESP-xx.json`,** sobre la lección de siempre: cada paso con `id`

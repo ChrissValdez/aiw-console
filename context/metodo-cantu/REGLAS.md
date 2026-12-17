@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.28 · 17 de diciembre de 2026 · Cuenta Chris.** Español entra al candado, como mate (Chris, 17-dic: «sí, a las tres»).
+> ESP-L45 pasa a ser `node candado/candado.mjs` en `cantu-espanol`: una sola orden con línea base que solo baja, los errores
+> de Chris con su trampa y los estándares de lo dibujado D1 a D9 (ESP-L48). ESP-L47 nueva: «línea 7», el número de un
+> enunciado y una cuenta no se parten al final del renglón. Coli de español queda sin avisos (ESP-L41 y ESP-L43).
+>
 > **v3.27 · 17 de diciembre de 2026 · Cuenta Chris.** La revisión de las lecciones de mate se arregla de fondo (Chris,
 > 17-dic: los errores se escapaban de las revisiones y las correcciones «para todas» regresaban). Toda revisión entra al
 > candado de cantu-lessons (`node candado/candado.cjs`), que sale en rojo si algo empeora contra su línea base, y cada
@@ -122,7 +127,7 @@
 > preguntó si ameritaba actualizar alguna regla; se agregaron por recomendación del hilo, y Chris las puede quitar.
 >
 > **v3.1 · 13 de diciembre de 2026 · Cuenta Chris.** La sección 9 (lecciones de español) se reescribió por tema, igual
-> que las de mate, con claves ESP-L1 a ESP-L46. Español tiene sus propias reglas de pantalla: las secciones 2 a 6 no le
+> que las de mate, con claves ESP-L1 a ESP-L48. Español tiene sus propias reglas de pantalla: las secciones 2 a 6 no le
 > valen, y de la 7 valen las de Coli que dice ESP-L34. `cantu-espanol/docs/ESTRUCTURA-LECCION.md` pasa a historial. Lo
 > aprobó Chris el 13-dic («sí a tus recomendaciones»).
 >
@@ -965,19 +970,32 @@ web (secciones 2 a 5).
   consulta antes con Chris, con el gasto estimado. ↳ Origen: ESTR 44 y `coli/LEEME.md`.
 - **ESP-L40 · Lo que Coli señala está en la lección y lo que dice es lo que se ve.**
   ↳ Revisión: `revisar-coli.mjs` R1 (rojo: cada `ver` existe en su lección) y a mano en el dashboard · Origen: ESTR 42.
-- **ESP-L41 · `t` es `dice` sin etiquetas** (K24). ↳ Revisión: `revisar-coli.mjs` A1 (amarillo). Hoy avisa en 29 pasos, casi
-  todos los que piden leer la lectura y los de ESP-12; se corrigen la próxima vez que se toque esa lección.
+- **ESP-L41 · `t` es `dice` sin etiquetas** (K24). ↳ Revisión: `revisar-coli.mjs` A1. Desde el 17-dic ningún paso avisa, y
+  el candado no deja que vuelva.
 - **ESP-L42 · Sin cifras ni símbolos en lo que dice** (K18): «líneas seis a siete». ↳ Revisión: `revisar-coli.mjs` R2 (rojo).
-- **ESP-L43 · Sin muletillas al arrancar una frase** (K16). ↳ Revisión: `revisar-coli.mjs` A2 (amarillo); hoy avisa en 7 pasos
-  («Aquí», «Mira», «Ahora»).
+- **ESP-L43 · Sin muletillas al arrancar una frase** (K16). ↳ Revisión: `revisar-coli.mjs` A2. Desde el 17-dic ningún paso
+  avisa, y el candado no deja que vuelva.
 - **ESP-L44 · Nunca «PAA», «el Banco» ni «la retro»** frente al alumno: en la lección, la diapositiva y la voz; las notas
   internas (`.anot`) sí pueden. ↳ Revisión: `revisar-estructura.mjs` y `revisar-coli.mjs` R3 (rojo) · Origen: ESTR 38 y sección 10.
 
 ### Cómo se revisa
-- **ESP-L45 · Una sola orden:** `node herramientas/revisar-todo.mjs` (en `cantu-espanol`) corre `revisar-estructura`,
-  `revisar-coli`, `revisar-margenes` y `revisar-pasoapaso`; `--rapido` salta las dos del navegador. Se corre antes de fusionar
-  cualquier cambio a una lección, a un guion de Coli o a `lecciones/_estilo/`, y una revisión nueva entra ahí el día que se crea.
+- **ESP-L45 · Una sola orden, el candado:** `node candado/candado.mjs` (en `cantu-espanol`; `herramientas/revisar-todo.mjs`
+  es su atajo) corre `revisar-estructura`, `revisar-coli`, el estilo pegado, el generador de la slide, `revisar-margenes`,
+  `revisar-pasoapaso` y `revisar-dibujado`, y sale en rojo si algo queda peor que en `candado/linea-base.json`. Lo que ya
+  fallaba el 17-dic está anotado ahí y solo puede bajar (`--apretar`); subirla es solo con el sí de Chris. Cada corrección de
+  Chris entra a `candado/errores-de-chris.json` con su trampa, una copia con el error metido que tiene que salir en rojo.
+  Se corre antes de fusionar cualquier cambio a una lección, a un guion de Coli, a `lecciones/_estilo/` o al generador; el
+  generador lo corre sobre cada slide que arma y el dashboard no publica español si sale en rojo. Una revisión nueva entra
+  ahí el día que se crea. ↳ Origen: Chris, 17-dic (el candado de mate, llevado a español).
 - **ESP-L46 · Una regla nueva de español se escribe aquí,** en su lugar y con su clave, no en `ESTRUCTURA-LECCION.md`.
+- **ESP-L47 · Lo que no se parte al final del renglón:** «(línea 7)», el número de un enunciado y su frase («(5) Los
+  domingos…») y una cuenta («40 × 0.25 = 10») van con espacio que no se corta, en la web y en la slide.
+  ↳ Lo aplica: `herramientas/sin-corte.mjs` · Revisión: `revisar-estructura.mjs` ESP-L47 · Origen: revisión con Opus, 17-dic.
+- **ESP-L48 · Lo dibujado se mide:** en la slide y en la web (1440 y 390 px), `revisar-dibujado.mjs` mide D1 letra achicada
+  (zoom de la escena bajo 1.3), D2 se sale, D3 orilla (menos de 24 px), D4 texto de más (más de 80 palabras fuera de pasajes y
+  opciones), D5 escena desaprovechada (menos del 35 % del alto), D6 contraste bajo 3:1, D7 letra chica (bajo 18 px en la
+  slide y 11 px en la web), D8 azul y D9 letra de respaldo. Los topes viven en `candado/estandares.mjs`.
+  ↳ Origen: Chris, 17-dic (los estándares medibles de mate, llevados a español).
 
 ---
 

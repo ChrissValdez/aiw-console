@@ -6511,6 +6511,91 @@
         "CLAVE": "{{MC}}/_tandas/registro/revision-moodle-17dic-clave",
         "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)"
       }
+    },
+    {
+      "lote": "arreglo-tanda1-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "pantalla",
+      "rama": "tanda/arreglo-tanda1-17dic/pantalla",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Tanda 1 de mate: aplicar en la web y la slide de las 10 lecciones grabadas los hallazgos de la revisión del 17-dic, con el candado en verde",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-tanda1-17dic-pantalla.md",
+      "tope_usd": 60,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-tanda1-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos/arreglo-tanda1-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/arreglo-tanda1-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-tanda1-17dic/pantalla",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-tanda1-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LECCIONES": "ARI-01 ARI-16 ALG-12 ALG-65 ALG-72 GEO-11 GEO-45 EST-13 EST-26 FUN-08"
+      }
+    },
+    {
+      "lote": "arreglo-tanda1-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "coli",
+      "rama": "tanda/arreglo-tanda1-17dic/coli",
+      "relacion": "cadena",
+      "depende_de": [
+        "pantalla"
+      ],
+      "titulo": "Tanda 1 de mate: corregir lo que dice Coli en las 10 lecciones grabadas (Fable) y dejar la lista para regrabar y la hoja para Chris",
+      "repo": "cantu-lessons",
+      "desde": "tanda/arreglo-tanda1-17dic/pantalla",
+      "instrucciones": "instrucciones/arreglo-tanda1-17dic-coli.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-tanda1-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos/arreglo-tanda1-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/arreglo-tanda1-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-tanda1-17dic/coli",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-tanda1-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LECCIONES": "ARI-01 ARI-16 ALG-12 ALG-65 ALG-72 GEO-11 GEO-45 EST-13 EST-26 FUN-08"
+      }
     }
   ]
 }

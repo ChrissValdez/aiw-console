@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-12-16",
+  "actualizada": "2026-12-17",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -6185,6 +6185,331 @@
         "LESSONS": "{{MC}}/_tandas/decisiones-16dic/cantu-lessons",
         "STUDIO": "{{MC}}/_tandas/decisiones-16dic/cantu-studio",
         "COPIA_REPORTE": "calculo-diferencial/cal41-recta-de-signos-16dic.md"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "sembrar",
+      "rama": "tanda/revision-moodle-17dic/sembrar",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Revisión de Moodle: armar el corpus (fotos y código) y sembrarle 12 errores conocidos",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/revision-moodle-17dic-sembrar.md",
+      "tope_usd": 35,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(php *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "metodo-cantu-tutor",
+        "cantu-lessons/tools/render",
+        "../aiw-console/tandas/anexos/revision-moodle-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/sembrar",
+        "CORPUS": "{{MC}}/_tandas/registro/revision-moodle-17dic/corpus",
+        "CLAVE": "{{MC}}/_tandas/registro/revision-moodle-17dic-clave",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/revision-moodle-17dic",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`; tiene intentos aprobados y no aprobados) y `maestro.piloto` (`.clave-maestro`)"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "rev-opus",
+      "rama": "tanda/revision-moodle-17dic/rev-opus",
+      "relacion": "paralelo",
+      "depende_de": [
+        "sembrar"
+      ],
+      "titulo": "Revisión de Moodle a ciegas con Opus 5.5 (para comparar con Fable)",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/revision-moodle-17dic-revisar.md",
+      "tope_usd": 55,
+      "permisos_extra": [],
+      "dirs_extra": [],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/rev-opus",
+        "CORPUS": "{{MC}}/_tandas/registro/revision-moodle-17dic/corpus",
+        "PREFIJO": "O"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "xhigh",
+      "id": "rev-fable",
+      "rama": "tanda/revision-moodle-17dic/rev-fable",
+      "relacion": "paralelo",
+      "depende_de": [
+        "sembrar"
+      ],
+      "titulo": "Revisión de Moodle a ciegas con Fable 5.2 (para comparar con Opus)",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/main",
+      "instrucciones": "instrucciones/revision-moodle-17dic-revisar.md",
+      "tope_usd": 90,
+      "permisos_extra": [],
+      "dirs_extra": [],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/rev-fable",
+        "CORPUS": "{{MC}}/_tandas/registro/revision-moodle-17dic/corpus",
+        "PREFIJO": "F"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "xhigh",
+      "id": "juez",
+      "rama": "tanda/revision-moodle-17dic/juez",
+      "relacion": "cadena",
+      "depende_de": [
+        "rev-opus",
+        "rev-fable"
+      ],
+      "titulo": "Revisión de Moodle: el juez (Opus contra Fable), las pruebas de hoy y la lista de arreglos",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/revision-moodle-17dic-juez.md",
+      "tope_usd": 45,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(php *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "metodo-cantu-tutor",
+        "cantu-lessons/tools/render",
+        "moodle-503",
+        "../aiw-console/tandas/anexos/revision-moodle-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/juez",
+        "CORPUS": "{{MC}}/_tandas/registro/revision-moodle-17dic/corpus",
+        "CLAVE": "{{MC}}/_tandas/registro/revision-moodle-17dic-clave",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/revision-moodle-17dic",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "xhigh",
+      "id": "arreglo-sitio",
+      "rama": "tanda/revision-moodle-17dic/arreglo-sitio",
+      "relacion": "paralelo",
+      "depende_de": [
+        "juez"
+      ],
+      "titulo": "Revisión de Moodle: Fable arregla el tema y el dashboard",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/revision-moodle-17dic-arreglo.md",
+      "tope_usd": 80,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle",
+        "cantu-lessons/tools/render"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/arreglo-sitio",
+        "QUE": "el tema y el dashboard (lo del alumno y lo de la maestra)",
+        "SOLO": "el tema (`theme_metodocantu`), el dashboard (`local_metodocantu_dashboard`), las cadenas del núcleo de `moodle/migracion/servidor/idioma/` y las pruebas de `moodle/pruebas/`; nunca el tutor",
+        "INSTALA": "tema|dashboard",
+        "DASH": "{{MC}}/_tandas/revision-moodle-17dic/arreglo-sitio",
+        "SIN_PAA": "",
+        "REGLAS": "moodle/migracion/REGLAS.md",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)",
+        "COPIA_REPORTE": "moodle/migracion/reportes/revision-moodle-17dic-arreglo-sitio.md",
+        "COPIA_FOTOS": "moodle/migracion/fotos/revision-moodle-17dic-arreglo-sitio/"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "xhigh",
+      "id": "arreglo-coli",
+      "rama": "tanda/revision-moodle-17dic/arreglo-coli",
+      "relacion": "paralelo",
+      "depende_de": [
+        "juez"
+      ],
+      "titulo": "Revisión de Moodle: Fable arregla la pantalla de Coli y sus topes",
+      "repo": "metodo-cantu-tutor",
+      "desde": "origin/migracion",
+      "instrucciones": "instrucciones/revision-moodle-17dic-arreglo.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(npx *)",
+        "PowerShell(npx *)",
+        "Bash(tar *)",
+        "PowerShell(tar *)",
+        "Bash(git archive *)",
+        "PowerShell(git archive *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(sha256sum *)",
+        "Bash(mv *)",
+        "PowerShell(Move-Item *)",
+        "Bash(php *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "moodle-503",
+        "respaldos-moodle",
+        "cantu-lessons/tools/render",
+        "_tandas/revision-moodle-17dic/juez"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/arreglo-coli",
+        "QUE": "la pantalla de Coli (el botón, el panel y el chat) y sus topes",
+        "SOLO": "el tutor (`local_metodocantu_ai_chat`); nunca su guion, su voz ni lo que Coli hace dentro de la lección, ni el dashboard ni el tema",
+        "INSTALA": "tutor",
+        "DASH": "{{MC}}/_tandas/revision-moodle-17dic/juez",
+        "SIN_PAA": " con `--tutor=` tu carpeta",
+        "REGLAS": "{{MC}}/_tandas/revision-moodle-17dic/juez/moodle/migracion/REGLAS.md",
+        "CUENTAS": "`alumno.prueba2` (`.clave-prueba2`, en la vista previa de Coli)",
+        "COPIA_REPORTE": "reportes/revision-moodle-17dic-arreglo-coli.md",
+        "COPIA_FOTOS": "reportes/fotos-revision-moodle-17dic-arreglo-coli/"
+      }
+    },
+    {
+      "lote": "revision-moodle-17dic",
+      "tipo": "claude",
+      "linea": "A",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "verificar",
+      "rama": "tanda/revision-moodle-17dic/verificar",
+      "relacion": "cadena",
+      "depende_de": [
+        "arreglo-sitio",
+        "arreglo-coli"
+      ],
+      "titulo": "Revisión de Moodle: verificar los arreglos en el sitio y el reporte final para Chris",
+      "repo": "metodo-cantu-dashboard",
+      "desde": "tanda/revision-moodle-17dic/arreglo-sitio",
+      "instrucciones": "instrucciones/revision-moodle-17dic-verificar.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(ssh *)",
+        "PowerShell(ssh *)",
+        "Bash(taskkill *)",
+        "PowerShell(Stop-Process *)",
+        "Bash(curl *)",
+        "PowerShell(curl.exe *)",
+        "Bash(sort *)",
+        "Bash(scp *)",
+        "PowerShell(scp *)",
+        "Bash(php *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "metodo-cantu-tutor",
+        "cantu-lessons/tools/render",
+        "moodle-503"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "REG": "{{MC}}/_tandas/registro/revision-moodle-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/revision-moodle-17dic/verificar",
+        "CLAVE": "{{MC}}/_tandas/registro/revision-moodle-17dic-clave",
+        "CUENTAS": "`alumno.prueba1` (`.clave-prueba1`), `alumno.prueba3` (`.clave-prueba3`) y `maestro.piloto` (`.clave-maestro`)"
       }
     }
   ]

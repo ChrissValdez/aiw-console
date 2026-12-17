@@ -58,7 +58,11 @@ migración), los que tienen `aprobado: false` ni los que tienen `estado_cola: po
    Si un trabajo no dice esfuerzo, el lanzador usa `high`. **Modelos:** Opus crea y verifica el contenido; lo mecánico
    (buscar, contar, revisar formato, comparar listas, leer reportes de compilación) va a subagentes Sonnet, que el
    lanzador permite y pide en el arranque de cada sesión. Compilar y comprobar con sympy son scripts: no gastan modelo.
-   Nunca Fable (regla de `context/metodo-cantu/PROYECTO.md`).
+   Por omisión, nunca Fable (regla de `context/metodo-cantu/PROYECTO.md`).
+   **Fable, solo cuando un trabajo lo pide por nombre** (Chris, 17-dic: la regla de modelos «no es una regla estricta,
+   es una configuración para ser eficientes»): `"modelo": "claude-fable-5-2"` en la cola. A esa sesión el lanzador no le
+   dice «Nunca Fable», y antes de arrancar el lote prueba una vez cada modelo que pide (gasta centavos), para no arrancar
+   trabajos que van a fallar. Lo usa el lote `revision-moodle-17dic`: Opus contra Fable revisando, y Fable arreglando.
 
 **Materias UANL (desde el 5-dic):** `metodo-cantu-calculo` y `metodo-cantu-geometria-analitica` son ahora un solo repo,
 `metodo-cantu-uanl`, con una carpeta por materia en la raíz (`calculo-diferencial/`, `calculo-integral/`,

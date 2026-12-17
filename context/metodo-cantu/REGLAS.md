@@ -1,5 +1,9 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.29 · 17 de diciembre de 2026 · Cuenta Chris.** Dos escalones de español que salieron de los hallazgos de Opus que
+> aprobó Chris: la pregunta del examen dentro de una frase anotada va en la letra de la interfaz (`.frase-pq`, ESP-L2), y en
+> el ejemplo paso a paso las filas de una tabla se señalan como renglones (`tr data-n`, ESP-L26).
+>
 > **v3.28 · 17 de diciembre de 2026 · Cuenta Chris.** Español entra al candado, como mate (Chris, 17-dic: «sí, a las tres»).
 > ESP-L45 pasa a ser `node candado/candado.mjs` en `cantu-espanol`: una sola orden con línea base que solo baja, los errores
 > de Chris con su trampa y los estándares de lo dibujado D1 a D9 (ESP-L48). ESP-L47 nueva: «línea 7», el número de un
@@ -823,7 +827,8 @@ web (secciones 2 a 5).
   ESP-L34, la 10 (lo que ve el alumno) y la 11 (cómo se trabaja).
   ↳ Vale en: todo español · Origen: Chris, 13-dic (decisión 2 del reporte de reglas de español).
 - **ESP-L2 · Letra de libro.** Lo que el alumno lee (títulos, prosa, pasajes) va en Literata; la letra de la interfaz queda
-  para lo del margen: notas, rótulos, la pregunta del examen y «Trampa:». En la diapositiva manda el diseño «S2 · Mate en
+  para lo del margen: notas, rótulos, la pregunta del examen y «Trampa:». Una pregunta del examen dentro de una frase
+  anotada también va en la letra de la interfaz (`.frase.frase-pq`; ESP-01, 17-dic). En la diapositiva manda el diseño «S2 · Mate en
   papel»: los títulos van en Roboto Slab y la idea que abre cada sección en Inter; los pasajes y las frases, en Literata.
   ↳ Vale en: lección y diapositiva · Lo aplica: `lecciones/_estilo/espanol.css` y `slide.css` · Revisión: a mano · Origen:
   identidad (Pato, 25-nov); la diapositiva, Chris 16-dic (decisión 15).
@@ -911,7 +916,8 @@ web (secciones 2 a 5).
   ↳ Lo aplica: `interaccion.js` · Revisión: `revisar-pasoapaso.mjs` P1–P3 y `revisar-margenes.mjs` M4 (rojo) · Origen: ESTR 17.
 - **ESP-L26 · Cada paso dice lo que hay que hacer y lo marca en ese mismo paso.** El orden es siempre: «Esta es una pregunta
   de …» (sin marcar nada), «Lee qué te preguntan», «Busca la pista» (o «Así se decide»), una opción descartada por paso con
-  su trampa, y «Queda la …», que es la respuesta. Cada paso que cita una línea la señala. Es K1 dicho para español: Coli dice
+  su trampa, y «Queda la …», que es la respuesta. Cada paso que cita una línea la señala; si la figura es una tabla, la fila
+  lleva `data-n` («2023») y el paso la señala igual con `data-pp-lineas` (ESP-15, 17-dic). Es K1 dicho para español: Coli dice
   la acción mientras la franja la muestra (Chris, 13-dic, decisión 3).
   - Bien: «Descarta la A. Prueba lo contrario: que rehacerlo sí hace falta. Trampa: invertir la dirección.», y la A se tacha.
   - Mal: un paso «Busca la pista» sin la pista subrayada, o uno que la subraya y habla de otra cosa.

@@ -1,0 +1,502 @@
+{
+ "grupo": "g15",
+ "lecciones": {
+  "GEO-29": [
+   {
+    "pieza": "slide",
+    "donde": "D7 (tarjeta del problema del ejemplo)",
+    "que": "El enunciado dice «Una esfera de radio 6 cm se hunde entera en un tanque de radio 12 cm. ¿Cuánto sube?»: no dice que el tanque es cilíndrico ni que tiene agua, y la pregunta no dice qué sube; la web dice «Un tanque cilíndrico de radio 12 cm tiene agua… ¿Cuánto sube el agua?».",
+    "debe": "El mismo enunciado de la web: «Un tanque cilíndrico de radio 12 cm tiene agua. Se hunde en él una esfera de radio 6 cm, que queda cubierta. ¿Cuánto sube el agua?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-29·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-07",
+    "que": "«La bomba mide en litros» no tiene sentido (la bomba no mide; echa litros).",
+    "debe": "«La bomba echa litros, así que se pasa a litros: [pause] cada metro cúbico son mil litros, [fast] sesenta por mil,»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-29·02"
+   }
+  ],
+  "GEO-30": [
+   {
+    "pieza": "guion",
+    "donde": "S3-23",
+    "que": "Coli dice «Nos preguntan si el volumen puede valer lo mismo que el área», pero la pregunta en pantalla es «¿Cuánto mide su radio?».",
+    "debe": "Nos piden el radio. [pause] El volumen y el área dependen del radio, erre, y tienen que dar el mismo número.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-30·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, rótulo de la comprobación)",
+    "que": "El rótulo en mayúsculas convierte la letra del radio en otra: dice «LA COMPROBACIÓN, CON R = 3» y en la cuenta es r minúscula.",
+    "debe": "Que la r no pase a mayúscula (escrita como fórmula) o que el rótulo quede solo «La comprobación».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-30·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04/05 (S4, figura del cilindro); también D6",
+    "que": "La raya de la tapa cruza todo el círculo (es el diámetro, 6) y el «3 cm» va arriba de la tapa, así que se lee como la medida de toda la raya y no del radio.",
+    "debe": "Marcar el radio con su propia cota, del centro a la orilla, como en el cilindro de S1.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-30·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (portada)",
+    "que": "«Algunos sólidos salen de otra figura: al girarla, al meterla en otro sólido o al cortarla» no se sostiene: la esfera metida en el cubo no sale de otra figura, y el corte da un rectángulo, no un sólido.",
+    "debe": "Una frase que diga lo que se mide, p. ej. «Sólidos que salen de girar una figura, sólidos metidos justo dentro de otro y el corte de un sólido».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-30·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "AP-02",
+    "que": "Coli dice «Tres casos: una figura que gira…, un sólido metido justo dentro de otro, y un cilindro cortado por su eje», pero la lección tiene cuatro secciones (falta «Igualar el volumen con el área») y el índice D2 lista cuatro.",
+    "debe": "Nombrar las cuatro partes, o quitar la cuenta de «tres casos».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-30·05"
+   }
+  ],
+  "GEO-34": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (S4, título «El radio, de C a A») y web-06 (S5, título «La circunferencia de la primera»)",
+    "que": "En mayúsculas «EL RADIO, DE C A A» se lee como una palabra («CAA»), y «LA CIRCUNFERENCIA DE LA PRIMERA» queda cortado (¿la primera qué?).",
+    "debe": "Por ejemplo «El radio, del centro a A» y «La circunferencia de la primera ecuación».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-34·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S6-20",
+    "que": "«Nos piden el centro.», pero la pregunta (D8) es «¿Cuál es el centro y cuál el radio?» (y la web de S6 no trae pregunta).",
+    "debe": "«Nos piden el centro y el radio. La circunferencia pasa por el origen.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-34·02"
+   }
+  ],
+  "GEO-35": [
+   {
+    "pieza": "slide",
+    "donde": "D4",
+    "que": "La pregunta es «¿Qué punto del eje y está a la misma distancia de los dos?», pero el recuadro verde dice «y = −4», y la web da «P(0, −4)».",
+    "debe": "El recuadro verde con el punto, «P(0, −4)», igual que en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-35·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-07",
+    "que": "Coli dice «la recta que corta a be a la mitad»: suena a que corta el punto B, y la pantalla dice «corta AB a la mitad».",
+    "debe": "Una recta: la mediatriz. [pause] Pe está a cuatro de A y a cuatro de be. [pause] Todos los puntos así forman la recta que corta el segmento A be a la mitad y en ángulo recto. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-35·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5",
+    "que": "Los rótulos no dicen lo que muestra la cuenta: «Se desarrolla:» lleva a «−4x − 2y + 5 = −12x − 10y + 61», que ya está desarrollado, sumado y sin cuadrados; «Todo de un lado:» lleva a «8x + 8y = 56», que tiene términos en los dos lados.",
+    "debe": "«Se desarrolla y se cancelan x² y y²:» y «Las letras de un lado:».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-35·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, frase de entrada)",
+    "que": "«Una estaca y una cuerda trazan un círculo.»: lo que trazan es la circunferencia (el borde), justo lo que la sección distingue («Una circunferencia»); Coli lo dice igual en S1-02.",
+    "debe": "«Una estaca y una cuerda trazan una circunferencia.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-35·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D7",
+    "que": "El enunciado dice «Las distancias de un punto a los ejes, al cuadrado, suman 9. ¿Qué figura forman?»: habla de un punto y pregunta qué forman.",
+    "debe": "Como en la web: «¿Qué figura forman los puntos cuyas distancias a los ejes, al cuadrado, suman 9?».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-35·05"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-26",
+    "que": "«La recta azul lo corta a la mitad, en ángulo recto.»: el «lo» no tiene a qué referirse, porque todavía no se nombró el segmento.",
+    "debe": "La recta azul corta el segmento A be a la mitad, en ángulo recto. [pause]",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-35·06"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-13",
+    "que": "«Para juntar las ye, dos ye más en los dos lados» queda sin verbo; igual S3-11 («doce equis y diez ye más en los dos lados»).",
+    "debe": "[fast] Para juntar las ye, se suman dos ye en los dos lados: cincuenta más doce ye es igual a dos.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-35·07"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-08",
+    "que": "«se suma uno de los dos lados» se oye como si se sumara uno de los lados; lo que se hace es sumar uno en los dos lados.",
+    "debe": "Para dejar sola la equis, se suma uno en los dos lados: equis es uno más o menos cuatro.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-35·08"
+   }
+  ],
+  "GEO-39": [
+   {
+    "pieza": "slide",
+    "donde": "D2 (índice) y D3–D4",
+    "que": "El índice anuncia «Igualar dos ecuaciones ya despejadas» y «Trazar una tercera recta por el corte», pero ninguna lámina las trata: de D3 (el punto de corte, S1) se pasa a D4 (alturas, S4), así que la slide no trae ni la distancia √13 ni la recta 3x − 2y = 0 de la web.",
+    "debe": "Agregar las láminas de S2 (igualar y = x + 1 con y = −x + 5 y sacar d = √13) y de S3 (corte (2, 3) y recta 3x − 2y = 0), como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-39·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-11",
+    "que": "Coli lee «ye menos tres es igual a tres por equis menos dos», que suena a 3x − 2, cuando la pantalla dice y − 3 = 3(x − 2); además no dice que es la punto-pendiente ni que el 2 y el 3 son el corte.",
+    "debe": "«Paralela quiere decir la misma pendiente: tres, la de la tercera. Con la punto-pendiente y el corte: ye menos tres es igual a tres por, entre paréntesis, equis menos dos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-39·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (y web-05, S4: «Se busca la altura desde C»)",
+    "que": "La pregunta «¿Cuál es la altura desde C?» se entiende como una longitud, pero la respuesta es una ecuación (2x + y − 19 = 0).",
+    "debe": "«¿Cuál es la ecuación de la altura desde C?» (y en la web, «Se busca la ecuación de la altura desde C»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-39·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-04",
+    "que": "«Las que se cortan son la primera y la segunda» da a entender que la tercera recta (y = 3x) no corta a las otras, y sí las corta; lo que cuenta es que el corte que se pide es el de esas dos.",
+    "debe": "«El corte que se pide es el de la primera y la segunda: primero se busca ese punto.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-39·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1) y web-07/web-08 (pasos del ejemplo)",
+    "que": "Los rótulos en mayúsculas convierten la variable en otra letra: «SE ELIMINA LA X», «IGUALAR LAS Y», «DESPEJAR Y».",
+    "debe": "La variable en minúscula cursiva dentro del rótulo (x, y), como en la slide («Se elimina la x»).",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-39·05"
+   }
+  ],
+  "GEO-40": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, la sustitución)",
+    "que": "Con B = −4 la sustitución escribe √(3² + 4²): el −4 pierde su signo al entrar, aunque el texto dice «Sus tres números, con su signo, entran en la fórmula».",
+    "debe": "d = |3(2) + (−4)(5) − 10| / √(3² + (−4)²), y en el siguiente renglón ya 9 + 16; Coli: «menos cuatro, entre paréntesis, al cuadrado».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-40·01"
+   }
+  ],
+  "GEO-44": [
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, figura «La recta y sus dos reflejos»)",
+    "que": "El título dice «LA RECTA Y SUS DOS REFLEJOS», pero solo hay un reflejo dibujado: la recta dorada por (2, −4) corta el eje y en 2, es y = −3x + 2 (eje x); falta y = −3x − 2 (eje y).",
+    "debe": "Dibujar también el reflejo en el eje y (por (−2, 4) y (0, −2)), o titular «La recta y su reflejo en el eje x».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-44·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (Ejemplo, paso 3 «Escribir la ecuación»)",
+    "que": "El comentario dice «El vértice entra al revés.», pero solo la x del vértice entra con el signo cambiado (x + 1); la y entra igual (+2).",
+    "debe": "«La x del vértice entra al revés.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-44·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (Ejemplo, Resultado); igual en D12",
+    "que": "La pregunta es «¿Cuál es su ecuación nueva?» y la nota verde del resultado dice «El vértice quedó en (−1, 2).»: no responde lo que se pregunta.",
+    "debe": "Que la nota verde responda la pregunta (la ecuación nueva) o se quite; el vértice nuevo ya se ve en el paso 2.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-44·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S4, título del procedimiento «Solo se mueve el centro»); igual en D5",
+    "que": "«SOLO SE MUEVE EL CENTRO» dice que nada más se mueve el centro, y la figura y Coli dicen lo contrario: «Toda la circunferencia se mueve cuatro a la derecha y tres arriba: su centro también» (S4-11).",
+    "debe": "«Solo cambia el centro» (o «El centro manda», como «El vértice manda» en S3).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-44·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 (frase bajo el título)",
+    "que": "«En una parábola, lo que se mueve es el vértice.» dice que solo se mueve el vértice; la web dice «Una parábola se mueve siguiendo a su punta.» y Coli «Toda la parábola se mueve… su vértice también» (S3-17).",
+    "debe": "La frase de la web: «Una parábola se mueve siguiendo a su punta.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-44·05"
+   }
+  ],
+  "EST-21": [
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-04 (S1 y S2, «Las distancias a la media»); guion S1-26, S1-15, S2-27, S2-16",
+    "que": "La fórmula dice «distancia = dato − media» (y Coli, «el dato menos la media»), pero las cuentas hacen media − dato con los datos de abajo de la media («5 − 2», «5 − 4», «15 − 6», «15 − 12»): con la fórmula escrita la primera distancia daría −3, no 3.",
+    "debe": "Que fórmula y cuentas digan lo mismo: «distancia = |dato − media|» con los renglones |2 − 5|, |5 − 5|, |8 − 5|… (o una fórmula de «el mayor menos el menor» que sí dé 5 − 2), y que Coli lea la que quede.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-21·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 («Las fórmulas» del ejemplo); slide D6; planteamiento en D7 a D11",
+    "que": "Las dos fórmulas le dan el mismo nombre a dos cosas distintas («nueva = 3(media)» y «nueva = 3(desviación)»), lo que diría que media y desviación son iguales; y el planteamiento pregunta «las nuevas = ?» sin decir cuáles.",
+    "debe": "«Media nueva: media nueva = 3(media)» y «Desviación nueva: desviación nueva = 3(desviación)» (como ya las lee Coli en EG-23 y EG-24), y en el planteamiento «media nueva = ?», «desviación nueva = ?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-21·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07 paso 3 «Comprobar»; slide D10; guion EG-10",
+    "que": "La comprobación 12/30 = 4/10 no comprueba el «por 3» (también la pasarían 40 y 16) y se apoya en una propiedad que la lección no enseña (que la proporción desviación/media no cambia); además su «Si…» solo nombra la desviación.",
+    "debe": "Comprobar deshaciendo el cambio con los dos resultados: «Si la media es 30 y la desviación 12, entre 3 deben volver a 10 y 4», con 30/3 = 10 ✓ y 12/3 = 4 ✓.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-21·03"
+   }
+  ],
+  "EST-22": [
+   {
+    "pieza": "slide",
+    "donde": "D13 (2.2 «Tomar un solo lado»)",
+    "que": "La tarjeta trae un segundo renglón «160 − 8 = 152» que no está en el paso 3 de la web, que Coli no dice (EG-10) y que no tiene que ver con el título «Tomar un solo lado».",
+    "debe": "Quitar «160 − 8 = 152»: la tarjeta 2.2 lleva solo la cuenta de 27 entre 2 = 13.5, como el renglón de la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-22·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06, paso 1 «Ubicar el extremo de abajo» (y D9)",
+    "que": "El 2 de «160 − 2(8)» sale de la nada: el extremo 144 ya lo da el problema y lo que falta saber es a cuántas desviaciones queda, así que la cuenta usa la respuesta (dos desviaciones) para llegar al dato; el paso 2 hace lo mismo con «160 + 8».",
+    "debe": "Sacar cuántas desviaciones hay a cada lado con lo que se acaba de enseñar en S4: (144 − 160)/8 = −2, dos abajo, y (168 − 160)/8 = 1, una arriba (con la fórmula que use, escrita en el problema).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-22·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07, paso 6 «Comprobar» (y D17)",
+    "que": "La comprobación suma «2.5 + 16», dos números que no salen en ningún paso del ejemplo (el 2.5 es la cola fuera del 95 % y el 16 la de fuera del 68 %), y su primer renglón no parte del resultado 81.5.",
+    "debe": "Que salga del resultado y con números que se vean de dónde salen, por ejemplo «81.5 + 2.5 + 16 = 100 ✓» con el 2.5 y el 16 sacados antes de la regla (las mitades de 100 − 95 y de 100 − 68).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-22·03"
+   }
+  ],
+  "EST-23": [
+   {
+    "pieza": "guion",
+    "donde": "EG-20",
+    "que": "«Nos piden cuál es más constante»: el problema pregunta cuál tiene las ventas más dispersas (lo contrario), y además adelanta la respuesta antes de resolver («las ventas de la A quedan más juntas»).",
+    "debe": "«Nos piden cuál tiene las ventas más dispersas: [pause] las dos tienen la misma media, cuarenta, y en la figura se ve hasta dónde llega cada una.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-23·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 5, Comprobar; igual en la slide D12)",
+    "que": "«Si es B, debe salirse por los dos lados» con «20 < 38  55 > 42 ✓»: que B sea la más dispersa no obliga a que se salga de A por los dos lados (basta un rango mayor), así que no comprueba el resultado; además la frase no dice de qué se sale.",
+    "debe": "Comprobar con algo que sí se siga de que B sea la más dispersa, y nombrar de qué se sale («Si es B, sus ventas se salen de las de A…»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-23·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3",
+    "que": "«Grupo B: en las orillas» no dice lo que la web («B: en 5, 6, 8 y 9»): el 6 y el 8 no son orillas; y falta el renglón «A y B: de 5 a 9», que es el que muestra que el rango no decide.",
+    "debe": "Los renglones de la web: «Grupo B: en 5, 6, 8 y 9» y «A y B: de 5 a 9» antes de «Menor desviación: grupo A».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-23·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-11",
+    "que": "«la desviación se ve en qué tan juntas quedan las barras: el del A se concentra en el siete»: en un histograma las barras siempre van juntas (lo que cuenta es dónde quedan las altas, como dice la pantalla) y «el del A» queda cojo.",
+    "debe": "«En un histograma, la desviación se ve en dónde se juntan las barras altas: [pause] las del A, en el siete.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-23·04"
+   }
+  ],
+  "EST-28": [
+   {
+    "pieza": "guion",
+    "donde": "AP-01",
+    "que": "Coli abre con «Contar con condiciones», pero el título en pantalla (D1 y web-01) es «“Al menos uno”, juntos, separados y alternados»; esa frase no está en ningún lado.",
+    "debe": "[warm] Al menos uno, juntos, separados y alternados. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-28·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 4, Comprobar)",
+    "que": "El comentario «Si son 48, los bloques por su orden dentro deben dar 48.» no se entiende: le faltan palabras y no dice qué se multiplica por qué.",
+    "debe": "«Si son 48, el orden de los bloques por los órdenes de dentro debe dar 48.», como lo dice Coli en EG-10.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-28·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-06",
+    "que": "«Y treinta y seis por seis da doscientas dieciséis»: el número va en femenino sin decir de qué; en S1-10 el mismo número es «doscientos dieciséis».",
+    "debe": "«Y treinta y seis por seis da doscientos dieciséis. [pause]»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-28·03"
+   }
+  ],
+  "EST-29": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (paso 5 «Comprobar»; igual en D13)",
+    "que": "La comprobación «330 − (5 + 60 + 150)» trae cuatro números que no salen de ningún renglón anterior: en ningún lado dice que 330 es C(11,4) ni que 5, 60 y 150 son los comités con 0, 1 y 2 mujeres, y el comentario «todos menos los de menos mujeres» no dice menos de cuántas.",
+    "debe": "Un primer renglón con su origen, «C(11,4) − [C(5,4) + C(6,1)C(5,3) + C(6,2)C(5,2)]», antes de «330 − (5 + 60 + 150)», y el comentario «Si son 115, son todos menos los de 0, 1 o 2 mujeres.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-29·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-15",
+    "que": "«deben ser todos los comités menos los de menos mujeres» se enreda con el doble «menos», no dice menos de cuántas mujeres y no dice de dónde salen trescientos treinta, cinco, sesenta y ciento cincuenta.",
+    "debe": "«Si son ciento quince, también salen de los trescientos treinta comités posibles, menos los que tienen cero, una o dos mujeres: cinco, sesenta y ciento cincuenta.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-29·02"
+   }
+  ]
+ }
+}

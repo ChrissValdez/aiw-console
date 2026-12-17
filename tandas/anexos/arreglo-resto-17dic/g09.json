@@ -1,0 +1,337 @@
+{
+ "grupo": "g09",
+ "lecciones": {
+  "EST-20": [
+   {
+    "pieza": "web",
+    "donde": "web-05/web-06 (ejemplo, pasos 1 y 2, y «La fórmula»); D8, D10, D11",
+    "que": "La misma «x» vale 5.4 en el paso 1 y 10.6 en el paso 2 (fórmula «x = media ± desviación»), mientras S1 y S2 llaman a los extremos «Abajo» y «Arriba».",
+    "debe": "Cada extremo con su propio nombre o letra (por ejemplo «abajo = 8 − 2.6» y «arriba = 8 + 2.6»), también en la fórmula.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-20·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 y D7 (figura de Eva e Iván); web-04 (S4)",
+    "que": "Cada recta pone una raya por desviación (de 6 en 6 para Eva, de 10 en 10 para Iván) pero las dos dicen «puntos», así que el tramo «15» de Iván sale más corto que el «12» de Eva sin que nada lo explique; la web, además, no trae los tramos 12 y 15.",
+    "debe": "Decir que cada raya es una desviación (rótulo «desviaciones» o marcas 1 y 2) y llevar los mismos tramos en la web y en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-20·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-11",
+    "que": "Coli dice «Nos piden quién está mejor», pero la pregunta en pantalla es «¿Quién destacó más en su grupo?».",
+    "debe": "«Nos piden quién destacó más: [pause] hay que medir a cuántas desviaciones de su media quedó cada uno.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-20·03"
+   }
+  ],
+  "EST-24": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo paso a paso, paso 4 «Comprobar»)",
+    "que": "La comprobación «66 − (6 + 10 + 3) = 66 − 19 = 47» usa números que no salen de nada en pantalla: el 66 (parejas de los 12 platos), el 6, el 10 y el 3 (parejas del mismo grupo) son combinaciones que la lección no enseña, y ni siquiera aparece que son 12 platos; la nota «deben ser todas menos las del mismo grupo» no dice todas qué.",
+    "debe": "Mostrar de dónde sale cada número con su renglón (4 + 5 + 3 = 12 platos; parejas de 12: 12(11)/2 = 66; del mismo grupo: 4(3)/2 = 6, 5(4)/2 = 10, 3(2)/2 = 3) y la nota «Si son 47, deben ser todas las parejas menos las del mismo grupo», o cambiar a una comprobación que solo use lo que enseña la lección.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-24·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (tarjeta del problema del ejemplo; igual en la slide D7)",
+    "que": "La figura del ejemplo son tres casillas 4, 5 y 3 una junto a otra, que con la convención de la lección (S2: casillas juntas se multiplican, una de cada etapa) dice 4(5)(3), un plato de cada grupo; pero el problema pide solo dos platos de grupos distintos.",
+    "debe": "Una figura que muestre los tres casos (dos casillas por caso, unidos con un más) o solo los tres grupos sin parecer la figura de etapas de S2.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-24·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-09",
+    "que": "«dentro de las playeras se multiplica» deja fuera a las gorras, que también se multiplican (5 por 2), y «se suman» no dice qué.",
+    "debe": "«Nos piden las opciones: dentro de cada prenda se multiplica, y como se lleva una playera o una gorra, los dos totales se suman.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-24·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-24",
+    "que": "«Nos piden de cuántas formas se piden dos platos» repite el verbo pedir, y «se arma cada pareja de grupos y se suman» no dice qué se suma.",
+    "debe": "«Nos piden de cuántas formas se eligen dos platos de grupos distintos: se cuenta cada pareja de grupos y los totales se suman.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-24·04"
+   }
+  ],
+  "EST-25": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 4, «Comprobar») y D13",
+    "que": "La comprobación repite la misma multiplicación con los factores en otro orden, «4(6)(8) = 24(8) = 192»; por la propiedad conmutativa siempre da igual, así que no comprueba el conteo (si el 8 estuviera mal, también saldría igual).",
+    "debe": "Comprobar por otro camino, por ejemplo separando los casos del secretario: mujer 4(3)(6) = 72 y hombre 4(5)(6) = 120, que suman 192.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-25·01"
+   }
+  ],
+  "EST-27": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (paso 5 «Comprobar»); igual en la slide D14 y en Coli EG-11",
+    "que": "El 24 de «5(4)(3) − 24» (los que terminan en par) no sale de ningún renglón: en ningún lado se ve que son 4(3)(2), y Coli solo dice «menos veinticuatro».",
+    "debe": "Que se vea de dónde sale el 24: los que terminan en par como cuenta, 4(3)(2) = 24, en su renglón o en un «Aparte», antes de «60 − 24», y que Coli lo lea.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-27·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-20",
+    "que": "«la última casilla solo admite un impar, así que se empieza por ella»: la figura del ejemplo no tiene casillas de lugares, son los cinco dígitos 1 a 5 con «impar» bajo el 1, el 3 y el 5, así que «la última casilla» es la del 5; además anuncia el primer movimiento en el planteamiento.",
+    "debe": "«Nos piden los impares: [pause] de los cinco dígitos, solo el uno, el tres y el cinco son impares.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-27·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, frase de entrada; igual en Coli EG-02)",
+    "que": "La frase dice dos veces lo mismo: «Si el lugar con condición es el último, lo llenas primero aunque esté al final».",
+    "debe": "«Si la condición está en el último lugar, ese lo llenas primero.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-27·03"
+   }
+  ],
+  "EST-31": [
+   {
+    "pieza": "slide",
+    "donde": "D13 (paso 5 «Dividir»)",
+    "que": "La tarjeta se llama «Dividir», pero su cuenta es una resta: P(pierde) = 7/12 − 3/12 → P(pierde) = 4/12; ese paso no existe en la web, donde esa resta va dentro de «Restar» (paso 4).",
+    "debe": "Que el título nombre la resta («Restar los tres doceavos») o que esa resta se quede en «Restar», como en la web. Parece el título que recibe la mitad de un paso partido para la slide, porque D15 tiene el mismo problema.",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-31·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D15 y D16 (paso 7 «Dividir» y paso 8 «Comprobar»)",
+    "que": "El paso 7 adelanta la comprobación (5/12 + 3/12 + 4/12 = 12/12 → 12/12 = 1) antes de «Comprobar», y D16 la repite completa; su primer renglón no sale del paso 6 (4/12 = 1/3). La web no tiene ese paso: va de «Simplificar» a «Comprobar», con 6 pasos contra 8 en la slide.",
+    "debe": "Quitar el paso 7, para que después de «Simplificar» vaya «Comprobar» con la cadena de la web y la slide quede con los mismos 6 pasos.",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-31·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 y web-05 (tarjeta del problema del ejemplo); igual en la slide D7",
+    "que": "«La fórmula» dice «Complemento: P(no) = 1 − P(sí)», pero el paso 1 usa otra regla que no está escrita: los tres casos suman 1 (la que dice la frase de entrada). Además, «Los datos» van sin su letra: «Ganar: 5/12» y «Empatar: 1/4».",
+    "debe": "Escribir la regla que se usa (por ejemplo «P(gana) + P(empata) + P(pierde) = 1», con su nombre) y los datos con su letra: «Ganar: P(gana) = 5/12» y «Empatar: P(empata) = 1/4».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-31·03"
+   }
+  ],
+  "EST-32": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, bloque «El grupo») y D4",
+    "que": "«matutino = 27 + 9 = 36» iguala el nombre del turno a un número, como si «matutino» fuera una letra.",
+    "debe": "Bajo el rótulo «El grupo», «27 + 9» y debajo «= 36», como «El total» de S1 (o con una letra definida para el total del matutino).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-32·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04/web-05 (S4 «Las fórmulas» y «En 60 tiros»; tarjeta del ejemplo) y D6, D7",
+    "que": "La fórmula «esperadas = P(intentos)» se lee como «probabilidad de intentos»: en la misma lección P(mango), P(poesía) y P(C) usan esa forma para decir «probabilidad de…», y aquí debería ser una multiplicación.",
+    "debe": "Escribir la multiplicación sin que parezca P de algo, por ejemplo «esperadas = (P)(intentos)» o con letras («E = nP», con n = intentos), igual en web y slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-32·02"
+   }
+  ],
+  "EST-33": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (sección 4, «Las fórmulas»)",
+    "que": "El nombre «Enteros de a a b:» lleva las letras en letra de texto, así que se lee «de a a b» como si fueran palabras.",
+    "debe": "Las letras a y b como fórmula, en cursiva, para que se vea que son los extremos del rango.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-33·01"
+   }
+  ],
+  "EST-34": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, tarjeta del problema: «La fórmula» y «Los datos»); igual en la slide D10",
+    "que": "La parte común se llama con la letra «y», la misma palabra de la conjunción: la regla queda «P = P(A) + P(B) − P(y)», donde P(y) no significa nada, y el dato «En los dos, 25 y 30: y = 2» se lee como un trabalenguas; además el lado izquierdo es «P» y no P(A o B), aunque S1 escribe la regla como P(A o B) = P(A) + P(B) − P(A y B).",
+    "debe": "La regla igual que en S1, «P(A o B) = P(A) + P(B) − P(A y B)», y la parte común con su propio nombre en «Los datos» («En los dos, 25 y 30: A y B = 2», o una letra que no sea «y»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-34·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (S1, paso 1 de «Se suma y se resta la común»)",
+    "que": "El rótulo del paso 1 dice «Regla, P(A) + P(B) − P(y):», con P(y) en lugar de P(A y B), y su renglón solo hace la suma «0.4 + 0.35 = 0.75»; la web llama a ese paso «Se suman los dos» y escribe la regla con P(A y B).",
+    "debe": "«1 Se suman los dos, P(A) + P(B):» sobre «0.4 + 0.35 = 0.75», y donde se escriba la regla, con P(A y B) como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-34·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3, D8–D9 y D10 (pregunta del problema)",
+    "que": "Las preguntas quedan cortadas: «¿Cuál es la probabilidad de la revista o el periódico?», «…de múltiplo de 7 o de 9?», «…de múltiplo de 5 o mayor que 24?»; la web dice «de que lea la revista o el periódico» y «de que sea múltiplo…».",
+    "debe": "«¿Cuál es la probabilidad de que lea la revista o el periódico?», «…de que sea múltiplo de 7 o de 9?», «…de que sea múltiplo de 5 o mayor que 24?».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-34·03"
+   }
+  ],
+  "EST-36": [
+   {
+    "pieza": "guion",
+    "donde": "S2-18, S3-09",
+    "que": "Coli dice «las combinaciones de erre en ene» y «las permutaciones de erre en ene»: invierte el orden de C(n, r) y P(n, r), y choca con el «ce de nueve en dos», «ce de cinco en dos», «ce de ocho en dos» que él mismo usa en S1-04, S2-14 y EG-05.",
+    "debe": "«Las combinaciones de ene en erre son ene factorial, entre erre factorial por ene menos erre, factorial» y «las permutaciones de ene en erre son ene factorial, entre el factorial de ene menos erre».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-36·01"
+   }
+  ],
+  "EST-37": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (tarjeta del problema, tabla)",
+    "que": "La tabla sale corrida: bajo «Transporte público» quedan 24 y 21, bajo «Auto propio» queda 45 y la columna «Total» queda vacía; las rayas de las filas se cortan antes de «Total» y todos los números van en negrita, a diferencia de las tablas de D3 y D4. Así se lee «Auto propio: 45, 35, 80».",
+    "debe": "Cada número bajo su columna, como en web-04 (24 | 21 | 45), con negrita solo en los totales.",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-37·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 a web-05 y slides D3 a D6 (la fórmula)",
+    "que": "La fórmula se escribe «P(A | B) = (A y B)/B»: divide un evento entre otro, no cuántos casos; Coli tiene que agregar «los casos de A y B entre los casos de B» para que tenga sentido.",
+    "debe": "Escribir los casos en la fórmula (por ejemplo «casos de A y B» sobre «casos de B»), para que la pantalla diga lo que Coli lee.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-37·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-14",
+    "que": "«sabiendo que es de arte»: el alumno no «es de arte», hace arte (la pantalla dice «uno de los que hacen arte»).",
+    "debe": "«Para la probabilidad de segundo sabiendo que hace arte, se usa la fórmula: A y B entre B.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-37·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "AP-01",
+    "que": "«La probabilidad condicional cambia cuando ya se sabe algo del elegido.»: lo que cambia es la probabilidad; la condicional es la que se calcula ya sabiendo algo.",
+    "debe": "«La probabilidad condicional es la que se calcula cuando ya se sabe algo del elegido.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-37·04"
+   }
+  ],
+  "FUN-01": [
+   {
+    "pieza": "slide",
+    "donde": "D2 (índice)",
+    "que": "El índice promete «Leer bien la notación de función» (2) y «La variable independiente y la dependiente» (5), pero la slide no trae lámina de ninguna de las dos: de D3 «La entrada y la salida» salta a D4 «Una sola salida para cada entrada», y de D5 «La prueba de la línea vertical» pasa al ejemplo (D6).",
+    "debe": "Agregar las láminas de «f(x) no es f por x» y «La variable que manda y la que obedece», como en la web; o, si esas partes se quedan solo en la web, quitarlas del índice.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-01·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (tarjeta «Es función»)",
+    "que": "El pie dice «La corta una sola vez.», que solo habla de la vertical dibujada, y eso no prueba que sea función (la vertical en x = 2 también corta el círculo una sola vez); la web dice bien «Ninguna vertical la corta más de una vez.»",
+    "debe": "«Ninguna vertical la corta más de una vez.», como en la web y en S4-04.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-01·02"
+   }
+  ],
+  "FUN-02": [
+   {
+    "pieza": "guion",
+    "donde": "S1-14",
+    "que": "Coli dice «menos uno al cuadrado es uno». Dicho así es el −1² sin paréntesis, que la misma lección enseña que da negativo (S2-06: «menos tres al cuadrado es menos nueve»).",
+    "debe": "el cuadrado de menos uno es uno, y menos tres por menos uno da más tres: [pause] uno más tres más dos da seis.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-02·01"
+   }
+  ]
+ }
+}

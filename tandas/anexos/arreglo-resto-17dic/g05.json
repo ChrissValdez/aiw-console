@@ -1,0 +1,337 @@
+{
+ "grupo": "g05",
+ "lecciones": {
+  "ALG-43": [
+   {
+    "pieza": "guion",
+    "donde": "S1-02",
+    "que": "Coli dice «La raíz cuadrada deshace el cuadrado, y la cúbica deshace el cubo.», pero la pantalla (web-01) solo trae «La raíz cuadrada deshace el cuadrado.».",
+    "debe": "Lo mismo en voz y en pantalla: «La raíz cuadrada deshace el cuadrado.» (o agregar en pantalla «y la cúbica, el cubo»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-43·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S1, última frase)",
+    "que": "«Así, la raíz de x⁶ sale directo, y es x al cubo.» mezcla la fórmula (x⁶) con la potencia escrita en palabras («x al cubo»).",
+    "debe": "«Así, la raíz de x⁶ sale directo, y es x³.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-43·02"
+   }
+  ],
+  "ALG-45": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, paso 3 «Calcular los productos»)",
+    "que": "El comentario dice «Los cuatro productos, resueltos.», pero la cuenta de la tarjeta es 2m(2m) + 2m(5) + (−3)(2m) + (−3)(5), con los productos todavía sin resolver (se resuelven hasta el paso 4).",
+    "debe": "Un comentario que diga lo que se va a hacer, como «Se resuelve cada producto.», o ningún comentario (E5).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-45·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5, D13 y D19 (paso 1 «Multiplicar los cuatro»)",
+    "que": "La tarjeta «Multiplicar los cuatro» muestra x(x) + x(5) + 2(x) + 2(5), donde todavía no se ha multiplicado nada (Coli dice «Se escriben los cuatro productos»); la multiplicación está en la siguiente tarjeta, que también se llama «Multiplicar».",
+    "debe": "Que el título diga lo que muestra la cuenta, como «Escribir los cuatro productos», y que «Multiplicar» quede solo en la tarjeta que multiplica.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-45·02"
+   }
+  ],
+  "ALG-47": [
+   {
+    "pieza": "slide",
+    "donde": "D7 y D11 (Resultado de los problemas 1 y 2)",
+    "que": "La nota del resultado dice «El grado es el mayor de sus términos.»: el grado no es un término; además, es el único lugar de la slide donde aparece la definición del grado del polinomio.",
+    "debe": "«El grado es el mayor de los grados de sus términos.», como en la web (S2) y en S2-03.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-47·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D17 (Resultado del problema 3)",
+    "que": "La nota dice «Los coeficientes de lo igual se igualan, uno a uno.»: «de lo igual» no se entiende, y la web y Coli (S3-07) dicen «de la misma potencia».",
+    "debe": "«Los coeficientes de la misma potencia se igualan, uno a uno.», igual que la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-47·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-03",
+    "que": "Coli lee «A por equis más tres es igual a cuatro equis más doce.»: sin el paréntesis se oye ax + 3, no a(x + 3); en S4-13 sí dice «entre paréntesis».",
+    "debe": "«A por, entre paréntesis, equis más tres, es igual a cuatro equis más doce.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-47·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, nota final)",
+    "que": "«En 2x² + 3 falta el término con x… así que b vale 0.»: no se dice de qué igualdad es la b (ax² + bx + c = 2x² + 3 no está escrita en ningún lado).",
+    "debe": "Nombrar la igualdad: «Si ax² + bx + c = 2x² + 3, falta el término con x: completo, es 2x² + 0x + 3, así que b vale 0.» (y S3-08 igual).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-47·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S5, frase entre la cadena y n + 1 = 5)",
+    "que": "En «…el grado de la suma es su exponente, n + 1.» solo la n está dibujada como fórmula; «+ 1» sale con la letra del texto.",
+    "debe": "Toda la expresión n + 1 como fórmula, como en la slide D34.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-47·05"
+   }
+  ],
+  "ALG-52": [
+   {
+    "pieza": "slide",
+    "donde": "D31 (ejemplo, paso 4.1 «Comprobar»)",
+    "que": "La tarjeta «Comprobar» solo muestra la expresión de partida 5m²n + 10mn², sin multiplicar el resultado: faltan los renglones 5mn(m + 2n) y = 5mn(m) + 5mn(2n) que trae la web (web-04, paso 6) y que Coli lee en EG-17. Además, la nota dice «Comprobación: Al multiplicar, vuelve la expresión de partida.», que no empieza con «Si…» y se lee cortada («vuelve la expresión»).",
+    "debe": "Los mismos renglones que la web: 5mn(m + 2n), = 5mn(m) + 5mn(2n), = 5m²n + 10mn², con la nota «Si está bien, al multiplicar de regreso sale la expresión de partida.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-52·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (ejemplo, paso 1 «Buscar el número común»)",
+    "que": "El comentario dice «El mayor que divide ambos.», sin la «a»; en el resto de la lección se dice «divide a los tres», «divide a cinco y a diez».",
+    "debe": "«El mayor que divide a ambos.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-52·02"
+   }
+  ],
+  "ALG-53": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo paso a paso, paso 3 «Factorizar otra vez»)",
+    "que": "Del paso 2, (x²)² − 4², se brinca al paso 3, que solo trae x² − 4 = x² − 2² = (x + 2)(x − 2): el renglón (x² + 4)(x² − 4), que sale de «Escribir suma por resta», no aparece en ninguna parte de la web (Coli lo lee en EG-05), y el paso 3 mete dos cambios y su propio resultado en una tarjeta.",
+    "debe": "El renglón completo (x² + 4)(x² − 4) en su tarjeta, luego (x² + 4)(x² − 2²) y luego (x² + 4)(x + 2)(x − 2), un cambio por tarjeta (C2, E7), como en la slide D14 a D16.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-53·01"
+   }
+  ],
+  "ALG-54": [
+   {
+    "pieza": "slide",
+    "donde": "D21 a D23 (ejemplo, pasos 2 a 4; en la web, pasos 2 y 3)",
+    "que": "Las revisiones entran como renglones de la cuenta, con flecha: −(x² − 6x + 9) ↓ 9 = 3², luego 9 = 3² ↓ 2(x)(3) = 6x, y 2(x)(3) = 6x ↓ −(x − 3)², así que −(x − 3)² parece salir de 2(x)(3) = 6x; además «Revisar los extremos» solo muestra el 9, no el x².",
+    "debe": "Que la cuenta siga sola, como en S2 y S5 de esta misma lección: −(x² − 6x + 9) → −[x² − 2(x)(3) + 3²] → −(x − 3)².",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-54·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, párrafo después de «El factor común primero»)",
+    "que": "«Si el primer término suma, el último también suma. Por eso x² − 2x + 1 sí lo es» da como suficiente una condición que solo es necesaria (también hace falta que 2x sea el doble producto). Además son tres oraciones, con la factorización dentro del renglón, en una sección que trata del coeficiente y no de los signos.",
+    "debe": "Una frase con solo la condición necesaria, por ejemplo «Los dos extremos tienen que ir sumando: x² − 2x − 1 no es cuadrado perfecto.», mejor en S1; o quitarla (N3).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-54·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 y web-01 (título de la lección)",
+    "que": "«Trinomio cuadrado perfecto, y su raíz» lleva coma antes de «y» en una coordinación simple.",
+    "debe": "«Trinomio cuadrado perfecto y su raíz».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-54·03"
+   }
+  ],
+  "ALG-55": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, pasos 1 y 2)",
+    "que": "El paso 1 «Sacar el factor común» solo muestra 5x² − 20x − 105, sin sacar el 5, y el paso 2 arranca en «x² − 4x − 21», que ya no vale lo mismo: el renglón 5(x² − 4x − 21) no sale en ningún lado de la web, y la slide sí lo trae (D17, D18).",
+    "debe": "El paso 1 con 5x² − 20x − 105 y su resultado 5(x² − 4x − 21), como D17, y el paso 2 arrancando de 5(x² − 4x − 21), no de x² − 4x − 21.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-55·01"
+   }
+  ],
+  "ALG-59": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (Ejemplo paso a paso, comentario del paso 5 «Comprobar»)",
+    "que": "«Si es (x² + y²)(x + y), con x = 2, y = 1 las dos deben dar 15.»: «Si es» no dice qué es, y falta la coma antes de «las dos».",
+    "debe": "«Si la forma simple es (x² + y²)(x + y), con x = 2, y = 1, las dos deben dar 15.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-59·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "AP-01",
+    "que": "«Simplificar una fracción algebraica y saber dónde se indefine van casi siempre juntas en el examen.»: el sujeto son dos infinitivos, así que la concordancia es en masculino.",
+    "debe": "Simplificar una fracción algebraica y saber dónde se indefine casi siempre van juntos en el examen.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-59·02"
+   }
+  ],
+  "ALG-60": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 1) y D29 (1.1)",
+    "que": "«Suman −1 y multiplican −6.»: «multiplican −6» dice que multiplican al −6, no que su producto es −6.",
+    "debe": "«Suman −1 y, multiplicados, dan −6.», como lo dice Coli en EG-04.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-60·01"
+   }
+  ],
+  "ALG-61": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (Ejemplo paso a paso, frase de entrada); igual en D40 (nota del paso 0) y Coli EG-02",
+    "que": "«Cuando los denominadores son binomios distintos, el común es su producto.» es falso en general: en la misma lección (S2, «Si un denominador se factoriza») x − 1 y x² − 1 son binomios distintos y el común es x² − 1, no su producto.",
+    "debe": "«Cuando los denominadores son binomios sin factores en común, el común es su producto.» (igual en D40 y en EG-02).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-61·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D50 (Ejemplo, paso 10 «Operar arriba y abajo»)",
+    "que": "En 4/(4 − 1) = 4/3 solo se opera abajo (4 − 1 = 3); arriba el 4 no cambia, así que el título no dice lo que pasa.",
+    "debe": "«Restar abajo».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-61·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S4, frase bajo el Resultado) y Coli S4-11",
+    "que": "«Se cancela lo que se repite, aunque esté en fracciones distintas.» no cuadra con el procedimiento de S4, que primero junta todo en una fracción («se multiplica») y luego cancela; Coli remata «estaba abajo en una fracción y arriba en la otra, y aun así se canceló».",
+    "debe": "O S4 cancela antes de multiplicar (como S3 y S5), o la frase dice lo que se hizo: «Con todo en una fracción, se cancela lo que se repite.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-61·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-08",
+    "que": "«se juntan los términos parecidos»: el nombre de libro es «términos semejantes».",
+    "debe": "«[fast] Luego se juntan los términos semejantes: cuatro equis menos dos equis es dos equis, y siete menos ocho es menos uno.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-61·04"
+   }
+  ],
+  "ALG-63": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo paso a paso, pasos 3 → 4)",
+    "que": "Falta el renglón x = ±4: la tarjeta «Sacar la raíz» muestra x² = 16 y la siguiente ya es «Comprobar» con (4 + 2)(4 − 2); el ±4 no aparece en ningún lado de la web, aunque la slide lo tiene (D30) y Coli lo dice (EG-06).",
+    "debe": "Una tarjeta con x = ±4 entre «Sacar la raíz» y «Comprobar», como en D30.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-63·01"
+   }
+  ],
+  "ALG-66": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo, paso 5 «Comprobar») y D41",
+    "que": "La comprobación calcula −(−14)/(2(2)) = 7/2 «porque el vértice debe quedar en su mitad»: es la misma fórmula −b/a partida entre 2 (no atrapa un error de la suma), no sustituye el resultado, su primer renglón no dice qué se comprueba, y el «vértice» no aparece en ninguna otra parte de la lección; en la slide (D41) ni siquiera trae el «Si…». Coli además lee «menos be entre dos a» (EG-10), que no está escrito, y dice el «Si la suma es siete…» hasta el final (EG-16).",
+    "debe": "Una comprobación que no repita la cuenta, por ejemplo con la fórmula general: x = (14 ± √156)/4, y al sumar las dos soluciones el ± se cancela y queda 28/4 = 7; con su «Si…» primero, en la web y en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-66·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo, paso 1 «Leer los coeficientes»)",
+    "que": "El comentario dice «La suma solo usa a, b.», con coma donde va «y»; Coli lo dice bien: «La suma solo usa a y be» (EG-14).",
+    "debe": "«La suma solo usa a y b.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-66·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 a D17 (S1 y S2)",
+    "que": "La slide nunca dice la regla de cada sección: en S1 calcula P(2) sin decir que el residuo de dividir entre x − 2 es lo que vale el polinomio en 2, y en S2 calcula P(3) sin decir que si vale 0 la división es exacta; la web lo trae y Coli lo dice (S1-03, S2-03).",
+    "debe": "La regla de la web en la slide de cada sección, antes del cálculo.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-66·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 a D9 (S1) contra web-01 y web-02",
+    "que": "Falta en la slide el segundo ejemplo de S1, «El polinomio x² + 2x vale 8 en a» (a² + 2a = 8 → (a + 4)(a − 2) = 0 → a = −4 o 2), que la web trae y Coli narra en S1-15 a S1-23.",
+    "debe": "Sus láminas después de D9, con los mismos renglones de la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-66·04"
+   }
+  ]
+ }
+}

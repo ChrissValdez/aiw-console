@@ -1,0 +1,491 @@
+{
+ "grupo": "g13",
+ "lecciones": {
+  "ARI-22": [
+   {
+    "pieza": "guion",
+    "donde": "S2-07",
+    "que": "«Por eso los tres años ganan trescientos cincuenta» se oye como si los tres años juntos ganaran $350, cuando el total es $1,050. Además, es la tercera vez que se repite la idea de S2-03 y S2-06.",
+    "debe": "«Cada año sale del mismo capital: el interés no crece. [pause] Por eso cada año gana trescientos cincuenta.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-22·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (Convertir plazos, último párrafo) y S4-07",
+    "que": "«Con tasa mensual, el plazo va en meses: un año son 12. Si el año es de 365 días, los días se dividen entre 365.» La frase de los 365 días queda dentro del caso de tasa mensual, como si con tasa mensual los días se dividieran entre 365, y eso da años, no meses.",
+    "debe": "Separarla del caso mensual y decir que es para la tasa anual («Con tasa anual y año de 365 días, los días se dividen entre 365»), como la nota aparte de la slide D8.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-22·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D14 a D16 (paso 4 «Multiplicar por el plazo» → «Comprobar» → «Resultado»); igual en web-06",
+    "que": "Después de «I = 2,400(0.25)» nunca aparece el renglón «I = 600»: la tarjeta siguiente es «Comprobar», que ya usa el 600, y el 600 no se ve calculado hasta «Resultado».",
+    "debe": "Que la tarjeta que sigue a «Multiplicar por el plazo» muestre «I = 600» (con el título «Comprobar») antes de la cadena de la comprobación.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-22·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-14",
+    "que": "«seiscientos entre veinte mil por cero punto doce» se oye como (600 ÷ 20,000)(0.12), no como 600 entre el producto. Además, un solo paso lee los tres renglones de la comprobación.",
+    "debe": "«Para comprobar, se despeja el plazo con el interés que salió: seiscientos entre el producto de veinte mil por cero punto doce.», y un paso por renglón para «= 600/2,400» y «= 0.25».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-22·04"
+   }
+  ],
+  "ARI-24": [
+   {
+    "pieza": "web",
+    "donde": "web-04/web-05 (pasos 2 a 7), igual D9 a D15",
+    "que": "El monto de A nunca aparece como resultado: después de «20,000 + 7,200» el ejemplo salta a la fórmula de B y el 27,200 sale de la nada en «27,200 − 26,620»; tampoco aparece «= 580» después de la resta, y el 580 sale por primera vez dentro de «Comprobar».",
+    "debe": "Cerrar cada cuenta con su resultado, como ARI-23 («M = 14,000», «= 641»): «M = 27,200» después de sumar el capital y «= 580» después de restar los montos.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-24·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D15 («Resultado»)",
+    "que": "El resultado solo dice «$580»: no dice cuál oferta da más, así que no contesta «¿Cuál de las dos da más, y cuánto más?» (la web pone «Gana A…» y ARI-23 lleva su nota verde en esta tarjeta).",
+    "debe": "Agregar la nota verde «La oferta A da $580 más.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-24·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6",
+    "que": "La slide trae un «Error común: promediar las tasas» («Al 5 % de $15,000 serían $750, no $780…») que no está en la web ni en el guion, sin «Incorrecto» y «Correcto»; por meterlo, la tabla de la cartera queda apretada y con otra sangría que sus hermanas D3 a D5.",
+    "debe": "Quitarlo para que la slide diga lo mismo que la web (o, si Chris lo quiere, ponerlo también en la web con su paso de Coli y en formato Incorrecto/Correcto) y devolverle a la tabla el aire de D3 a D5.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-24·03"
+   }
+  ],
+  "ALG-06": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (Ejemplo paso a paso, paso 3 «Juntar los semejantes»)",
+    "que": "El paso 3 arranca de «6x − 2x + 24 + 2» (partido en dos renglones aunque cabe en uno), que no es el renglón con que termina el paso 2 («6x + 24 − 2x + 2»): el cambio de orden no tiene renglón propio, y a diferencia de los pasos 1 y 2 no trae el renglón de llegada «= 4x + 26».",
+    "debe": "Del «6x + 24 − 2x + 2» del paso 2 sale «= 6x − 2x + 24 + 2» (ordenar, con su renglón o paso, como D22 de la slide) y luego «= 4x + 26».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-06·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (sección 2, figura del triángulo)",
+    "que": "En el triángulo de la web el ángulo marcado 2x se ve casi igual al marcado x (unos 62° contra 49°), no el doble; en la slide (D10) sí está dibujado al doble.",
+    "debe": "Dibujar los ángulos como en D10 (x ≈ 30°, 2x ≈ 60°), para que la figura cuadre con sus marcas.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-06·02"
+   }
+  ],
+  "ALG-20": [
+   {
+    "pieza": "slide",
+    "donde": "D35 y D36 (ejemplo, «Comprobar» y el resumen de la parte 4); igual en web-04, paso 6",
+    "que": "La cadena «20 − 6 = 14 = 3(4) + 2 ✓» va al revés: después de 14 vuelve a una cuenta sin hacer y mezcla autos con motos; las motos (3(4) + 2 = 12 + 2) nunca se calculan aunque Coli dice «tres por cuatro, que da doce» (EG-17); el resumen de la parte en D36 dice «14 = 14», que no está en la tarjeta, y en la slide falta la nota «Si…» que la web sí trae.",
+    "debe": "Dos cadenas bajo «Si a = 20, deben quedar tantos autos como motos.»: autos «20 − 6», «= 14»; motos «3(4) + 2», «= 12 + 2», «= 14»; y de ahí el resumen «14 = 14».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-20·01"
+   }
+  ],
+  "ALG-21": [
+   {
+    "pieza": "slide",
+    "donde": "D26 «Usar k al cuadrado» (igual en web-04, paso 3)",
+    "que": "Aparece «12(100²)» justo después de «4(3) = 12 m²», pero ese 12 son los 12 cm² del plano y ningún renglón los calcula: «(4 cm)(3 cm)» del planteamiento nunca pasa a 12 cm², así que se lee como si los 12 m² se multiplicaran por 100².",
+    "debe": "Antes de «12(100²)», un renglón (o tarjeta) con el área del plano, 4(3) = 12 cm², para que el 12 salga de una cuenta y se vea que son cm² del plano.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-21·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4–D9 (k, k² y k³) y D18–D20 (Escalas de mapas)",
+    "que": "Los cálculos paralelos de la sección se encadenan como un solo problema: el paso 0 ya es una cuenta («Calcular el lado», «Pasar a la realidad») y el único «Resultado» es el último cálculo (216 cm³ en D9, 6 cm en D20), como si 6 cm y 36 cm² (o 2,000 m) llevaran a él.",
+    "debe": "Que cada cálculo cierre con su propio resultado (6 cm, 36 cm², 216 cm³; 2 km y 6 cm), o quitar la tarjeta «Resultado» única de estos pasos a paso de sección.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-21·02"
+   }
+  ],
+  "ALG-22": [
+   {
+    "pieza": "web",
+    "donde": "web-03 («SE COMPRUEBA CON T = 6»), web-03 («SE COMPRUEBA CON X = 12»), web-05 («MULTIPLICAR POR 12T», «JUNTAR LAS T»)",
+    "que": "Las mayúsculas del rótulo convierten las variables t y x en «T» y «X», que en matemáticas son otras letras.",
+    "debe": "Que la variable conserve su minúscula dentro del rótulo («SE COMPRUEBA CON t = 6», «MULTIPLICAR POR 12t»).",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-22·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (portada); igual en AP-02",
+    "que": "Promete «y al final se invierte», pero ninguna sección invierte la tasa: S3, S4 y el ejemplo quitan denominadores multiplicando por 12t o 12x, y S2 sale sumando mitades.",
+    "debe": "Quitar «y al final se invierte» de la portada y de AP-02, o mostrar la inversión (1/t = 1/6 → t = 6) en alguna sección.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-22·02"
+   }
+  ],
+  "ALG-23": [
+   {
+    "pieza": "slide",
+    "donde": "D52",
+    "que": "La tarjeta «Calcular» parte de «2/5 + 3/5 = 1» (el final de la comprobación) y llega a «4 + 4 = 8», que no sale de ese renglón; el tiempo total 4 + t nunca se plantea en pantalla y el título no dice qué se calcula.",
+    "debe": "Un paso propio con título que lo nombre (p. ej. «Sumar las dos etapas») que parta de «4 + t» → «4 + 4» → «8», con t = 4 ya obtenido, y el Resultado solo «8».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-23·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-18",
+    "que": "Coli dice «Sola, diez horas;» de una máquina que nunca trabaja acompañada.",
+    "debe": "«Al principio, diez horas;» (con el dato de la web corregido igual).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-23·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-12, EG-24",
+    "que": "Coli lee la simplificación como «seis doceavos entre seis, y tres sextos entre tres» y «cuatro décimos entre dos, y doce veinteavos entre cuatro», que es dividir la fracción entera (daría un doceavo, un sexto, un quinto…), no lo que está en pantalla, (6÷6)/(12÷6); y «se divide tanto el numerador como el denominador» no dice entre cuánto (S1-07 sí lo dice bien).",
+    "debe": "S2-12: «Para simplificar, cada fracción se divide arriba y abajo: [fast] seis entre seis, sobre doce entre seis, y tres entre tres, sobre seis entre tres.»; EG-24 igual: «cuatro entre dos, sobre diez entre dos, y doce entre cuatro, sobre veinte entre cuatro».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-23·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-06",
+    "que": "Coli dice «equis por uno es tres por cuatro», pero el renglón en pantalla es «x = 3(4)» (no hay «x(1)» en ningún lado).",
+    "debe": "«Al multiplicar en cruz, equis es igual a tres por cuatro.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-23·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (cierre de «Uno empieza solo») y D21",
+    "que": "La pregunta es «¿Cuántas horas trabajan juntos?» y la frase final responde «Terminan 3 horas después de que llega Beto.», que no lo contesta directo.",
+    "debe": "«Trabajan juntos 3 horas.» en la web y en la nota verde de D21.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-23·05"
+   }
+  ],
+  "ALG-24": [
+   {
+    "pieza": "slide",
+    "donde": "D4 a D7 (S1, paso a paso)",
+    "que": "Las tres cuentas sueltas de D3 se vuelven una cadena de pasos: «Calcular la velocidad» pone 180 ÷ 3 = 60 con flecha debajo de 60(3) = 180, como si saliera de ella; «Calcular el tiempo» sigue igual, y el «Resultado» es un «3» suelto que no contesta nada. Además repite lo que D3 ya resolvió.",
+    "debe": "Los tres casos (distancia, velocidad y tiempo) van como cuentas aparte, como en D3 y en la web, sin cadena ni «Resultado»; o, si se quiere paso a paso, cada caso en su tarjeta con su resultado y su unidad.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-24·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D15 a D17 (S3, paso a paso)",
+    "que": "El paso 0, «Calcular la distancia», ya muestra hecho 30 + 0 + 18 = 48. «Calcular el tiempo» pone 2 + 0.5 + 1.5 = 4 con flecha debajo de la suma de distancias, como si saliera de ella, y el «Resultado» es un «4» suelto y sin unidad, cuando la sección no pregunta nada y su cierre da dos totales (48 km y 4 h).",
+    "debe": "Las dos sumas como cuentas aparte («Distancia total» y «Tiempo total»), cada una con su unidad, como dice la web; sin un «Resultado» de un solo número.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-24·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, comprobación) y web-03 (ejemplo, paso 2)",
+    "que": "Las mayúsculas del rótulo cambian la incógnita t por una T: «SE COMPRUEBA CON T = 3» y «JUNTAR LAS T».",
+    "debe": "La t va en minúscula y como fórmula dentro del rótulo («Se comprueba con t = 3», «Juntar las t»), aunque el resto vaya en mayúsculas.",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-24·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S4, La diferencia); igual en la slide D18",
+    "que": "La sección pregunta «¿Cuánto antes llega Beto?» y termina en «3 − 2 = 1», sin unidad ni una frase que conteste. «Beto llega una hora antes» solo lo dice Coli (S4-06).",
+    "debe": "Debajo de las tarjetas, la frase «Beto llega 1 hora antes.», en la web y en D18.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-24·04"
+   }
+  ],
+  "ALG-25": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (figura, paso 2); igual en web-01 (S1, paso 2)",
+    "que": "En la figura de «En 1 hora…», la barra arena del auto que avanza 80 km mide lo mismo que la azul de 70 km (unos 135 px de 580 en D3; 113 de 484 en la web), y el hueco «faltan 150» queda más largo que la mitad; en el paso 3 las barras de 140 y 160 sí van a escala.",
+    "debe": "La barra de 80 km un poco más larga que la de 70 (80/300 del camino) y «faltan 150» exactamente a la mitad.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-25·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 y web-06 (Ejemplo paso a paso, pasos 3 y 4)",
+    "que": "El renglón «v = 12» no aparece nunca: el paso 3 muestra «4v/4 = 48/4» y el 12 solo sale en el comentario «48 entre 4 es 12.»; luego el paso 4 usa «2(18)» sin que la velocidad 18 (12 + 6) se calcule en ningún renglón, aunque la pregunta pide la velocidad de cada uno y Coli dice «doce más seis da dieciocho» (EG-11).",
+    "debe": "Después de «4v/4 = 48/4», el renglón «v = 12»; y la otra velocidad calculada en su renglón, «v + 6 = 12 + 6», «= 18», antes de comprobar (como la slide D39 tiene v = 12).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-25·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-05",
+    "que": "«y el otro, que va seis más rápido, dos por ve más seis» se oye como 2v + 6, no como 2(v + 6), que es lo que está en pantalla.",
+    "debe": "«y el otro, que va seis más rápido, recorre dos por ve más seis, entre paréntesis.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-25·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 y web-04 (S4, En metros y En segundos); igual en D28",
+    "que": "La sección nunca dice qué es t (en «En segundos» es el tiempo de Ana y Beto corre t + 5) y termina en «t = 20» y «t = 15» sin frase que conteste «¿Cuándo lo alcanza Ana?» con su unidad; Coli sí dice «te es veinte segundos» y «quince segundos». Las demás secciones cierran con su frase («Se encuentran en 2 horas.», «Cruza el puente en 30 segundos.»).",
+    "debe": "Un renglón que diga qué es t y, al final de cada columna, la frase «Ana lo alcanza a los 20 s.» / «… a los 15 s.».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-25·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, enunciado); igual en D10 y en Coli S2-03",
+    "que": "«Un auto sale a las 8 a 60 km/h, y otro sale de la otra a las 9 a 90 km/h.»: «de la otra» no tiene antes «de una», y «a las 8 a 60» se lee trabado.",
+    "debe": "«Un auto sale de una a las 8, a 60 km/h, y otro sale de la otra a las 9, a 90 km/h.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-25·05"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D34 (enunciado del ejemplo)",
+    "que": "«Dos ciclistas salen a la vez de pueblos a 60 km» queda sin sentido: falta «dos»; la web y Coli (EG-03) dicen «de dos pueblos a 60 km».",
+    "debe": "«Dos ciclistas salen a la vez de dos pueblos a 60 km, uno hacia el otro…», como la web.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-25·06"
+   }
+  ],
+  "ALG-26": [
+   {
+    "pieza": "slide",
+    "donde": "D8 (paso a paso de S1, «Dividir 240 entre 5») · web-01 (S1, tarjeta 3)",
+    "que": "El 240 sale de la nada: ningún renglón calcula la distancia total (120 + 120); en el paso a paso D5–D9 se suman los tiempos pero no las distancias, y la tarjeta «Dividir 240 entre 5» usa un número que no está en ninguna cuenta anterior (en la web solo va en el texto «Todo el viaje: 240 km»).",
+    "debe": "Un renglón «120 + 120 = 240» (con su paso «Sumar las distancias» en la slide) antes de dividir 240 entre 5.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-26·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D25 (ejemplo, Planteamiento) · web-03 (ejemplo, paso 0)",
+    "que": "El 4 de «180/v = 4» no sale de ninguna cuenta: el tiempo de Ana (180/60 = 3) y el de Beto (3 + 1 = 4) solo los dice Coli en EG-04; en la slide no hay nada en pantalla y en la web van como comentario del paso 0 («Ana: 3 horas. Beto: 4.»), no como renglones.",
+    "debe": "Los renglones con la fórmula t = d/v: «t = 180/60», «= 3» (Ana) y «3 + 1 = 4» (Beto), antes de plantear 180/v = 4, en web y slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-26·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D23 (Resultado de S3) · web-03 (S3, cierre)",
+    "que": "La pregunta es «¿cuánto tarda?» y la lección nunca responde con unidades: la tarjeta «Resultado» muestra solo «2.5», sin frase verde, y la web cierra con «3 entre 1.2 da 2.5» sin decir horas.",
+    "debe": "Resultado «2.5» con su frase verde «Tarda 2.5 horas.» (E9), igual en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-26·03"
+   }
+  ],
+  "ALG-31": [
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, paso 3; igual en D4)",
+    "que": "El paso 3 explica los $15 con «5($3) = $15» («De ahí salen los $15»), usando las 5 monedas de $5 que apenas se calculan en el paso 4 con 15 ÷ 3 = 5: el razonamiento es circular.",
+    "debe": "El paso 3 debe decir que los $15 que faltan salen de los $3 extra de cada moneda de $5, sin usar el 5 (la marca de la tira, «$3 por cada moneda de $5»), y el 5 aparece solo al dividir en el paso 4.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-31·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-06",
+    "que": "Coli dice «cinco veces tres pesos son quince» antes de saber que hay cinco monedas de cinco pesos (eso sale en S1-07): da por hecho el resultado.",
+    "debe": "Cada moneda de cinco pesos pone tres pesos más que una de dos pesos: cinco menos dos es tres. [pause] Los quince pesos que faltan salen de esos tres pesos extra.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-31·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, pasos 2 a 5; igual en D3-D4)",
+    "que": "Se escribe «2x + 5y = 55» pero x y y no se vuelven a usar: falta la otra ecuación x + y = 20 y el resultado no dice x = 15, y = 5, aunque la lección presenta estos problemas como de sistema.",
+    "debe": "O se plantea el sistema completo (x + y = 20 y 2x + 5y = 55) y el resultado se da con sus letras, o se quita la ecuación suelta y las letras.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-31·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, enunciado) y web-03 (S3, enunciado)",
+    "que": "Los enunciados de la web no hacen la pregunta: «…Dentro de 10 años tendrá el doble. Con h la hija y m la madre:» y «…suman 100 ruedas. Con a los autos y m las motos:», mientras la slide (D5, D15) sí pregunta «¿Qué edad tiene cada una?» y «¿Cuántos hay de cada uno?».",
+    "debe": "Agregar la pregunta en la web antes de nombrar las letras, igual que en S1 y en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-31·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (también D5 y D15)",
+    "que": "La slide nunca dice qué es cada letra: en D3 aparece «2x + 5y = 55» sin decir que x son las de $2 y y las de $5 (la web sí: «Con x las de $2 y y las de $5»); igual con h y m en D5-D6 y con a y m en D15-D16.",
+    "debe": "Poner en la lámina del problema el mismo renglón de la web que nombra las letras.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-31·05"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (paso 4 «DESPEJAR A»); D28 («Restar a a ambos lados»)",
+    "que": "La letra a escrita como texto se lee como preposición: en la web el título en mayúsculas queda «DESPEJAR A» y en la slide «Restar a a ambos lados».",
+    "debe": "La letra en letra de fórmula y sin pasar a mayúscula («Despejar \\(a\\)», «Restar \\(a\\) en los dos lados»), como «Restar 2h en los dos lados».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-31·06"
+   }
+  ],
+  "ALG-37": [
+   {
+    "pieza": "slide",
+    "donde": "D9 (paso 2 «Despejar x»)",
+    "que": "La tarjeta muestra x + 0 = 6 → x = 6, pero D8 terminó en x + 2(0) = 6: el renglón x + 0 = 6 (EG-06, «dos por cero es cero») nunca sale como resultado, la columna de la izquierda salta de x + 2(0) = 6 a x = 6, y quitar el «+ 0» es simplificar, no despejar.",
+    "debe": "Dos tarjetas, como la web y la rama de y (D10–D12): x + 2(0) = 6 → x + 0 = 6 («Multiplicar por cero») y x + 0 = 6 → x = 6 («Simplificar la ecuación»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-37·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D15 (paso 1 «Simplificar la desigualdad»)",
+    "que": "La tarjeta muestra 0 + 0 ≤ 6 → 0 ≤ 6, pero D14 terminó en 0 + 2(0) ≤ 6: el renglón 0 + 0 ≤ 6 de la web (y de EG-12) se salta y la columna de la izquierda pasa de 0 + 2(0) ≤ 6 a 0 ≤ 6.",
+    "debe": "Una tarjeta 0 + 2(0) ≤ 6 → 0 + 0 ≤ 6 y otra 0 + 0 ≤ 6 → 0 ≤ 6, con los renglones de la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-37·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D18 (paso 4 «Comprobar»)",
+    "que": "La tarjeta pasa de 18/2 = 9 (en gris, como cuenta de antes) a 0 + 2(3) = 0 + 6, que no sale de ahí; además solo comprueba el corte (0, 3): falta el (6, 0) que la web sí comprueba (6 + 2(0), = 6 + 0, = 6), y no lleva el «Si…».",
+    "debe": "Los renglones de la web: el corte (6, 0) y el (0, 3), cada uno en su cadena, con el «Si…» de C11, sin la cuenta del área como «antes».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-37·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (paso 5 «Comprobar»); igual en EG-18",
+    "que": "«Si el área es 9, los dos cortes deben cumplir la recta»: que (6, 0) y (0, 3) cumplan x + 2y = 6 no depende del área ni la comprueba; el paso revisa los cortes, no el resultado 9.",
+    "debe": "Que la comprobación salga del 9 (p. ej. «Si el área es 9, el rectángulo de 6 por 3 mide el doble», con 2(9) = 18 y 6(3) = 18), o, si se revisan los cortes, decirlo sin el área: «Si los cortes son (6, 0) y (0, 3), los dos cumplen x + 2y = 6.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-37·04"
+   }
+  ]
+ }
+}

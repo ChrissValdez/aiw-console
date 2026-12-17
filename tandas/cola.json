@@ -6596,6 +6596,701 @@
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
         "LECCIONES": "ARI-01 ARI-16 ALG-12 ALG-65 ALG-72 GEO-11 GEO-45 EST-13 EST-26 FUN-08"
       }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g01",
+      "rama": "tanda/arreglo-resto-17dic/g01",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ARI-02, ARI-03, ARI-04, ARI-07, ARI-08, ARI-09, ARI-10, ARI-11, ARI-12, ARI-13, ARI-14, ARI-15",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g01",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g02",
+      "rama": "tanda/arreglo-resto-17dic/g02",
+      "relacion": "cadena",
+      "depende_de": [
+        "g01"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ARI-17, ARI-18, ARI-19, ARI-20, ARI-21, ARI-25, ARI-27, ARI-29, ALG-01, ALG-02, ALG-04, ALG-05",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g02",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g03",
+      "rama": "tanda/arreglo-resto-17dic/g03",
+      "relacion": "cadena",
+      "depende_de": [
+        "g02"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ALG-08, ALG-09, ALG-10, ALG-11, ALG-13, ALG-14, ALG-15, ALG-16, ALG-17, ALG-18, ALG-19, ALG-27",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g03",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g04",
+      "rama": "tanda/arreglo-resto-17dic/g04",
+      "relacion": "cadena",
+      "depende_de": [
+        "g03"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ALG-28, ALG-29, ALG-30, ALG-32, ALG-33, ALG-34, ALG-35, ALG-36, ALG-38, ALG-39, ALG-40, ALG-41",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g04",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g05",
+      "rama": "tanda/arreglo-resto-17dic/g05",
+      "relacion": "cadena",
+      "depende_de": [
+        "g04"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ALG-43, ALG-45, ALG-47, ALG-52, ALG-53, ALG-54, ALG-55, ALG-59, ALG-60, ALG-61, ALG-63, ALG-66",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g05",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g06",
+      "rama": "tanda/arreglo-resto-17dic/g06",
+      "relacion": "cadena",
+      "depende_de": [
+        "g05"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de ALG-67, ALG-68, ALG-71, GEO-01, GEO-02, GEO-03, GEO-04, GEO-05, GEO-06, GEO-07, GEO-08, GEO-10",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g06",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g07",
+      "rama": "tanda/arreglo-resto-17dic/g07",
+      "relacion": "cadena",
+      "depende_de": [
+        "g06"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de GEO-12, GEO-13, GEO-14, GEO-16, GEO-17, GEO-18, GEO-19, GEO-20, GEO-24, GEO-25, GEO-26, GEO-27",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g07",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g08",
+      "rama": "tanda/arreglo-resto-17dic/g08",
+      "relacion": "cadena",
+      "depende_de": [
+        "g07"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de GEO-28, GEO-31, GEO-32, GEO-33, GEO-37, GEO-38, GEO-41, GEO-42, GEO-43, GEO-46, EST-05, EST-19",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g08",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g09",
+      "rama": "tanda/arreglo-resto-17dic/g09",
+      "relacion": "cadena",
+      "depende_de": [
+        "g08"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de EST-20, EST-24, EST-25, EST-27, EST-31, EST-32, EST-33, EST-34, EST-36, EST-37, FUN-01, FUN-02",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g09",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g10",
+      "rama": "tanda/arreglo-resto-17dic/g10",
+      "relacion": "cadena",
+      "depende_de": [
+        "g09"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de FUN-04, FUN-05, FUN-06, FUN-07, FUN-09, FUN-11, FUN-12, FUN-13, FUN-15, FUN-16, FUN-17, FUN-18",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g10",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g11",
+      "rama": "tanda/arreglo-resto-17dic/g11",
+      "relacion": "cadena",
+      "depende_de": [
+        "g10"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de EST-06, EST-14, EST-01, EST-02, EST-03, EST-08, EST-09, EST-12, EST-15, EST-16, FUN-20, FUN-21",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g11",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g12",
+      "rama": "tanda/arreglo-resto-17dic/g12",
+      "relacion": "cadena",
+      "depende_de": [
+        "g11"
+      ],
+      "titulo": "Lecciones mate (esencials): errores de contenido y ortografía de FUN-26, FUN-27, FUN-28, FUN-31",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g12",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g13",
+      "rama": "tanda/arreglo-resto-17dic/g13",
+      "relacion": "cadena",
+      "depende_de": [
+        "g12"
+      ],
+      "titulo": "Lecciones mate (complementarias): errores de contenido y ortografía de ARI-22, ARI-24, ALG-06, ALG-20, ALG-21, ALG-22, ALG-23, ALG-24, ALG-25, ALG-26, ALG-31, ALG-37",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g13",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g14",
+      "rama": "tanda/arreglo-resto-17dic/g14",
+      "relacion": "cadena",
+      "depende_de": [
+        "g13"
+      ],
+      "titulo": "Lecciones mate (complementarias): errores de contenido y ortografía de ALG-42, ALG-48, ALG-49, ALG-56, ALG-58, ALG-62, ALG-69, ALG-70, ALG-73, GEO-15, GEO-22, GEO-23",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g14",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g15",
+      "rama": "tanda/arreglo-resto-17dic/g15",
+      "relacion": "cadena",
+      "depende_de": [
+        "g14"
+      ],
+      "titulo": "Lecciones mate (complementarias): errores de contenido y ortografía de GEO-29, GEO-30, GEO-34, GEO-35, GEO-39, GEO-40, GEO-44, EST-21, EST-22, EST-23, EST-28, EST-29",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g15",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g16",
+      "rama": "tanda/arreglo-resto-17dic/g16",
+      "relacion": "cadena",
+      "depende_de": [
+        "g15"
+      ],
+      "titulo": "Lecciones mate (complementarias): errores de contenido y ortografía de EST-30, EST-35, EST-38, FUN-03, FUN-10, FUN-14, FUN-19, EST-04, EST-10, EST-17, FUN-22, FUN-23",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g16",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "arreglo-resto-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "opus",
+      "esfuerzo": "high",
+      "id": "g17",
+      "rama": "tanda/arreglo-resto-17dic/g17",
+      "relacion": "cadena",
+      "depende_de": [
+        "g16"
+      ],
+      "titulo": "Lecciones mate (complementarias): errores de contenido y ortografía de FUN-24, FUN-25, FUN-29, FUN-30, FUN-33",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/arreglo-resto-17dic.md",
+      "tope_usd": 15,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git checkout *)",
+        "PowerShell(git checkout *)",
+        "Bash(git -C *)",
+        "Bash(git push -u origin tanda/*)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/arreglo-resto-17dic",
+        "cantu-revisiones",
+        "../aiw-console/tandas/anexos",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TRABAJO": "{{MC}}/_tandas/registro/arreglo-resto-17dic/g17",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
     }
   ]
 }

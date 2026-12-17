@@ -1,0 +1,293 @@
+[
+ {
+  "grupo": "g01",
+  "ruta": "esencial",
+  "lecciones": [
+   "ARI-02",
+   "ARI-03",
+   "ARI-04",
+   "ARI-07",
+   "ARI-08",
+   "ARI-09",
+   "ARI-10",
+   "ARI-11",
+   "ARI-12",
+   "ARI-13",
+   "ARI-14",
+   "ARI-15"
+  ]
+ },
+ {
+  "grupo": "g02",
+  "ruta": "esencial",
+  "lecciones": [
+   "ARI-17",
+   "ARI-18",
+   "ARI-19",
+   "ARI-20",
+   "ARI-21",
+   "ARI-25",
+   "ARI-27",
+   "ARI-29",
+   "ALG-01",
+   "ALG-02",
+   "ALG-04",
+   "ALG-05"
+  ]
+ },
+ {
+  "grupo": "g03",
+  "ruta": "esencial",
+  "lecciones": [
+   "ALG-08",
+   "ALG-09",
+   "ALG-10",
+   "ALG-11",
+   "ALG-13",
+   "ALG-14",
+   "ALG-15",
+   "ALG-16",
+   "ALG-17",
+   "ALG-18",
+   "ALG-19",
+   "ALG-27"
+  ]
+ },
+ {
+  "grupo": "g04",
+  "ruta": "esencial",
+  "lecciones": [
+   "ALG-28",
+   "ALG-29",
+   "ALG-30",
+   "ALG-32",
+   "ALG-33",
+   "ALG-34",
+   "ALG-35",
+   "ALG-36",
+   "ALG-38",
+   "ALG-39",
+   "ALG-40",
+   "ALG-41"
+  ]
+ },
+ {
+  "grupo": "g05",
+  "ruta": "esencial",
+  "lecciones": [
+   "ALG-43",
+   "ALG-45",
+   "ALG-47",
+   "ALG-52",
+   "ALG-53",
+   "ALG-54",
+   "ALG-55",
+   "ALG-59",
+   "ALG-60",
+   "ALG-61",
+   "ALG-63",
+   "ALG-66"
+  ]
+ },
+ {
+  "grupo": "g06",
+  "ruta": "esencial",
+  "lecciones": [
+   "ALG-67",
+   "ALG-68",
+   "ALG-71",
+   "GEO-01",
+   "GEO-02",
+   "GEO-03",
+   "GEO-04",
+   "GEO-05",
+   "GEO-06",
+   "GEO-07",
+   "GEO-08",
+   "GEO-10"
+  ]
+ },
+ {
+  "grupo": "g07",
+  "ruta": "esencial",
+  "lecciones": [
+   "GEO-12",
+   "GEO-13",
+   "GEO-14",
+   "GEO-16",
+   "GEO-17",
+   "GEO-18",
+   "GEO-19",
+   "GEO-20",
+   "GEO-24",
+   "GEO-25",
+   "GEO-26",
+   "GEO-27"
+  ]
+ },
+ {
+  "grupo": "g08",
+  "ruta": "esencial",
+  "lecciones": [
+   "GEO-28",
+   "GEO-31",
+   "GEO-32",
+   "GEO-33",
+   "GEO-37",
+   "GEO-38",
+   "GEO-41",
+   "GEO-42",
+   "GEO-43",
+   "GEO-46",
+   "EST-05",
+   "EST-19"
+  ]
+ },
+ {
+  "grupo": "g09",
+  "ruta": "esencial",
+  "lecciones": [
+   "EST-20",
+   "EST-24",
+   "EST-25",
+   "EST-27",
+   "EST-31",
+   "EST-32",
+   "EST-33",
+   "EST-34",
+   "EST-36",
+   "EST-37",
+   "FUN-01",
+   "FUN-02"
+  ]
+ },
+ {
+  "grupo": "g10",
+  "ruta": "esencial",
+  "lecciones": [
+   "FUN-04",
+   "FUN-05",
+   "FUN-06",
+   "FUN-07",
+   "FUN-09",
+   "FUN-11",
+   "FUN-12",
+   "FUN-13",
+   "FUN-15",
+   "FUN-16",
+   "FUN-17",
+   "FUN-18"
+  ]
+ },
+ {
+  "grupo": "g11",
+  "ruta": "esencial",
+  "lecciones": [
+   "EST-06",
+   "EST-14",
+   "EST-01",
+   "EST-02",
+   "EST-03",
+   "EST-08",
+   "EST-09",
+   "EST-12",
+   "EST-15",
+   "EST-16",
+   "FUN-20",
+   "FUN-21"
+  ]
+ },
+ {
+  "grupo": "g12",
+  "ruta": "esencial",
+  "lecciones": [
+   "FUN-26",
+   "FUN-27",
+   "FUN-28",
+   "FUN-31"
+  ]
+ },
+ {
+  "grupo": "g13",
+  "ruta": "complementaria",
+  "lecciones": [
+   "ARI-22",
+   "ARI-24",
+   "ALG-06",
+   "ALG-20",
+   "ALG-21",
+   "ALG-22",
+   "ALG-23",
+   "ALG-24",
+   "ALG-25",
+   "ALG-26",
+   "ALG-31",
+   "ALG-37"
+  ]
+ },
+ {
+  "grupo": "g14",
+  "ruta": "complementaria",
+  "lecciones": [
+   "ALG-42",
+   "ALG-48",
+   "ALG-49",
+   "ALG-56",
+   "ALG-58",
+   "ALG-62",
+   "ALG-69",
+   "ALG-70",
+   "ALG-73",
+   "GEO-15",
+   "GEO-22",
+   "GEO-23"
+  ]
+ },
+ {
+  "grupo": "g15",
+  "ruta": "complementaria",
+  "lecciones": [
+   "GEO-29",
+   "GEO-30",
+   "GEO-34",
+   "GEO-35",
+   "GEO-39",
+   "GEO-40",
+   "GEO-44",
+   "EST-21",
+   "EST-22",
+   "EST-23",
+   "EST-28",
+   "EST-29"
+  ]
+ },
+ {
+  "grupo": "g16",
+  "ruta": "complementaria",
+  "lecciones": [
+   "EST-30",
+   "EST-35",
+   "EST-38",
+   "FUN-03",
+   "FUN-10",
+   "FUN-14",
+   "FUN-19",
+   "EST-04",
+   "EST-10",
+   "EST-17",
+   "FUN-22",
+   "FUN-23"
+  ]
+ },
+ {
+  "grupo": "g17",
+  "ruta": "complementaria",
+  "lecciones": [
+   "FUN-24",
+   "FUN-25",
+   "FUN-29",
+   "FUN-30",
+   "FUN-33"
+  ]
+ }
+]

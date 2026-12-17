@@ -1,0 +1,546 @@
+{
+ "grupo": "g01",
+ "lecciones": {
+  "ARI-02": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, segunda línea «Cada operación tiene un neutro…»); igual en S3-03",
+    "que": "Dice «cada número, un inverso: su pareja que, al operar con él, da el neutro», pero el 0 no tiene recíproco, como la misma lección dice en S4 («el 0 no tiene recíproco»).",
+    "debe": "Salvar el 0: «Cada operación tiene un neutro, y casi todo número, un inverso (el 0 no tiene recíproco)…», y Coli igual en S3-03.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-02·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D9 (subtítulo)",
+    "que": "«Con los racionales, solo dividir entre 0 se sale.»: dividir entre 0 no da un número fuera de los racionales, no está definido; la web dice «las cuatro operaciones dan otro racional (sin dividir entre 0)» y trae además «Con los enteros, solo dividir puede salirse», que la slide no dice.",
+    "debe": "«…Restar o dividir, no siempre. Con los enteros, solo dividir puede salirse; con los racionales, ninguna (sin dividir entre 0).»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-02·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (tarjeta «Con una resta»)",
+    "que": "La slide resta con 5(4 − 3) = 5(4) − 5(3) = 20 − 15 = 5, pero la web (web-02) y Coli (S2-11 a S2-14) usan 8(10 − 3) = 8(10) − 8(3) = 80 − 24 = 56 (E10).",
+    "debe": "La tarjeta lleva el mismo ejemplo de la web: 8(10 − 3), = 8(10) − 8(3), = 80 − 24, = 56.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-02·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-08 (ejemplo, paso 5 «Comprobar», comentario)",
+    "que": "«Si da 600, cada producto por separado debe sumar 600.»: dice que cada producto suma 600, cuando son los dos productos juntos (282 + 318) los que dan 600.",
+    "debe": "«Si da 600, los dos productos juntos suman 600.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-02·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, Propiedad conmutativa)",
+    "que": "Debajo de 8 + 3 = 3 + 8 y 4(7) = 7(4) va un tercer renglón «28 = 28» en negrita que parece salir de los dos; la suma no lleva su «11 = 11» y la slide (D3) no trae ese renglón.",
+    "debe": "Que los dos ejemplos cierren igual (8 + 3 = 3 + 8 con 11 = 11; 4(7) = 7(4) con 28 = 28) o quitar el «28 = 28», como en D3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-02·05"
+   }
+  ],
+  "ARI-03": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (Signos distintos)",
+    "que": "La regla dice «Signos distintos se restan y el resultado lleva el signo del número mayor.»: le falta «sin contar signos», y así no sirve para su propio ejemplo, porque en −11 + 4 el número mayor es 4 y el resultado es −7.",
+    "debe": "«Signos distintos se restan y el resultado lleva el signo del número mayor, sin contar signos.», como en la web y como lo dice Coli (S1-06).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-03·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-08 a EG-10",
+    "que": "Coli dice «Si se sumaran, daría menos veinticinco, pero lo correcto es menos once»: el −25 no está en ninguna pantalla (ni en el paso «Resolver la subida» de la web ni en D9), y lo dice después de EG-33, que ya dio −11 (K12).",
+    "debe": "Quitar EG-09 y EG-10 y pasar «Los signos son distintos: los números se restan» antes de EG-33; o, si se quiere el error, ponerlo en pantalla como error común (Incorrecto/Correcto) en la web y en la slide (N2).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-03·02"
+   }
+  ],
+  "ARI-04": [
+   {
+    "pieza": "guion",
+    "donde": "S1-11",
+    "que": "Coli dice «Míralo en el dibujo, de izquierda a derecha», pero en «Mismo nivel» no hay ningún dibujo, ni en la web (web-02) ni en la slide (D5); además «Míralo» es muletilla.",
+    "debe": "Quitar el paso, o que señale la cuenta de la izquierda: «En doce entre tres por dos, se va de izquierda a derecha.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-04·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (Mismo nivel)",
+    "que": "La slide trae un «Error común: multiplicar antes de dividir … 12 ÷ 3 × 2 da 8, no 2» que no está en la web (web-02 trae en su lugar el párrafo «En 12 ÷ 3 × 2 …») y que Coli nunca dice; además va con la cuenta metida en la frase, sin «Incorrecto» y «Correcto».",
+    "debe": "La web y la slide con lo mismo (E10): o el error común en las dos, en formato «Incorrecto / Correcto» y con su paso de Coli, o en ninguna.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-04·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-08 a S3-11",
+    "que": "Coli explica que (−3)² da 9 y −3² da −9, pero en la web eso va dentro del desplegable cerrado «Un negativo con exponente» (web-03) y en la slide no aparece en ninguna lámina (D7).",
+    "debe": "Que lo que dice Coli esté a la vista (K12): sacar esa cuenta a su tarjeta en la web y en la slide, o quitar esos cuatro pasos.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-04·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 «E antes que M» (y web-01, Distinto nivel)",
+    "que": "El ejemplo de «E antes que M» es 2(3²): el 3² va dentro de un paréntesis, así que lo que manda resolverlo primero es la P, no la E, y no muestra lo que dice el título.",
+    "debe": "Un ejemplo sin paréntesis alrededor de la potencia, por ejemplo 2 × 3² = 2 × 9 = 18 (aquí el signo es el tema, C21).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-04·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (subtítulo)",
+    "que": "Palabra repetida: «se usan paréntesis ( ) adentro, después corchetes [ ] y después llaves { }».",
+    "debe": "«…después corchetes [ ] y luego llaves { }», como la web.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-04·05"
+   }
+  ],
+  "ARI-07": [
+   {
+    "pieza": "slide",
+    "donde": "D8 (tarjeta «Recorrer el punto», frase de abajo)",
+    "que": "«Por 10 es recorrer el punto un lugar a la derecha.» queda cortada: le falta la operación (la web dice «multiplicar por 10 es recorrer el punto…»).",
+    "debe": "«Multiplicar por 10 es recorrer el punto un lugar a la derecha.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ARI-07·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D7 (paso 5, «Poner el punto»)",
+    "que": "«15.5 tiene 1 y 22 ninguno: en total, 1.» va sin la coma del verbo que se omite y se lee «22 ninguno» de corrido; Coli (S1-11) sí la pone: «y el veintidós, ninguno».",
+    "debe": "«15.5 tiene 1 y 22, ninguno: en total, 1.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-07·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D12 y D13 (pasos «La primera vuelta» y «La segunda vuelta»)",
+    "que": "El rótulo «Cabe» repite el verbo de su renglón («Cabe   15 cabe 1 vez en 24», «Cabe   15 cabe 6 veces en 90») y es el único que no va en infinitivo junto a «Multiplicar», «Restar» y «Bajar».",
+    "debe": "Un rótulo en infinitivo que no se repita, por ejemplo «Dividir   15 cabe 1 vez en 24».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-07·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-07 y S4-08",
+    "que": "«…es cuarenta y ocho punto seis entre tres:» sigue con «que da dieciséis punto dos, con el punto arriba de su punto.»: los dos puntos antes de «que» cortan la frase y «el punto arriba de su punto» no dice de qué punto.",
+    "debe": "«[fast] Cuatro punto ochenta y seis entre cero punto tres se vuelve cuarenta y ocho punto seis entre tres,» · «que da dieciséis punto dos, con el punto del cociente arriba del punto del cuarenta y ocho punto seis.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-07·04"
+   }
+  ],
+  "ARI-08": [
+   {
+    "pieza": "guion",
+    "donde": "S2-07 a S2-10 (contra D4 y web-02, sección «La operación inversa»)",
+    "que": "Coli narra un ejemplo de dos pasos («sesenta y dos menos seis da cincuenta y seis», «entre cuatro da catorce», la comprobación) que no está en la slide D4 (solo trae los diagramas de $185/$640 y $360) ni en la parte visible de la web (a lo mejor va dentro del «Para saber más» cerrado); además Coli nunca dice qué le pasó al número (por 4 y más 6) y suelta «Primero se quita el seis» sin enunciado.",
+    "debe": "Que el ejemplo de dos pasos esté en pantalla, en la web y en la slide, con su enunciado («Un número se multiplica por 4 y se le suma 6: da 62») y sus renglones; o, si se queda en «Para saber más», quitar S2-07 a S2-10 del guion.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-08·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (sección «Convertir unidades», párrafo antes de los ejemplos)",
+    "que": "Dice «Para convertir se usa la regla de 3»: el nombre del método va en palabras.",
+    "debe": "«Para convertir se usa la regla de tres: …»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-08·02"
+   }
+  ],
+  "ARI-09": [
+   {
+    "pieza": "guion",
+    "donde": "AP-01 y AP-02",
+    "que": "Coli dice dos veces seguidas la misma frase: «Tres situaciones se repiten mucho en los problemas verbales.» y enseguida «Tres situaciones se repiten en los problemas verbales, cada una con su forma de plantearse…».",
+    "debe": "AP-02: «Cada una tiene su forma de plantearse: el residuo de una división, el reparto proporcional y los cortes. [pause] Si las reconoces a tiempo, el problema se vuelve mucho más fácil.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ARI-09·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-11",
+    "que": "«Nos piden los cortes» es falso: el problema pregunta «¿Cuánto tiempo se tarda?»; los cortes son solo lo que hay que contar para sacarlo.",
+    "debe": "«Nos piden el tiempo, y para eso hay que contar los cortes: [pause] en el dibujo, entre tramo y tramo va uno.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-09·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-05",
+    "que": "«basta multiplicar por las partes de diferencia» queda cortada: no dice qué se multiplica (lo que vale una parte).",
+    "debe": "«El mayor tiene seis partes y el menor cuatro: [pause] basta multiplicar lo que vale una parte por las partes de diferencia.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-09·03"
+   }
+  ],
+  "ARI-10": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (La cantidad por unidad)",
+    "que": "La lámina dice «Una cantidad por unidad dice cuánto corresponde a cada unidad: 40 L por minuto.» y trae la barra de 15 cuadros (600 L, 15 min), mientras la web S1 (web-01) y Coli (S1-03) dicen «80 km por hora, $25 por kilo» y la web no tiene barra; además las tres preguntas van sin el «Una bomba saca…» que Coli lee (S1-07, S1-08, S1-09) y que sí está en la web (E10).",
+    "debe": "La web y la slide con la misma frase de ejemplos y la misma figura (la barra en las dos o en ninguna), y cada pregunta con su enunciado «Una bomba saca…».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-10·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (tarjeta del problema del ejemplo guiado)",
+    "que": "La tarjeta del problema trae la barra «590 playeras · 40 por día | 70 por día · 6 días | ¿cuántos días?», que la tarjeta del problema de la web (web-02/web-03) no tiene: la web y la slide no muestran lo mismo (E10).",
+    "debe": "La misma figura en la tarjeta del problema de la web y de la slide (o en ninguna de las dos).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-10·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-09",
+    "que": "«Nos piden cuánto queda cada minuto» no es lo que pregunta el problema, que es «¿En cuántos minutos se llena?»; lo que queda cada minuto es solo el primer paso para sacarlo.",
+    "debe": "Nos piden en cuántos minutos se llena: [pause] cada minuto entran cincuenta litros y salen veinte. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-10·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-07 y S2-08",
+    "que": "«Cincuenta más treinta son ochenta litros por minuto» usa un treinta que Coli nunca presenta (S2-07 solo dice «hay dos llaves que llenan») y que suena al treinta que quedaba cada minuto en el tanque con fuga; además nada de esto está en la slide D4, y en la web va dentro de la nota cerrada «Si las dos llenan, se suma».",
+    "debe": "S2-07: «Si las dos llenan, se suma. [pause] Así pasa si en vez de la fuga hay otra llave que mete treinta litros por minuto.», con esos datos a la vista en la web y en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-10·04"
+   }
+  ],
+  "ARI-11": [
+   {
+    "pieza": "web",
+    "donde": "web-09 (ejemplo, paso 2 «Contar los divisores»); igual en la slide D20 a D24",
+    "que": "El primer renglón es «(2³)(3²) → (3 + 1)(2 + 1)» y abajo «= 4(3)», «= 12» con el «=» colgado bajo (2³)(3²): la cadena se lee (2³)(3²) = 4(3) = 12, o sea 72 = 12.",
+    "debe": "La cadena parte de «(3 + 1)(2 + 1)» sola en su renglón (el paso de (2³)(3²) a los exponentes más 1 va aparte, sin flecha dentro de la cadena), y de ahí «= 4(3)», «= 12».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-11·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D24 (Resultado del ejemplo)",
+    "que": "El Resultado solo dice «k = 2»: falta la frase verde que sí trae la web («72 es (2³)(3²) y tiene 12 divisores»), así que la slide no contesta dos de las tres preguntas del problema.",
+    "debe": "Debajo de «k = 2», la frase verde «72 es (2³)(3²) y tiene 12 divisores», igual que la web (E9, E10).",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-11·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-08 (sección 8 «Varios residuos a la vez»); guion S8-12 y S8-15",
+    "que": "Cierra con «El primero mayor que 100 es 107», pero la condición «mayor que 100» no aparece antes: la frase solo dice «Si deja residuo 2 entre 3, entre 5 y entre 7…», y sin esa condición el menor número es 2.",
+    "debe": "Que la frase de arriba haga la pregunta completa: «¿Cuál es el primer número mayor que 100 que deja residuo 2 entre 3, entre 5 y entre 7?» (y Coli igual en S8-12).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-11·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07 (sección 8, primer bloque); guion S8-04 y S8-05",
+    "que": "Para explicar que «le falta 1» es un residuo de 4 usa «29 = 5(5) + 4» y «29 + 1 = 5(6)», que es justo la respuesta que todavía no se ha buscado; dos párrafos después la búsqueda «descubre» el 29.",
+    "debe": "Usar otro número que no sea la respuesta, por ejemplo «9 = 5(1) + 4» y «9 + 1 = 5(2)».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-11·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (sección 5, «Los divisores se emparejan»); guion S5-18",
+    "que": "«cada pareja multiplica al número» dice que la pareja multiplica al 18; lo que pasa es que el producto de cada pareja da el número (calco de «multiplies to»).",
+    "debe": "«Los divisores se emparejan: cada pareja, multiplicada, da el número.» (Coli igual en S5-18).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-11·05"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (sección 6, completar el cubo del 12)",
+    "que": "El primer renglón «12 = [2(2)(□)][3(□)(□)]» es una igualdad que no se cumple: con las casillas vacías el lado derecho no vale 12.",
+    "debe": "«12 = 2(2)(3)» como igualdad, y los huecos [2(2)(□)][3(□)(□)] en su renglón sin el «12 =» delante.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-11·06"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D16, tarjeta «Los factores 5 de 25!», segundo renglón",
+    "que": "La línea de abajo empieza con minúscula: «el 25, que es 5(5), da un 5 más»; en la web dice «El 25, …».",
+    "debe": "«El 25, que es 5(5), da un 5 más».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-11·07"
+   }
+  ],
+  "ARI-12": [
+   {
+    "pieza": "slide",
+    "donde": "D4 (¿Cómo se calculan el MCD y el MCM?)",
+    "que": "D4 saca el MCD y el MCM de 48 y 180 con exponentes («los primos comunes, cada uno con su menor exponente»: (2⁴)(3) y (2²)(3²)(5)), pero la web S1 y Coli (S1-05 a S1-13) lo hacen con la escalera de primos comunes y «el MCM es el MCD por los números que quedaron abajo»: la escalera no sale en ninguna lámina y los exponentes no salen en la web (D1 dice «desde la factorización prima»; AP-02, «dividiendo entre primos»).",
+    "debe": "D4 con la misma escalera de la web (48 y 180 entre 2, 2 y 3; 2(2)(3) = 12; MCM = 12(4)(15) = 48(15) = 720), y el subtítulo de D1 diciendo lo mismo que Coli.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-12·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-13",
+    "que": "Coli dice «Se multiplican los primos de la izquierda», pero en la escalera los primos 2, 2 y 3 van a la derecha de la raya (EG-08 y el paso 3 de la web dicen «de la derecha»).",
+    "debe": "Se multiplican los primos de la derecha: [pause] dos por dos por tres da doce. [pause] El máximo común divisor es doce.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-12·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (recuadro de error común)",
+    "que": "«Error común: dar el MCD como respuesta. Falta un paso más: cada bolsa lleva 12 ÷ 6 = 2 manzanas» contradice la tarjeta de arriba, que da el MCD como respuesta correcta («como máximo, MCD(12, 18) = 6 bolsas»); la web no trae ese error común sino el párrafo «En las bolsas, el 6 es el número de bolsas…», que es el que lee Coli (S2-12).",
+    "debe": "Quitar el error común de D5 y poner la frase de la web: «En las bolsas, el 6 es el número de bolsas. Lo que lleva cada una sale de repartir: 12 entre 6 es 2.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-12·03"
+   }
+  ],
+  "ARI-13": [
+   {
+    "pieza": "slide",
+    "donde": "D12–D13 (Avanzar los días que sobran → Comprobar los días)",
+    "que": "En la slide «martes» no aparece hasta el Resultado: D12 no trae «Sábado, domingo, lunes y martes.» como la web, y D13 muestra 7(24) − 3 = 168 − 3 = 165 ✓ sin decir qué comprueba ni de qué resultado sale, así que se comprueba una respuesta que todavía no se dio.",
+    "debe": "D12 con la nota de los días de la web y D13 con «Si es martes, 165 días deben ser 24 semanas menos 3 días.», para que la comprobación salga del resultado (C11, B1).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-13·01"
+   }
+  ],
+  "ARI-14": [
+   {
+    "pieza": "slide",
+    "donde": "D17 (paso 5, «Buscar los dígitos»); igual en web-05 (paso 6)",
+    "que": "«Suman 11 y difieren 5: 83.» salta de «a − b = 5» al 83 sin ninguna cuenta: el dato «a + b = 11» nunca se escribe, faltan los renglones que sacan a = 8 y b = 3, y Coli (EG-12) los saca de memoria («el ocho y el tres»).",
+    "debe": "Escribir «a + b = 11» junto a «a − b = 5» y resolver en renglones (sumar: 2a = 16; a = 8; b = 11 − 8 = 3; el número, 10(8) + 3 = 83), partiendo el ejemplo si pasa de 6 pasos (C28).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-14·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S4, renglón después de la tabla); falta en D9 y D10",
+    "que": "«Sirven 1 y 3 monedas de $5.» no contesta «¿Cómo pagas $23 con x monedas de $2 y y de $5?»: no dice cuántas de $2 van en cada caso (9 y 4), y la slide no trae ningún renglón con la respuesta.",
+    "debe": "«Se paga con 9 monedas de $2 y 1 de $5, o con 4 de $2 y 3 de $5.», en la web y en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-14·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, tabla «Siempre par o siempre impar», renglón «Un par más un impar»)",
+    "que": "«2n es par y 3 es impar» lleva 2n en letra de texto, no de fórmula, a diferencia de las demás n de la lección y de la slide D6.",
+    "debe": "2n como fórmula, igual que en D6.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ARI-14·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S4, frase de entrada); igual en D9",
+    "que": "«con x monedas de $2 y y de $5» se lee «y y»: la conjunción pegada a la letra y parece una palabra repetida.",
+    "debe": "«¿Cómo pagas $23 con x monedas de $2 más y monedas de $5?», o nombrar primero las de $5.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-14·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, frase de entrada); igual en Coli EG-02",
+    "que": "«Con la regla del 9 hallas un número a partir de su invertido» no describe el problema: el invertido no se conoce; se sabe cuánto baja el número al invertirlo.",
+    "debe": "«Con la regla del 9 hallas un número sabiendo cuánto cambia al invertirlo.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-14·05"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-10",
+    "que": "«Sirven uno y tres monedas de cinco pesos.»: «uno» no concuerda con «monedas», y tampoco dice cuántas de dos pesos van.",
+    "debe": "«Sirven una y tres monedas de cinco: con una van nueve de dos, y con tres, cuatro de dos.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ARI-14·06"
+   }
+  ],
+  "ARI-15": [
+   {
+    "pieza": "slide",
+    "donde": "D10 (Decimal periódico a fracción)",
+    "que": "La lámina plantea «Pasa a fracción 0.13̄» y la siguiente (D11) ya es el ejemplo guiado: ninguna lámina resuelve 0.13̄ = 2/15, que en la web es un paso a paso de 7 pasos (sección 7) y Coli lo narra (S7-04 a S7-12); además D10 queda casi vacía y sin la frase de entrada de la sección.",
+    "debe": "Después de D10, las tarjetas del paso a paso de la sección 7 (0.1333…, 1.333…, 13.333…, la resta, 12/90, la simplificación y 2/15), y D10 con su frase de entrada (S2).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-15·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (sección 7, frase de entrada)",
+    "que": "«Un decimal que no termina también es una fracción.» es falso: π o √2 no terminan y no son fracciones; solo el que se repite lo es. Además la línea siguiente repite la idea con otro «también» («Un decimal periódico también se pasa a fracción, como 0.13̄:»).",
+    "debe": "«Un decimal que repite sus dígitos sin fin también es una fracción.» y la segunda línea sin repetir la idea, por ejemplo «Para pasarlo, se le quita la cola que se repite, como en 0.13̄:».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-15·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S7-02",
+    "que": "Coli dice «Un decimal que no termina también es una fracción», que es falso (π no termina y no es fracción; solo el periódico lo es).",
+    "debe": "Un decimal que repite sus dígitos sin fin también es una fracción. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-15·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (portada)",
+    "que": "El subtítulo «Equivalentes, mínima expresión, números mixtos, comparar y fracción y decimal.» se lee mal: mezcla un verbo con sustantivos y encadena dos «y».",
+    "debe": "Por ejemplo: «Equivalentes, mínima expresión, números mixtos, comparación y paso a decimal.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-15·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-03",
+    "que": "«Según llegue o no a un entero, se llama propia o impropia» empareja al revés (la que llega a un entero es la impropia) y no está en pantalla.",
+    "debe": "Quitar la frase, o: «Si no llega a un entero, es propia; si llega, es impropia.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-15·05"
+   }
+  ]
+ }
+}

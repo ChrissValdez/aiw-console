@@ -1,0 +1,392 @@
+{
+ "grupo": "g03",
+ "lecciones": {
+  "ALG-08": [
+   {
+    "pieza": "slide",
+    "donde": "D37 (ejemplo guiado, «Sumar 4 en los dos lados»)",
+    "que": "Tras D36 (11 = 5x − 4) la numeración vuelve a 0, el historial se vacía y arranca en 15 = 5x, y la tarjeta «Sumar 4 en los dos lados» muestra solo «15 = 5x», que ya es el resultado de sumar 4: el paso 11 = 5x − 4 → 15 = 5x nunca se ve.",
+    "debe": "La tarjeta «Sumar 4 en los dos lados» muestra 11 = 5x − 4 → 15 = 5x con el historial completo; si el ejemplo se parte, en partes con nombre y numeración 1.1, 2.1 (C28), sin reiniciar en 0.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-08·01"
+   }
+  ],
+  "ALG-09": [
+   {
+    "pieza": "slide",
+    "donde": "D14 (S3, paso 0, nota)",
+    "que": "La nota dice «La solución no puede ser excluida», que se lee como «no se puede descartar», lo contrario de lo que quiere decir; la web y Coli (S3-03) dicen «no puede ser un valor excluido».",
+    "debe": "«La solución no puede ser un valor excluido.», y en la tarjeta del problema, no en el paso 0 (ver E3).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-09·01"
+   }
+  ],
+  "ALG-10": [
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (comprobaciones de La letra abajo y La letra dos veces)",
+    "que": "El rótulo en mayúsculas convierte las letras de la fórmula: «SE COMPRUEBA CON D = 120 Y T = 2» y «SE COMPRUEBA CON P = 1,000, R = 0.05 Y T = 2», cuando las letras son d, t, p y r (y en esta lección P es el perímetro, distinto de p).",
+    "debe": "Las letras conservan su forma: «Se comprueba con d = 120 y t = 2», «Se comprueba con p = 1,000, r = 0.05 y t = 2».",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-10·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, pasos 2 y 3)",
+    "que": "Falta el renglón «A/p − 1 = rt»: el paso 2 («Restar 1 a ambos lados») muestra A/p = 1 + rt y el paso 3 ya empieza en «A/p − p/p = rt», dos movimientos sin renglón de en medio; la slide sí lo trae (D35, D36).",
+    "debe": "Después de A/p = 1 + rt, el renglón A/p − 1 = rt, y luego el cambio del 1 por p/p.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-10·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 5 «Sustituir con números»)",
+    "que": "En una sola tarjeta se calcula todo el monto (4 renglones) y el renglón «(1,100 − 1,000)/(1,000(2)) = 0.05» salta directo al 0.05, que el paso 6 vuelve a calcular («1,100 − 1,000 = 100», «1,000(2) = 2,000», «100/2,000 = 0.05»); el título además no dice que se calcula el monto.",
+    "debe": "Un paso para calcular el monto, otro para sustituir en r = (A − p)/(pt) con la letra a la izquierda, y las cuentas una sola vez, en orden, hasta r = 0.05.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-10·03"
+   }
+  ],
+  "ALG-11": [
+   {
+    "pieza": "slide",
+    "donde": "D27 (ejemplo guiado, paso 4 «Sustituir x por 7»)",
+    "que": "La tarjeta pone como cuenta de antes la comprobación «2(7) + 10 = 24» y la flecha lleva a «3(7) − 1 = 20»: ese renglón no sale del anterior, «3x − 1» nunca aparece y falta «= 21 − 1», que la web sí trae y Coli dice («tres por siete es veintiuno», EG-12).",
+    "debe": "La tarjeta «Sustituir x por 7» parte de «3x − 1» y lleva a «3(7) − 1»; después «= 21 − 1» y «= 20» en sus tarjetas, con los mismos renglones de la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-11·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D17 → D18 (S3, pasos 4 y 5)",
+    "que": "La cadena se rompe: D17 («Pedir el coeficiente en 0») termina en «0x = 4» y D18 arranca en «k − 2 = 0», que ninguna tarjeta escribió; además falta el renglón «0 = 4 | falso: no hay solución» de la web, que Coli dice en S3-09. El título «Pedir el coeficiente en 0» también se lee raro.",
+    "debe": "Después de «0x = 4», una tarjeta con «0 = 4» (falso) y otra que plantee «k − 2 = 0» (p. ej. «Igualar el coeficiente a 0») antes de «Sumar 2 en los dos lados».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-11·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S3, subtítulo de la comprobación)",
+    "que": "«SE COMPRUEBA CON K = 2»: las mayúsculas del subtítulo cambian la letra k por K, que es otra letra.",
+    "debe": "La k en minúscula (como fórmula que no se pasa a mayúsculas): «Se comprueba con k = 2».",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-11·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo guiado, comentario del paso 4)",
+    "que": "«Con el 7, no 14.» se lee cortada.",
+    "debe": "«Con el 7, no con el 14.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-11·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-04 y S3-11",
+    "que": "«se suma tres de los dos lados» y «Se suma dos de los dos lados»: con «sumar» la preposición es «a» o «en» (el mismo guion dice «se suma tres a los dos lados» en S1-09).",
+    "debe": "S1-04: «…por eso se suma tres a los dos lados.»; S3-11: «Se suma dos a los dos lados, y ka vale dos.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-11·05"
+   }
+  ],
+  "ALG-13": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S1, «Un cuarto del resto», primer renglón)",
+    "que": "El primer renglón ya escribe lo que quedaba como 2x/3 («x − x/3 − ¼(2x/3) = 60») antes del paso «se resta el tercio», que es donde sale 2x/3; Coli también lo adelanta en S1-13 («un cuarto de dos tercios de equis»).",
+    "debe": "Partir de «x − x/3 − ¼(x − x/3) = 60»; al restar el tercio queda «2x/3 − ¼(2x/3) = 60».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-13·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D11 (S2, paso 0 «Escribir la ecuación»)",
+    "que": "La nota rotulada «El problema» dice «Con 20 % menos queda el 80 %», que no es el problema, y en el paso a paso (D11 a D13) nunca aparece la pregunta (cuánto costaba antes) que contesta «Antes costaba 150».",
+    "debe": "El problema con su pregunta, «Con el 20 % menos cuesta 120. ¿Cuánto costaba antes?», y sin la nota «El problema».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-13·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, renglón «Con el 20 % menos cuesta 120» y su cuenta)",
+    "que": "En pantalla no se dice qué se pregunta (el precio de antes); solo lo dice Coli («se pide el de antes», S2-11), y «Antes costaba 150» contesta una pregunta que no está escrita.",
+    "debe": "«Con el 20 % menos cuesta 120. ¿Cuánto costaba antes?»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-13·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, tabla «El ácido de cada parte», renglón «El agua»); igual en la slide D14",
+    "que": "En una tabla del ácido de cada parte, el renglón del agua pone «x», que se lee como x litros de ácido; el ácido del agua es 0 (x son los litros de agua).",
+    "debe": "El ácido del agua como 0 (por ejemplo «0(x) = 0»), con la frase «x litros, sin ácido».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-13·04"
+   }
+  ],
+  "ALG-14": [
+   {
+    "pieza": "slide",
+    "donde": "D8–D9 (S2, paso a paso del caso −9: «Comprobar con x = −4» y «Calcular»)",
+    "que": "La comprobación cambia el lado derecho: de |2(−4) − 1| = 9 pasa a |−8 − 1| = |−9| (el 9 se vuelve |−9|) y luego a |−9| = 9, sin llegar a 9 = 9. La web (S2) trae |−8 − 1| = 9 → |−9| = 9 → 9 = 9. Además, el título «Calcular» es de una palabra y no dice qué se hace.",
+    "debe": "Los renglones de la web: |2(−4) − 1| = 9 → |−8 − 1| = 9 → |−9| = 9 → 9 = 9, con un título de 2 a 5 palabras que nombre la operación («Sacar el valor absoluto»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-14·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D10 (Resultado del paso a paso del caso −9)",
+    "que": "El Resultado dice «x = 5 o x = −4», pero este paso a paso solo resolvió 2x − 1 = −9 (su paso 0 dice «Este es el segundo caso»), así que el x = 5 no sale de ningún renglón anterior.",
+    "debe": "Si el paso a paso se queda, su Resultado es x = −4. Lo mejor es quitarlo (ver el hallazgo de S4).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-14·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D25–D26 (ejemplo, comprobación)",
+    "que": "Las dos comprobaciones van unidas con «o» («|4 + 3| = 7 o |−10 + 3| = 7»), como si bastara con que cumpliera una. Las dos tienen que cumplir, y la web las pone en dos renglones.",
+    "debe": "Un renglón para cada solución, como en la web, o las dos unidas con «y».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-14·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-14",
+    "que": "Coli dice «uno igual a menos cinco es falso, y no hay solución», pero la pantalla dice «falso: por aquí no hay solución». La ecuación sí tiene solución (x = 2).",
+    "debe": "«Se cancelan las equis: uno igual a menos cinco es falso, [pause] y por aquí no hay solución.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-14·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-12 (con EG-14 y EG-04)",
+    "que": "«Dentro está a siete del cero.» es una frase cortada (le falta «Lo de»). Además, tres pasos seguidos dicen lo mismo: a siete del cero, siete o menos siete, vale siete o menos siete.",
+    "debe": "Quitar EG-12, o dejarlo como «Lo de dentro está a siete del cero.» y no repetirlo en EG-14.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-14·05"
+   }
+  ],
+  "ALG-15": [
+   {
+    "pieza": "slide",
+    "donde": "D29 (Sustituir x = 17)",
+    "que": "La flecha lleva de (x + 3)/8 = 5/2 a (17 + 3)/8 = 20/8: parece que el lado derecho 5/2 se volvió 20/8. El «=» de abajo ya no es el de la proporción sino el de la suma 17 + 3, y sustituir y sumar van juntos en un renglón.",
+    "debe": "Sustituir solo en el lado izquierdo y hacer la cadena: (17 + 3)/8, debajo = 20/8; la comparación con 5/2 queda para «Comprobar».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-15·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S4, «SE COMPRUEBA CON X = 6») y web-04 (paso 4, «SUSTITUIR X = 17»)",
+    "que": "El rótulo en mayúsculas convierte la incógnita x en una X mayúscula, que es otra letra.",
+    "debe": "La variable conserva su minúscula (como fórmula) aunque el rótulo vaya en mayúsculas, o el título va sin la variable.",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-15·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (pasos 3 y 4)",
+    "que": "«Restar 3» muestra x + 3 = 20 y la tarjeta siguiente ya sustituye (17 + 3)/8: el renglón x = 17 no aparece en ningún paso (solo en el título «Sustituir x = 17» y en el Resultado).",
+    "debe": "El renglón x = 17 va después de x + 3 = 20, como en D28.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-15·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-07",
+    "que": "«el número que por sí mismo da treinta y seis» no dice nada: le falta «multiplicado».",
+    "debe": "«Luego se saca la raíz cuadrada, el número que multiplicado por sí mismo da treinta y seis: equis vale seis.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-15·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-14",
+    "que": "En el planteamiento anuncia el primer movimiento y da una razón falsa: «Primero, se multiplica en cruz, porque hay un binomio». Se multiplica en cruz porque falta un número, haya binomio o no (K1).",
+    "debe": "Quitar el paso; EG-04 ya dice «En cruz, el dos multiplica a todo el binomio, que va entre paréntesis,».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-15·05"
+   }
+  ],
+  "ALG-16": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S3, caso de la cuadrilla)",
+    "que": "«faltan 10 días de trabajo de los 12» se lee como «10 de los 12 días», cuando el 12 son los obreros.",
+    "debe": "«faltan 10 días de trabajo de los 12 obreros».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-16·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-18",
+    "que": "«Al despejar, ka es equis por ye»: de xy = k a k = xy no se despeja nada, solo se voltea la igualdad (copia de S4-05, donde sí se despeja).",
+    "debe": "«Dicho al revés, ka es equis por ye: el producto.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-16·02"
+   }
+  ],
+  "ALG-17": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, pasos 1 a 3)",
+    "que": "En la web ningún renglón del ejemplo muestra «8k = 32» ni «k = 4»: de «3k + 5k = 32» salta a «8k/8 = 32/8» y luego a «5k − 3k = 2k», y el 4 de «2(4) = 8» solo aparece en el comentario «Una parte son 4 estudiantes». La slide (D27–D28) sí trae 8k = 32 y k = 4, pero no el renglón 8k/8 = 32/8.",
+    "debe": "Los mismos renglones en web y slide, cada uno en su tarjeta antes de restar las partes: 3k + 5k = 32 → 8k = 32 → 8k/8 = 32/8 → k = 4.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-17·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, la barra; igual en D10 y D12–D14)",
+    "que": "La barra pone cuánto recibe cada hermano (20, 30, 40), aunque la sección dice que no hace falta repartir todo y Coli dice «sin calcular cuánto tiene cada uno» (S2-08); además el 20 del menor se confunde con la respuesta (20 canicas más).",
+    "debe": "Quitar 20, 30 y 40 de la barra y dejar solo «una parte: 10» y la llave de las 2 partes de diferencia.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-17·02"
+   }
+  ],
+  "ALG-18": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, «Los datos») y D29",
+    "que": "En la web «Los datos» dicen «Historia a ciencia: 3 : 4» y «Ciencia a arte: 6 : 5», sin letra, y los pasos usan h, c y r sin que la pantalla diga cuál es cuál (r para arte no se adivina); solo lo dice Coli en EG-04. La slide (D29) trae lo contrario: «h : c = 3 : 4» y «c : r = 6 : 5» sin nombre, más «Se busca: historia a arte, h : r», que la web no tiene.",
+    "debe": "Los mismos datos en web y slide, con nombre y letra: «Historia a ciencia: h : c = 3 : 4», «Ciencia a arte: c : r = 6 : 5» y «Se busca: historia a arte, h : r».",
+    "regla": "contenido, E2, E10",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-18·01"
+   }
+  ],
+  "ALG-19": [
+   {
+    "pieza": "slide",
+    "donde": "D19–D21 (S3, paso a paso y «Resultado»)",
+    "que": "El paso a paso encadena dos problemas que no tienen que ver: «Aplicar el tipo de cambio» (D20, 500 ÷ 20 = 25) no sale del paso 0 (8(5) = 40), y el «Resultado» (D21) es solo «25», sin unidad ni frase, así que los 40 gramos se pierden y no se sabe de qué es el 25.",
+    "debe": "Cada tasa con su propia respuesta («40 gramos», «25 dólares»), como en D18; si el paso a paso se quita (S4), este Resultado se va con él.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-19·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (portada); Coli igual en AP-02",
+    "que": "«…y se resuelven los engranajes»: los engranajes no se resuelven, se resuelven problemas de engranajes (D2 sí dice «Resolver problemas de engranajes»); Coli dice lo mismo en AP-02, «y se resuelven engranajes».",
+    "debe": "«…y se resuelven problemas de engranajes.», en la portada y en AP-02.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-19·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (rótulos «Se comprueba con…» de S2 y S4)",
+    "que": "Los rótulos en mayúsculas cambian la x por X: «SE COMPRUEBA CON X = 5» y «SE COMPRUEBA CON X = 15».",
+    "debe": "Que la letra se quede como en la cuenta («Se comprueba con x = 5»): sin mayúsculas en el rótulo o con la fórmula fuera del cambio a mayúsculas.",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-19·03"
+   }
+  ],
+  "ALG-27": [
+   {
+    "pieza": "slide",
+    "donde": "D15, D16 y «1. Hallar y» de D26 a D48",
+    "que": "La y de los títulos va en letra normal y se lee como conjunción: «Despejar y de la primera», «Sustituir y en la segunda», «Hallar y».",
+    "debe": "«Despejar la y de la primera», «Sustituir la y en la segunda», «Hallar la y» (o la y en letra de fórmula).",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-27·01"
+   }
+  ]
+ }
+}

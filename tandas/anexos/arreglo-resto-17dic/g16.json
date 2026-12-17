@@ -1,0 +1,414 @@
+{
+ "grupo": "g16",
+ "lecciones": {
+  "EST-30": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 4 «Comprobar»); igual en D13 y en Coli EG-14 y EG-15",
+    "que": "La comprobación suma «9 + 90 + 21 = 120», que solo vuelve a revisar los tramos del paso 1: el 252 no entra en ninguna cuenta, y el comentario «Si son 252 dígitos, los tramos deben cubrir las 120 páginas» no se sigue (de los 252 dígitos no sale nada sobre los tramos).",
+    "debe": "Comprobar desde el 252: quitar los dígitos de las páginas de uno y dos dígitos («252 − 9 − 180», «= 63»), repartir entre 3 («63/3 = 21» páginas de tres dígitos) y ver que «99 + 21 = 120 ✓», con el comentario «Si son 252 dígitos, las de tres dígitos deben llegar a la 120.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-30·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (S2, «Si la división no es exacta»)",
+    "que": "El bloque trae solo «50 ÷ 4 = 12.5» y ahí se corta: nunca dice que del 1 al 50 hay 12 múltiplos de 4 (la parte entera), que es lo que enseña; Coli sí lo dice en S2-11 («y hasta cincuenta hay doce múltiplos de cuatro»), sin que esté en pantalla.",
+    "debe": "Debajo de la división, el renglón con la parte entera: «Parte entera: 12 múltiplos de 4».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-30·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (enunciado)",
+    "que": "El enunciado termina en «¿Cuántos ninguna?», una pregunta sin verbo, y «9 las dos» también queda cortado; la web dice «9 hacen las dos cosas. ¿Cuántos no hacen ninguna?».",
+    "debe": "«De 35 alumnos, 20 leen, 18 hacen deporte y 9 hacen las dos. ¿Cuántos no hacen ninguna?»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-30·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (S4, «Resultado»)",
+    "que": "El «Resultado» trae dos recuadros verdes, «15 partidos» y «30 partidos», sin decir cuál es de una vuelta y cuál de ida y vuelta; Coli dice «o treinta de ida y vuelta» (S4-10), que no está en pantalla.",
+    "debe": "«15 partidos» y «30 partidos de ida y vuelta», como los separa D6 («Una vez», «Ida y vuelta»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-30·04"
+   }
+  ],
+  "EST-35": [
+   {
+    "pieza": "slide",
+    "donde": "D5 (enunciado de las alarmas)",
+    "que": "El enunciado dice «La alarma A falla con 0.1 y la B, con 0.3» sin decir que son independientes, y en el paso 2 se multiplica 0.9(0.7); la web y Coli (S3-03) sí dicen «Dos alarmas independientes».",
+    "debe": "El enunciado dice que son independientes: «Las alarmas A y B son independientes: la A falla con 0.1 y la B, con 0.3.», como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-35·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S2, «La segunda»)",
+    "que": "El renglón dice «P(segunda fresa) = 3/8», pero la probabilidad de que la segunda sea de fresa, sin saber cómo salió la primera, es 4/9; el 3/8 vale solo si la primera ya fue de fresa (Coli lo dice bien en S2-12: «fresa después de fresa, tres octavos»).",
+    "debe": "El renglón dice «P(fresa después de fresa) = 3/8» (o «P(segunda fresa | primera fresa) = 3/8»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-35·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02/web-03 (S2, «Las fórmulas» y «Se multiplica») y web-05 (ejemplo, «La fórmula»); también D4 («Se multiplica, P(A) P(B)») y D6",
+    "que": "En los dos problemas sin reemplazo se escribe «Regla del producto: P(A y B) = P(A) P(B)», que es la fórmula de eventos independientes, justo lo que la lección dice que esos no son; Coli además la lee distinto a la pantalla («la de A y luego B», S2-20 y EG-21).",
+    "debe": "Sin reemplazo, la fórmula lleva la segunda condicionada a la primera: «P(A y B) = P(A) P(B | A)» (o «P(A y luego B) = P(A) P(B después de A)»), y Coli lee eso mismo.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-35·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 5 «Comprobar»); igual en D12 y en Coli EG-11",
+    "que": "La comprobación suma «2/5 + 3/5 = 1», pero el 3/5 de «distinto color» no sale de ninguna cuenta (y se confunde con el 3/5 de la primera roja); si se saca como 1 − 2/5, la comprobación da vuelta en círculo y no comprueba nada.",
+    "debe": "Antes de sumar, se saca la de distinto color de los otros dos caminos del árbol, en cadena: «(3/5)(2/4) + (2/5)(3/4)», «= 6/20 + 6/20», «= 3/5»; y luego «2/5 + 3/5 = 1».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-35·04"
+   }
+  ],
+  "EST-38": [
+   {
+    "pieza": "slide",
+    "donde": "D4 (panel «El anillo entre la diana»)",
+    "que": "El renglón 2 «Anillo: 36π − 9π = 27π cm²» usa un 9π que no sale en ningún renglón: la lámina se salta «π(3)² = 9π cm²» (y «36π = 4(9π)», que es la idea de la sección), y Coli sí los narra (S2-07, S2-08).",
+    "debe": "Agregar antes del anillo el renglón «Círculo chico: π(3)² = 9π» y la comparación «36π = 4(9π)», como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-38·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-17",
+    "que": "Coli dice «Nos piden la probabilidad de caer en el centro», pero la pregunta es caer en el cuadrado pequeño, no en el centro.",
+    "debe": "Nos piden la probabilidad de caer en el cuadrado pequeño: [pause] el cuadrado chico entre todo el tablero.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-38·02"
+   }
+  ],
+  "FUN-03": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, «Evaluar en una expresión»)",
+    "que": "La sección nunca escribe la función f(x) = x² + 1: solo la describe en palabras («eleva al cuadrado lo que entra y suma 1») y la cadena arranca de ella; la slide D4 sí la trae en su recuadro «La función».",
+    "debe": "Escribir f(x) = x² + 1 antes de la cadena, como en D4 o como el modelo de la sección 3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-03·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S3, frase de entrada) · S3-02",
+    "que": "«Una pelota que sube y baja también es una función.»: la función no es la pelota sino su altura con el tiempo.",
+    "debe": "«La altura de una pelota que sube y baja también es una función.» (igual en S3-02).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-03·02"
+   }
+  ],
+  "FUN-10": [
+   {
+    "pieza": "slide",
+    "donde": "D14–D20 (ejemplo paso a paso)",
+    "que": "«Comprobar» sale como paso 7 en D14, justo después de n = −500/2(−50), antes de tener n = 5 y el precio; luego la numeración vuelve a 0 con «Multiplicar abajo» (D15) y la columna de la izquierda pierde los renglones de antes. En la web y en Coli (EG-18) se comprueba después de calcular los 125 pesos.",
+    "debe": "El orden de la web: n = −500/2(−50), n = −500/−100, n = 5, 100 + 5(5), 100 + 25, 125, y al final «Comprobar» y «Resultado», con una sola numeración (o partes con nombre, C28).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-10·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 5 «Comprobar»)",
+    "que": "Solo compara con una subida menos (120 pesos), así que no muestra que 125 sea el mayor (con 130 pesos también da 31,200); el 250 y el 260 aparecen sin ver de dónde salen (300 − 10(5) y 300 − 10(4)), y la nota «Si es 125 pesos, debe ganar más que con 120 pesos» no dice quién gana.",
+    "debe": "Comparar con las dos subidas vecinas, 120(260) y 130(240), y la nota «Si el precio es 125 pesos, se gana más que con 120 o con 130.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-10·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-07, S3-04, S3-06, S3-15",
+    "que": "Coli lee los paréntesis como si no estuvieran: «treinta por ocho menos cinco» se oye 30 × 8 − 5 = 235 y «diez por veinte menos diez» se oye 190, aunque la pantalla dice 30(8 − 5) y 10(20 − 10); igual «equis por veinte menos equis».",
+    "debe": "S2-07: «Para ocho gigas: doscientos más treinta por, entre paréntesis, ocho menos cinco.»; S3-15: «con diez en lugar de equis, diez por, entre paréntesis, veinte menos diez,»; y lo mismo en S3-04 y S3-06.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-10·03"
+   }
+  ],
+  "FUN-14": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (pasos 1 «Trazar la horizontal» y 2 «Contar los cortes»), igual en D8 y D9",
+    "que": "«Trazar la horizontal» solo muestra «y = 2» y «Contar los cortes» solo «2 cortes»: en ningún lado se dibuja la recta y = 2 sobre la parábola, así que los dos cortes que cuenta Coli (EG-06, EG-24, EG-07) no se ven; el título dice trazar y no hay nada trazado.",
+    "debe": "En «Trazar la horizontal», la gráfica del problema con la horizontal y = 2 dibujada y sus dos cortes marcados, como en la gráfica de S3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-14·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, frase de entrada)",
+    "que": "«Como en las cuadráticas, puede haber dos, una o ninguna solución.» abre una sección sobre f(x) = k en general, pero la cúbica de S1 vale 0 tres veces: con otras funciones puede haber más de dos (Coli lo repite en S3-02).",
+    "debe": "«Con una parábola, como en las cuadráticas, puede haber dos, una o ninguna solución.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-14·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-20",
+    "que": "«[slow] El signo cambia en cada cero» queda como la regla para recordar, pero no siempre es cierto (donde la gráfica solo toca el eje, el signo no cambia) y la pantalla dice otra cosa: «El signo solo cambia en los ceros».",
+    "debe": "«si equis es mayor que tres: queda arriba. [pause] [slow] El signo solo cambia en los ceros.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-14·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-05",
+    "que": "«Las soluciones son los puntos donde se cortan: menos uno coma menos uno, y dos coma dos» llama «soluciones» a los puntos sin que haya ecuación en pantalla; después la pantalla da x = −1 y x = 2.",
+    "debe": "«Se cortan en dos puntos: [pause] menos uno coma menos uno, y dos coma dos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-14·04"
+   }
+  ],
+  "FUN-19": [
+   {
+    "pieza": "slide",
+    "donde": "D14 a D21 (pasos del ejemplo)",
+    "que": "El ejemplo de la slide se parte en dos tiras. La primera va de 0 a 7 y cierra con «Comprobar» en D14 (−1 ≤ f(2) ≤ 3), cuando todavía no se ha evaluado ningún extremo ni se sabe que el rango es [−1, 3]. Luego D15 vuelve a empezar en 0 con «Evaluar en −1» y deja f(−1) = (−1)² − 2(−1) como planteamiento en la columna izquierda hasta el Resultado (D21). En la web y en el guion el orden es vértice, −1, 3, Comprobar, Resultado.",
+    "debe": "Un solo ejemplo, con f(x) = x² − 2x, −1 ≤ x ≤ 3 como paso 0 y en el orden de la web (vértice, −1, 3, Comprobar, Resultado); si pasa de 6 pasos, partido en partes con nombre y numeración 1.1, 1.2, 2.1… (C28).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-19·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 (Con un signo menos, tarjeta «El techo»)",
+    "que": "Del renglón «−√x ≤ 0» salta a «R = (−∞, 4]», y el 4 no sale de nada de lo que hay en la lámina. Faltan «4 − √x ≤ 4 + 0», «4 − √x ≤ 4» y la prueba con x = 0 (g(0), = 4 − √0, = 4 − 0, = 4), que la web sí trae y que Coli narra en S2-08 a S2-13 y en S2-16. También falta «El 4 sí sale, cuando x vale 0…» (S2-15).",
+    "debe": "Los mismos renglones que la web: √x ≥ 0, −√x ≤ 0, 4 − √x ≤ 4 + 0, 4 − √x ≤ 4, la cadena de g(0) y R = (−∞, 4]; en dos slides si no caben.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-19·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (sección 2, rótulo «CON X = 0»)",
+    "que": "Las mayúsculas del rótulo cambian la variable: dice «CON X = 0», con X mayúscula, cuando la variable es x minúscula.",
+    "debe": "La x en minúscula dentro del rótulo («CON x = 0»), o un rótulo sin la variable, por ejemplo «EL TECHO SE ALCANZA».",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-19·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 y D1 (título de la lección)",
+    "que": "El título «El rango de una raíz y con el dominio recortado» une «de una raíz» con «con el dominio recortado», y la frase queda coja: se lee como si le faltara una palabra.",
+    "debe": "Un título que se lea completo, por ejemplo «El rango de una raíz y el rango con el dominio recortado» (o el que Chris prefiera), igual en la web, en la slide y en AP-02.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-19·04"
+   }
+  ],
+  "EST-04": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, párrafo bajo el área gris «El tamaño no arregla…»); también Coli S2-10",
+    "que": "Dice «Los 500 oyentes que llaman siguen siendo solo los que quisieron llamar», pero el 500 no está en ningún lado: la tabla solo dice «los oyentes que llaman a un programa de radio», y el artículo «Los» lo da por dato; Coli repite «Los quinientos oyentes» mientras en D4 ese párrafo no aparece.",
+    "debe": "O el 500 entra en la tabla («500 oyentes que llaman a un programa de radio»), o el párrafo lo dice como supuesto: «Aunque llamaran 500 oyentes, seguirían siendo solo los que quisieron llamar…».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-04·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, tabla, columna «Estudio»); también D3",
+    "que": "El estudio se llama «La estatura de un salón», que se lee como la altura del cuarto, no la de los alumnos; en S2 la misma lección dice bien «La estatura de los alumnos».",
+    "debe": "«La estatura de los alumnos» (o «La estatura de 30 alumnos»), en la web y en D3.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-04·02"
+   }
+  ],
+  "EST-10": [
+   {
+    "pieza": "slide",
+    "donde": "D8 (paso 0, «Planteamiento»; se repite en D9 a D13)",
+    "que": "El planteamiento dice «cada década, en miles: 5, 8, 10, 12, 16»: son cinco números para cuatro décadas (los datos dicen «Las décadas: cuatro»); son la población de cada año de la tabla, no de cada década.",
+    "debe": "«población, en miles: 5, 8, 10, 12, 16» (o «cada diez años, en miles»), y abajo «década = ?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-10·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-03",
+    "que": "«…y el be, trescientos con seis»: son piezas, va en femenino, como en S4-06 («trescientas entre seis»).",
+    "debe": "El taller A hace trescientas sesenta piezas al día con ocho trabajadores, y el be, trescientas con seis. [pause] ¿Cuál hace más piezas por trabajador? [pause]",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-10·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-06",
+    "que": "«Para contestar cuántas veces se divide: sesenta entre veinte da tres» se oye como «cuántas veces se divide»: falta la coma.",
+    "debe": "Para saber cuántas veces, se divide: [fast] sesenta entre veinte da tres.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-10·03"
+   }
+  ],
+  "EST-17": [
+   {
+    "pieza": "slide",
+    "donde": "D10 (Hallar la mediana) y D8 (Sumar los sueldos)",
+    "que": "La flecha une cuentas que no salen una de otra: «Hallar la mediana» muestra 110,000/6 ≈ 18,333.33 ↓ (10,000 + 10,500)/2, como si la mediana saliera de la media; «Sumar los sueldos» muestra «media − mediana = ?» ↓ la suma de los sueldos.",
+    "debe": "Que la cuenta de arriba de cada tarjeta sea con la que se hace el paso (para la mediana, los dos sueldos de en medio; para la suma, los seis sueldos), no el renglón anterior que no tiene que ver.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-17·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01/02 (sección 1, «Para saber más») y slide completa",
+    "que": "El título promete «la forma» y la portada dice «Ver cómo se reparten los datos dice cuál de las dos usar», pero la forma (cola a la derecha o a la izquierda, S1-22) solo aparece dentro del «Para saber más» cerrado y en la slide no sale en ninguna lámina ni en el índice.",
+    "debe": "O la forma se enseña a la vista en la web y en la slide, o se quita «la forma» del título y de la frase de la portada.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-17·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-17",
+    "que": "Coli dice «que da casi dieciocho mil trescientos treinta y tres punto treinta y tres», pero 110,000/6 = 18,333.333…, un poco MÁS que 18,333.33, así que «casi» es inexacto.",
+    "debe": "«La media es ciento diez mil entre seis, que da más o menos dieciocho mil trescientos treinta y tres punto treinta y tres.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-17·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-14",
+    "que": "Falta de concordancia: «se ordenan las cinco edades, y el de en medio es el tercero».",
+    "debe": "«Para la mediana se ordenan las cinco edades, y la de en medio es la tercera.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-17·04"
+   }
+  ],
+  "FUN-22": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (El problema)",
+    "que": "«Los datos» solo trae f(x) = 3x: falta g(x) = x² − 16, así que en la slide no se puede sacar el cociente que se pregunta; la web pone las dos funciones y Coli lee g en EG-05.",
+    "debe": "«Los datos» con los dos renglones: f(x) = 3x y g(x) = x² − 16, como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-22·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, antes de las funciones)",
+    "que": "La sección nunca dice qué se calcula: no aparece que se busca (f − g)(−½) ni en qué número se evalúa (S1 sí dice «en el 3:»); la resta sale de pronto en «Restar», y Coli dice en S2-05 «Las dos se evalúan en menos un medio», que no está en pantalla.",
+    "debe": "Cerrar el texto de entrada como en S1, con lo que se busca: «…y el signo se cuida en cada paso. Con estas dos funciones, f − g en −½:».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-22·02"
+   }
+  ],
+  "FUN-23": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (tarjeta del problema, «Los datos»)",
+    "que": "La losa «Los datos» solo trae f(x) = 2x + 1; falta g(x) = x − 4, que la web sí da y que el problema necesita («¿para qué x vale 12 su suma?»).",
+    "debe": "«Los datos» con los dos renglones: f(x) = 2x + 1 y g(x) = x − 4, como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-23·01"
+   }
+  ]
+ }
+}

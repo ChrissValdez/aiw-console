@@ -1,0 +1,403 @@
+{
+ "grupo": "g11",
+ "lecciones": {
+  "EST-06": [
+   {
+    "pieza": "slide",
+    "donde": "D8 a D12 (paso 0, «Planteamiento»)",
+    "que": "El planteamiento pide «mayor aumento = ?», que es un número (6), pero la pregunta es «¿Entre qué dos días seguidos subió más?» y el Resultado responde con días («de martes a miércoles»); la incógnita del paso 0 no es lo que se pregunta.",
+    "debe": "Que la incógnita del paso 0 sea lo que se pregunta (por ejemplo «días con el mayor aumento = ?»), para que el Resultado la conteste.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-06·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (pregunta del problema)",
+    "que": "La pregunta va en orden raro: «¿Cuántos más que secundaria pidió primaria en marzo?»; en la web y en Coli es «¿Cuántos libros más pidió primaria que secundaria en marzo?».",
+    "debe": "«¿Cuántos libros más pidió primaria que secundaria en marzo?», como en la web.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-06·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-09",
+    "que": "«Nos piden cuántos libros más pidió una que otra en marzo» suena a la frase hecha «una que otra» (algunas) y no dice quién es «una» ni quién «otra».",
+    "debe": "«Nos piden cuántos libros más pidió primaria que secundaria en marzo: [pause] hay que comparar las dos barras de ese mes. [pause]»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-06·03"
+   }
+  ],
+  "EST-14": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (tarjeta del problema del ejemplo, tabla)",
+    "que": "Los encabezados de la tabla van corridos una columna a la izquierda: «Exámenes» queda sobre los rótulos, «Media» sobre el 5 y el 4, y el 88 y el 85 quedan sin encabezado (y los números salen en negrita); en la web (web-04) la misma tabla está bien, así que parece que la tarjeta de la slide pierde la celda vacía de la esquina.",
+    "debe": "«Exámenes» sobre 5 y 4 y «Media» sobre 88 y 85, con la esquina vacía y los números sin negrita, como en la web.",
+    "regla": "contenido",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-14·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, «La fórmula»)",
+    "que": "«Mediana con datos pares» se lee como datos que son números pares (3, 5 y 7 no lo son), y Coli dice igual «con un número par» (S2-12).",
+    "debe": "«Mediana con un número par de datos:», y Coli «con un número par de datos, la mediana es…».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-14·02"
+   }
+  ],
+  "EST-01": [
+   {
+    "pieza": "slide",
+    "donde": "D3",
+    "que": "El enunciado de la lámina («Para saber el peso promedio de los perros del año, una veterinaria pesa 40.») no trae el 300, pero la tabla «En el enunciado» pone «Los perros que atiende en el año: 300» y la respuesta es «los 300 perros del año»; la web y Coli (S1-03) dicen «pesa a 40 de los 300 perros que atiende en el año».",
+    "debe": "La lámina lleva el enunciado de la web: «Una veterinaria pesa a 40 de los 300 perros que atiende en el año, para saber el peso promedio de sus perros. ¿Cuál es la población?»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-01·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4",
+    "que": "El enunciado de la lámina («…un taller revisa 25 de 180.») no menciona las 600 reparaciones del año ni dice que las 180 son de frenos, así que la fila «Las reparaciones del año: 600» y el renglón «Habla de: las reparaciones del año» no salen de él y la sección pierde lo que enseña (que el enunciado acota); Coli (S2-03) lee el enunciado de la web.",
+    "debe": "La lámina lleva el enunciado de la web: «Un taller hizo 600 reparaciones en el año, 180 de ellas de frenos. Para saber cuánto tarda una reparación de frenos, revisa 25 de esas 180. ¿Cuál es la población?»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-01·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5",
+    "que": "El enunciado de la lámina («…una escuela pregunta a 30 de sus 420 alumnos.») no trae a los 12 que duermen menos de 7 horas, pero la tabla «En el enunciado» y el panel los usan («Los que duermen menos de 7 horas: 12», «Resultado: 12»).",
+    "debe": "La lámina lleva el enunciado de la web: «Una escuela de 420 alumnos quiere saber cuántas horas duermen. Pregunta a 30 al azar, y 12 dicen que duermen menos de 7 horas. ¿Cuál es la muestra?»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-01·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 y D6 (panel de la derecha, recuadro verde)",
+    "que": "A «¿Cuál es la muestra?» la respuesta en verde es solo un número («30» en D5, «640» en D6), cuando la muestra es un grupo; en D3 y D4 la respuesta es el grupo («los 300 perros del año», «las 180 de frenos») y en la web también («los 30 que se preguntan», «los 640 que contestaron»).",
+    "debe": "El recuadro verde dice el grupo, igual que la web: «los 30 alumnos a los que se pregunta» en D5 y «los 640 que contestaron» en D6.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-01·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (sección 3, «La muestra», bloque «Lo demás» y «Resultado»)",
+    "que": "«12: un resultado» va justo arriba del encabezado «RESULTADO», que ahí nombra la respuesta («los 30 que se preguntan»): la misma palabra nombra dos cosas en el mismo bloque de la sección que enseña a «separar la muestra del resultado»; en D5, «Resultado: 12» va debajo de la respuesta verde «30».",
+    "debe": "En esta sección el encabezado de la respuesta no se llama «RESULTADO» (por ejemplo «LA MUESTRA»), para que «resultado» solo nombre a los 12.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-01·05"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (sección 3: tabla, «A quiénes se observa» y «Resultado»); también D5",
+    "que": "«Los que se preguntan» y «los 30 que se preguntan» se leen como «los que se hacen preguntas a sí mismos»; a las personas se les pregunta (la misma lección dice bien «Los clientes a los que se llama», y Coli en S3-10 dice «a los que se pregunta»).",
+    "debe": "«Los alumnos a los que se pregunta» en la tabla y «los 30 a los que se pregunta» en los renglones y en el resultado, en la web y en D5.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-01·06"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-05 y S3-07",
+    "que": "Coli dice «los que se preguntan: treinta» y «a los treinta que se preguntan», que suena a «los que se hacen preguntas».",
+    "debe": "S3-05: «los alumnos a los que se pregunta: treinta;» · S3-07: «A quiénes se observa: a los treinta alumnos a quienes se pregunta. [pause] Esa es la parte observada.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "EST-01·07"
+   }
+  ],
+  "EST-02": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (Los cuatro nombres, enunciado)",
+    "que": "La slide dice «Un rancho pesa a 25 de sus 200 terneros. ¿Qué es cada cosa?», sin «el peso al nacer» ni «Uno pesó 38 kg», pero su tabla trae «Lo que pesó uno: 38 kg» y la respuesta es «Variable: el peso al nacer», que no sale de nada de lo que dice la lámina; la web y Coli (S1-03) usan otro enunciado.",
+    "debe": "El mismo enunciado de la web: «Para conocer el peso al nacer de sus 200 terneros, un rancho pesa a 25. Uno pesó 38 kg. ¿Qué es cada cosa?»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-02·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 1 Hallar a quién se mide); igual en D8",
+    "que": "El enunciado, la tabla y el paso 0 hablan de «300 expedientes» y el paso 1 dice «los 300 pacientes» (Coli en EG-09 también), sin que nada diga de dónde sale el cambio; no queda claro si la muestra son los expedientes o los pacientes.",
+    "debe": "Una sola palabra en todo el ejemplo: «los 300 expedientes» en el paso 1, o un enunciado que diga «revisa los expedientes de 300 pacientes».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-02·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, enunciado); Coli S1-03",
+    "que": "«un rancho pesa 25» se lee como si el rancho pesara 25; no dice a quién se pesa (Coli dice igual «un rancho pesa veinticinco»), mientras la slide sí dice «pesa a 25 de sus 200 terneros».",
+    "debe": "«Para conocer el peso al nacer de sus 200 terneros, un rancho pesa a 25 de ellos.», y Coli: «…un rancho pesa a veinticinco de ellos.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-02·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 (panel Qué se anota, renglón 1)",
+    "que": "El rótulo «Se mide a:» queda cortado en la preposición; en la web el mismo renglón dice «A quién se mide».",
+    "debe": "«A quién se mide:» y debajo «los 60 préstamos», como en la web.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "EST-02·04"
+   }
+  ],
+  "EST-03": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (S4, renglón «La variable»)",
+    "que": "El renglón dice solo «cabe 12.473» (con la nota «lo que se mide») sin decir entre qué valores cabe; la slide D6 sí dice «Entre 12.47 y 12.48: cabe 12.473».",
+    "debe": "El renglón dice «entre 12.47 y 12.48 cabe 12.473», como en la slide y en su texto para lector de pantalla.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-03·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 y web-02 (tablas de S1, S2 y S3); también la slide D3, D4 y D5",
+    "que": "El azul de las etiquetas marca la respuesta antes de explicarla, y su sentido cambia: en S1 el azul son las cuantitativas (edad, estatura), pero en S2 el azul es «Número de camiseta», la cualitativa, y los goles cuantitativos van en ocre.",
+    "debe": "Las etiquetas de la tabla del problema van sin color que adelante la respuesta, o el color significa lo mismo en todas las secciones.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-03·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-07",
+    "que": "«Pero cabe doce punto cuatrocientos setenta y tres» no dice entre qué valores cabe; la frase queda cortada.",
+    "debe": "Pero entre doce punto cuarenta y siete y doce punto cuarenta y ocho cabe doce punto cuatrocientos setenta y tres: [pause] el tiempo real puede tener más dígitos de los que se ven.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-03·03"
+   }
+  ],
+  "EST-08": [
+   {
+    "pieza": "guion",
+    "donde": "EG-13",
+    "que": "Coli dice «Nos piden los defectuosos», que es lo contrario de la pregunta («¿Cuántos artículos salieron sin defecto?»), justo la trampa que anuncia la frase de entrada del ejemplo.",
+    "debe": "Nos piden los que salieron sin defecto: [pause] primero se leen y se suman las barras, que son los defectuosos. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-08·01"
+   }
+  ],
+  "EST-09": [
+   {
+    "pieza": "web",
+    "donde": "web-01/web-02 (S1, «La fórmula» y «El porcentaje»)",
+    "que": "La fórmula dice «porcentaje = parte/total» (y Coli en S1-12 «el porcentaje es la parte entre el total»), pero la frase del resultado, el subtítulo de D3 y S1-09 dicen «la parte entre el total, por 100»; la cadena pasa de «= 0.25» a «= 25 %» sin el renglón del por 100 que Coli lee en S1-08 («cero punto veinticinco por cien»).",
+    "debe": "Que la fórmula diga lo mismo que la regla, «porcentaje = (parte/total)(100)», y la cadena lleve «porcentaje = (20/80)(100)» → «= 0.25(100)» → «= 25 %»; o quitar «por 100» de la regla en todos lados.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-09·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (pasos 2 y 3)",
+    "que": "El paso 2 llama «Porcentaje» al 0.25 («Porcentaje, parte ÷ total:») y el paso 3 «Por 100:» muestra «0.25 = 25 %», sin la multiplicación que nombra su rótulo.",
+    "debe": "Rótulo del paso 2 «Parte entre total:» con la fracción, y en el paso 3 el renglón «0.25(100) = 25» antes de «25 %», igual que la web corregida.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-09·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D10 (tarjeta 3 «Dividir»)",
+    "que": "La tarjeta se titula «Dividir» pero muestra «total = 120,000/40», que sale de correr el punto en 1,200/0.40; la división se hace hasta D11 («Hallar el total»).",
+    "debe": "Título «Correr el punto» (o «Quitar el decimal») en D10; la división queda en D11.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-09·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "AP-01",
+    "que": "«…y en una gráfica se leen los tres»: en la lección el total no se lee en la gráfica (S1-05: «el total no está escrito: se suman todas las barras»), y en las circulares la parte tampoco.",
+    "debe": "«La parte, el total y el porcentaje van siempre juntos: la gráfica da unos y los otros se sacan con cuentas.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "EST-09·04"
+   }
+  ],
+  "EST-12": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (S4, subtítulo «LA MEDIANA»)",
+    "que": "Bajo el subtítulo «LA MEDIANA» va el cálculo de la media (media = suma/cuántos → (8+9+10+11+62)/5 → = 100/5 → = 20) y al final un «10» suelto que no dice que es la mediana; la sección no cierra con resultado.",
+    "debe": "El caso de los sueldos en su propio bloque, con la media («media = (8+9+10+11+62)/5 … = 20») y la mediana («mediana = 10», el de en medio) como resultado que cierra.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-12·01"
+   }
+  ],
+  "EST-15": [
+   {
+    "pieza": "slide",
+    "donde": "D12 (Resultado del ejemplo)",
+    "que": "La nota verde del resultado dice «El peso promedio.», que no responde a la pregunta ni lleva unidad; la web, en el mismo paso, dice «Las cajas pesan 12 kg en promedio.».",
+    "debe": "«Las cajas pesan 12 kg en promedio.», igual que la web (E9, E10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-15·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-10",
+    "que": "«trescientos más trescientos da seiscientos kilos entre las cincuenta cajas»: «entre» suena a dividir (es la palabra que usa EG-12 para la división), pero ese paso solo suma; la web dice «El peso de las 50 cajas».",
+    "debe": "«Se suman: [fast] trescientos más trescientos da seiscientos kilos, lo que pesan las cincuenta cajas.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-15·02"
+   }
+  ],
+  "EST-16": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 5, «Comprobar»)",
+    "que": "El comentario dice «Si es 58, los mayores deben sumar 5 por 24.»: los que suman 5 por 24 (120) son los cinco números, no los dos mayores, que suman 58.",
+    "debe": "«Si los dos mayores suman 58, los cinco deben sumar 5 por 24.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "EST-16·01"
+   }
+  ],
+  "FUN-20": [
+   {
+    "pieza": "slide",
+    "donde": "D5 (tarjeta del problema)",
+    "que": "«Los datos» solo trae f(x) = 3x − 4; falta g(x) = x² + 1, que la web sí muestra y que Coli lee en EG-05, así que en la slide no se puede resolver «¿cuánto vale (fg)(−1)?».",
+    "debe": "«Los datos» con los dos renglones: f(x) = 3x − 4 y g(x) = x² + 1, como en la web (E10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-20·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 4, Comprobar) y D14",
+    "que": "La comprobación arranca en 3(−1)³ − 4(−1)² + 3(−1) − 4 sin que en ningún lado se escriba de dónde sale: el producto desarrollado (3x − 4)(x² + 1) = 3x³ − 4x² + 3x − 4 no aparece, y Coli dice «con el producto desarrollado» como si ya estuviera.",
+    "debe": "Escribir antes el renglón (fg)(x) = (3x − 4)(x² + 1) = 3x³ − 4x² + 3x − 4 y de ahí sustituir −1, o comprobar de otra forma que salga de lo que está en pantalla.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-20·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D14 (3.2 Comprobar)",
+    "que": "La slide salta de 3(−1)³ − 4(−1)² + 3(−1) − 4 directo a −3 − 4 − 3 − 4; se salta el renglón «= 3(−1) − 4(1) + 3(−1) − 4» que la web sí tiene y que Coli lee en EG-19 («Primero las potencias…»).",
+    "debe": "Agregar el renglón = 3(−1) − 4(1) + 3(−1) − 4 entre los dos, como en la web (E10: nunca saltarse un renglón).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-20·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-07",
+    "que": "Coli dice «La primera, con equis menos uno», que se oye como x − 1, no como x = −1; además no lee el comentario de la pantalla «Se cambia la x por −1».",
+    "debe": "«Se cambia la equis por menos uno: tres por menos uno, menos cuatro,»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-20·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-03 y EG-06",
+    "que": "Coli lee (fg)(−1) como «efe por ge, de menos uno» / «Efe por ge de menos uno», que suena a f por g(−1); la lección enseñó a leerlo «en» (S1-03: «efe más ge, en dos») y así lo dice en EG-17 y EG-18.",
+    "debe": "EG-03: «Con estas dos funciones, ¿cuánto vale efe por ge, en menos uno?»; EG-06: «Efe por ge, en menos uno, es efe de menos uno por ge de menos uno: un producto de dos salidas.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-20·05"
+   }
+  ],
+  "FUN-21": [
+   {
+    "pieza": "slide",
+    "donde": "D5 (El problema)",
+    "que": "La pregunta dice «Con estas dos funciones, ¿cuánto vale (g∘f)(−2)?», pero «Los datos» solo trae f(x) = x² + 2: falta g(x) = 18/x, que la web sí muestra y que Coli lee en EG-05. Sin g el problema no se puede resolver.",
+    "debe": "«Los datos» con los dos renglones, como en la web: f(x) = x² + 2 y g(x) = 18/x.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-21·01"
+   }
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "grupo": "g12",
+ "lecciones": {
+  "FUN-26": [
+   {
+    "pieza": "web",
+    "donde": "web-04/web-05 (ejemplo, pasos 2 y 3)",
+    "que": "Los pasos 2 «Sumar los aumentos» y 3 «Calcular» muestran la misma cuenta «a₁₂ = 2,000 + 11(250)»; los renglones «= 2,000 + 2,750» y «= 4,750» no aparecen y «Comprobar» arranca de 4,750, que no sale de ningún renglón (la slide D11 sí trae «a₁₂ = 2,000 + 2,750»).",
+    "debe": "Un renglón por cuenta: a₁₂ = 2,000 + 11(250) → = 2,000 + 2,750 → = 4,750, con los mismos renglones en web y slide (E10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-26·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo, «Comprobar»; Coli EG-10 dice lo mismo)",
+    "que": "«Si el último pago es $4,750…»: el mes 12 no es el último pago (el problema no dice que la beca acabe ahí), y el «$4,750» no coincide con «4,750 pesos» del resultado.",
+    "debe": "«Si el pago del mes 12 es 4,750 pesos, quitarle los 11 aumentos debe dar el primer pago.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-26·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-11",
+    "que": "«Como los términos son positivos, la razón es la raíz de veinticinco»: con 3 y 75 positivos la razón también puede ser −5 (3, −15, 75), así que esa razón no fija el signo.",
+    "debe": "Si todos los términos son positivos, [fast] la razón es la raíz de veinticinco, que da cinco.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-26·03"
+   }
+  ],
+  "FUN-27": [
+   {
+    "pieza": "web",
+    "donde": "web-01 (El ciclo y el residuo, «El patrón»)",
+    "que": "El patrón dice «rojo, azul, verde. . .», con los puntos pegados a «verde» y sin coma, como si la lista terminara; la slide D3 dice «rojo, azul, verde, rojo, …» y la sucesión de S2 lleva coma antes de los puntos.",
+    "debe": "«rojo, azul, verde, rojo, …», igual que en la slide.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-27·01"
+   }
+  ],
+  "FUN-28": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Los datos del ejemplo); igual en D6 y guion EG-15",
+    "que": "«Se busca: la figura 6» no es lo que pregunta el problema, que pide cuántos cuadritos tiene la figura 6; Coli lo repite: «se busca la figura seis».",
+    "debe": "«Se busca: los cuadritos de la figura 6»; Coli: «se buscan los cuadritos de la figura seis.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-28·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (paso 4 «Buscar la regla» y paso 5 «Comprobar»)",
+    "que": "«Cada figura es n por el siguiente.» y «Si son 42, la figura debe ser n por el siguiente.» usan una n que nunca se dice qué es, y la figura no «es» un número: lo que vale n(n + 1) son sus cuadritos.",
+    "debe": "«La figura n tiene n(n + 1) cuadritos.» y en «Comprobar»: «Si la figura 6 tiene 42, 6(7) debe dar 42.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-28·02"
+   }
+  ],
+  "FUN-31": [
+   {
+    "pieza": "web",
+    "donde": "web-02/web-03 (S3 «La gráfica y la tabla»), D5, D2, D1",
+    "que": "La sección se llama «La gráfica y la tabla» (y el título de la lección promete «tabla»), pero en ninguna parte de la web ni de la slide aparece una tabla; solo la gráfica de y = 2x. El índice D2 la llama «Leer la gráfica de una directa».",
+    "debe": "O se agrega la tabla (x, y con su cociente fijo) a la sección, o el título de la sección pasa a «La gráfica» y el de la lección deja de prometer la tabla; el índice y el título de la sección deben coincidir.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-31·01"
+   }
+  ]
+ }
+}

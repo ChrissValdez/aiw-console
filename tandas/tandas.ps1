@@ -182,7 +182,7 @@ if ($Probar) {
   Write-Host "Lote $Lote, con hasta $Max sesiones a la vez y la cuenta ${Cuenta}:" -ForegroundColor Cyan
   foreach ($ola in $olas) {
     $i++; Write-Host ("  Ola {0} ({1} en paralelo):" -f $i, $ola.Count)
-    foreach ($t in $ola) { Write-Host ("    {0,-18} {1}" -f $t.id, $t.titulo) }
+    foreach ($t in $ola) { $m = 'opus'; if ($t.modelo) { $m = [string]$t.modelo }; Write-Host ("    {0,-18} {1,-17} {2}" -f $t.id, $m, $t.titulo) }
   }
   foreach ($t in $trabajos) { $p = NoSeCorre $t; if ($p) { Ojo ("  No lo corro: {0} ({1})" -f $t.id, $p) } }
   foreach ($t in $trabajos) { foreach ($d in @($t.depende_de)) { if ($d -match '/' -and ((EstadoDe $d) -notmatch '^listo')) { Ojo ("  {0} espera a {1}, de otro lote: este lanzador se queda esperándolo." -f $t.id, $d) } } }
@@ -204,9 +204,13 @@ else { Ojo "No pude ver la cuenta de Claude Code en $conf. Si nunca entraste con
 if ($SinPreguntar) { $si = 'SI'; Write-Host 'Sin preguntar (-SinPreguntar): se usa esa cuenta.' } else { $si = Read-Host 'Si es la cuenta que quieres gastar, escribe SI' }
 if ($si.Trim().ToUpper() -ne 'SI') { Alto 'No lancé nada.' }
 Write-Host 'Probando la suscripción (gasta muy poco)...'
-$prueba = (& claude -p 'Responde solo con la palabra listo.' --model opus --max-budget-usd 1 --output-format json | Out-String)
-$okP = $false; try { $okP = -not ($prueba | ConvertFrom-Json).is_error } catch { }
-if (-not $okP) { Write-Host $prueba; Alto 'La prueba falló (arriba). Si dice que llegó a su límite, corre con la otra cuenta: -Cuenta chris o -Cuenta pato.' }
+# Se prueba una vez cada modelo que pide el lote (por ejemplo Fable), para no arrancar trabajos que van a fallar.
+$modelos = @('opus') + @($trabajos | Where-Object { $_.modelo -and -not (NoSeCorre $_) } | ForEach-Object { [string]$_.modelo })
+foreach ($m in @($modelos | Sort-Object -Unique)) {
+  $prueba = (& claude -p 'Responde solo con la palabra listo.' --model $m --max-budget-usd 1 --output-format json | Out-String)
+  $okP = $false; try { $okP = -not ($prueba | ConvertFrom-Json).is_error } catch { }
+  if (-not $okP) { Write-Host $prueba; Alto "La prueba con el modelo $m falló (arriba). Si dice que llegó a su límite, corre con la otra cuenta: -Cuenta chris o -Cuenta pato." }
+}
 Bien 'Suscripción lista.'
 $firma = ("$Cuenta $correo").Trim()
 
@@ -301,10 +305,12 @@ function Arranca($t) {
     $prompt = "Eres el trabajo $($t.id) del lote $Lote. Lee completo y sigue al pie de la letra $inst. " +
       'Trabajas solo y nadie te va a contestar: no hagas preguntas.'
   }
-  $prompt += ' Modelos: lo que crea o verifica contenido lo haces tu. Para lo mecanico (buscar, contar, revisar formato, ' +
-    'comparar listas, leer reportes de compilacion) usa subagentes con model sonnet. Nunca Fable.'
-  $tope = 15.0; if ($t.tope_usd) { $tope = [double]$t.tope_usd }
   $modelo = 'opus'; if ($t.modelo) { $modelo = [string]$t.modelo }
+  $prompt += ' Modelos: lo que crea o verifica contenido lo haces tu. Para lo mecanico (buscar, contar, revisar formato, ' +
+    'comparar listas, leer reportes de compilacion) usa subagentes con model sonnet.'
+  # Fable solo cuando el trabajo lo pide por nombre en «modelo» (Chris, 17-dic): a esa sesión no se le dice «Nunca Fable».
+  if ($modelo -notmatch '(?i)fable') { $prompt += ' Nunca Fable.' }
+  $tope = 15.0; if ($t.tope_usd) { $tope = [double]$t.tope_usd }
   $args2 = @('-p', $prompt, '--model', $modelo)
   $esf = 'high'; if ($t.esfuerzo) { $esf = [string]$t.esfuerzo }
   $args2 += @('--effort', $esf)

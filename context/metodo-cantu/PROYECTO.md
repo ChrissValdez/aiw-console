@@ -76,6 +76,8 @@ Todos son de GitHub (`ChrissValdez/<repo>`). En disco están bajo `C:\Users\chri
   - hace un `git add` dirigido;
   - hace commit y push por sha.
 - **El modelo:** Opus con esfuerzo alto. **Nunca Fable.** Sonnet solo para lo mecánico.
+  *(17-dic, Chris: no es una regla estricta, es una configuración para ser eficientes en resultados y tokens. Fable se
+  usa cuando un encargo lo pide por nombre y lo justifica, como la revisión de Moodle del 17-dic; por omisión sigue Opus.)*
 - En la PC, el hilo se abre en `AIW_Workspace`, la carpeta de las cabinas, para que lea la memoria de la máquina.
 - **Un hilo en la nube no ve la memoria de la máquina**, salvo por Remote Control abierto en `AIW_Workspace`. Por eso las reglas van copiadas en este fichero. *(propuesto por la laptop, aprobado por el operador, 2026-11-24)*
 

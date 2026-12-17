@@ -1,5 +1,10 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.30 · 17 de diciembre de 2026 · Cuenta Chris.** C34 nueva, «El aire entre renglones, de tinta a tinta» (Chris, 17-dic:
+> «se calcula entre el final de lo que se gastó en la línea y el inicio del tope de la siguiente»). La sección 10 suma V9
+> (el encabezado «Resultado» y las insignias de color llevan letra blanca), V10 (renglones amontonados) y V11 (raíz cortada),
+> los tres errores que Chris vio en ALG-65; la guarda del contraste ya no oscurece la letra blanca sobre una barra de color.
+>
 > **v3.29 · 17 de diciembre de 2026 · Cuenta Chris.** Dos escalones de español que salieron de los hallazgos de Opus que
 > aprobó Chris: la pregunta del examen dentro de una frase anotada va en la letra de la interfaz (`.frase-pq`, ESP-L2), y en
 > el ejemplo paso a paso las filas de una tabla se señalan como renglones (`tr data-n`, ESP-L26).
@@ -520,6 +525,18 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   renglón por él · Revisión: V8 de `candado/estandares.cjs`, a 390 px y con todas las tarjetas abiertas, y R5 de
   `revisa-dibujado.cjs` (Coli halla la cuenta partida), las dos en rojo dentro del candado · Origen: Chris 17-dic, piloto con el bloque de cuentas (de 187 cuentas que no cabían en el
   celular quedaron 22, en 20 lecciones, anotadas en la línea base para partirse en el borrador).
+- **C34 · El aire entre renglones, de tinta a tinta (Chris, 17-dic: «el espaciado entre líneas se calcula entre el final de
+  lo que se gastó en la línea y el inicio del tope de la siguiente… los pasos que usan fracciones, o fracciones entre
+  fracciones, consumen más altura… se ven amontonadas»).** En una pila de renglones (el despeje con la operación al margen,
+  una cuenta de varios renglones), el aire se mide de lo más bajo que se ve en un renglón a lo más alto que se ve en el
+  siguiente: letras, rayas de fracción y raíces. Entre dos renglones con fracciones va el mismo aire que entre dos
+  renglones sencillos de la misma pila, nunca menos (0,85 em en el despeje y 0,7 em en una cuenta de KaTeX, como mínimo).
+  Escalones: 1 · el aire alcanza: no se toca; 2 · falta: se agrega lo que falta en ese renglón, nunca se quita. Lo
+  transparente (un `\phantom`) no cuenta como tinta. Vale igual en todas las lecciones; nunca una excepción de una sola.
+  ↳ Vale en: web (la slide del motor ya pone el mismo aire entre renglones, S8 a S11) · Lo aplica: la hoja de la casa
+  (`casa.js`, sección 4, en cantu-lessons) · Revisión: V10 de `candado/estandares.cjs`, en la computadora y en el celular
+  con todas las tarjetas abiertas, en rojo dentro del candado; trampas `aire-de-tinta-a-tinta` (ALG-65) y
+  `aire-en-cuentas-de-varios-renglones` (FUN-10) · Origen: Chris 17-dic, ALG-65 (127 pilas amontonadas en 65 lecciones).
 ---
 
 ## 4. El ejemplo guiado
@@ -1026,14 +1043,19 @@ web (secciones 2 a 5).
   mueve de lado en el celular; **V3** texto a menos de 24 px de la orilla de la lámina; **V4** más de 80 palabras de prosa
   en una lámina; **V5** lo que hay ocupa menos de 35 % del alto de la lámina; **V6** contraste menor a 3:1 entre la letra y
   su fondo; **V7** letra de menos de 18 px en la slide o de 11 px en la web; **V8** una cuenta que no cabe en el celular
-  (C33). Se llaman V para no confundirlas con las D de densidad.
+  (C33); **V9** el encabezado «Resultado» o una insignia de color perdió su letra blanca; **V10** renglones amontonados
+  (C34); **V11** una raíz cuyo signo no llega a su raya. Se llaman V para no confundirlas con las D de densidad.
 - **La forma común vive en la hoja de la casa (Chris, 17-dic: «corrijo algo en una lección y más adelante me vuelvo a
   topar el mismo error»).** Lo que vale para todas las lecciones se escribe una vez en
-  `cantu-lessons/tools/revision/lib/hoja-de-la-casa/` y se agrega a cada página al compilar: la escalera de C33 y la guarda
-  del contraste. Ninguna lección lleva un `<style>` nuevo; el candado lo marca en rojo.
+  `cantu-lessons/tools/revision/lib/hoja-de-la-casa/` y se agrega a cada página al compilar: la escalera de C33, la guarda
+  del contraste, las raíces unidas y el aire de tinta a tinta de C34. Ninguna lección lleva un `<style>` nuevo; el candado lo marca en rojo.
 - **La guarda del contraste (17-dic):** una letra que quedaría con menos de 3:1 porque usa el color del borde de un papel
   (el verde o el dorado) se pinta con la tinta de ese mismo papel. Si Chris quiere otro tono, se cambia en la hoja de la
-  casa, en un solo lugar.
+  casa, en un solo lugar. La letra blanca sobre una barra o insignia de color (el encabezado «Resultado» del paso a paso,
+  los números en círculo) no se toca: es el diseño (Chris, 17-dic: «siempre había sido color de letra blanco»; V9), y V6
+  no la cuenta, salvo sobre el papel claro.
+- **Las raíces de la pieza del despeje (17-dic):** el signo √ se dibuja unido a su raya, del alto de lo que lleva adentro
+  (Chris: «los iconos de raíz todos están como discontinuos»; V11).
 - **El nombre del curso** que ve el alumno es «Curso para el examen de admisión UDEM y Tec» (el de PIEZAS-28, versión 49,
   sin el «(PAA)» que llevó hasta el 10-dic; antes, PIEZAS-9 decía «Curso para Examen de admisión»).
 

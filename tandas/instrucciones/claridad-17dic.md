@@ -80,6 +80,9 @@ seguir cada renglón de cada procedimiento y luego resolver uno parecido solo:
   cuentas, mismos renglones, mismas palabras (E10).
 - **Lo que se enseña no cambia:** la misma teoría, los mismos casos, problemas y ejemplo, salvo un dato que esté mal.
   Cambias cómo está escrito, explicado y acomodado.
+- **Sin gris fijo en trozos de la cuenta (B2, Chris 17-dic):** si un renglón trae una parte en gris (`#AEB6C3`) y otra
+  en negro, todo va en negro; atenuar un trozo lo hace Coli al señalar. El gris fijo solo vale para la cuenta de antes
+  completa, arriba del paso. Revísalo en todos los procedimientos de la lección, web y slide.
 - **Los alumnos pueden equivocarse.** Si un hallazgo no procede, no lo hagas. Si pide algo contrario a REGLAS, gana la
   regla, o va a «Para Chris».
 - **Ejemplos de esta misma revisión:** el «Ejemplo paso a paso» de ALG-65, ALG-12 y ARI-01 ya pasó por el método.

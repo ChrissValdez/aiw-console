@@ -75,9 +75,17 @@ Todos son de GitHub (`ChrissValdez/<repo>`). En disco están bajo `C:\Users\chri
   - pasa las guardas;
   - hace un `git add` dirigido;
   - hace commit y push por sha.
-- **El modelo:** Opus con esfuerzo alto. **Nunca Fable.** Sonnet solo para lo mecánico.
+- **El modelo:** Opus con esfuerzo alto por omisión. Fable solo donde se midió que gana (abajo). Sonnet solo para lo mecánico.
   *(17-dic, Chris: no es una regla estricta, es una configuración para ser eficientes en resultados y tokens. Fable se
   usa cuando un encargo lo pide por nombre y lo justifica, como la revisión de Moodle del 17-dic; por omisión sigue Opus.)*
+  - **Línea K (Redes):** Fable en guiones de reel, lluvia de ideas y ganchos, y piezas para papás; Opus en posts cortos,
+    captions, tips y lo mecánico. Medido a ciegas el 17-dic: Fable ganó 4 de 8 piezas, empató 4 y no perdió ninguna, a
+    ≈ +105 % de gasto (`/mnt/project-files/redes/medicion-fable-opus/INFORME.md` del Project). Sí de Chris, 17-dic 04:21 UTC:
+    *«Sí a tu recomendación: usa Fable en guiones, ideas y piezas para papás, y Opus en lo mecánico. Actualiza la regla
+    "Nunca Fable" en PROYECTO.md con ese reparto; esto cuenta como mi sí.»*
+  - **Línea B (Lecciones mate):** Opus revisa, Fable reescribe frases de Coli. Lo midió la Cuenta Chris (40 slides,
+    3 guiones, dos vueltas por modelo): Fable empató al revisar y ganó al reescribir. No se repite la prueba.
+  - **Siempre:** dejar al menos 20 % de la cuenta libre.
 - En la PC, el hilo se abre en `AIW_Workspace`, la carpeta de las cabinas, para que lea la memoria de la máquina.
 - **Un hilo en la nube no ve la memoria de la máquina**, salvo por Remote Control abierto en `AIW_Workspace`. Por eso las reglas van copiadas en este fichero. *(propuesto por la laptop, aprobado por el operador, 2026-11-24)*
 
@@ -103,7 +111,7 @@ Todos son de GitHub (`ChrissValdez/<repo>`). En disco están bajo `C:\Users\chri
 | Studio | **Nada** mientras siga en pausa (D-079) | Si el operador la saca de la pausa, se le abre una cabina. |
 
 **La cabina anidada:**
-- La abre el coordinador desde su sesión (`start_session`): «fresh», sin worktree, en `AIW_Workspace`, Opus con esfuerzo alto. **Nunca Fable.**
+- La abre el coordinador desde su sesión (`start_session`): «fresh», sin worktree, en `AIW_Workspace`, Opus con esfuerzo alto. Fable solo con el reparto de §3 («El modelo»).
 - Arranca leyendo enteros su `CLAUDE.md`, `context/cabinas/REGLAS-DE-CABINA.md`, este fichero y su relevo.
 - Lanza sus propios talleres, anidados a ella; integra y publica su área, como hacían las cabinas sueltas.
 - **El operador le habla directo** para votar o decidir lo de su área.

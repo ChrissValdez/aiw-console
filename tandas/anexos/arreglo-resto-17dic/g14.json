@@ -1,0 +1,502 @@
+{
+ "grupo": "g14",
+ "lecciones": {
+  "ALG-42": [
+   {
+    "pieza": "slide",
+    "donde": "D56–D58 (problema 11, «Una potencia y su recíproca», paso 1 «Reescribir con la suma»)",
+    "que": "La slide se salta el bloque «Al cuadrado» de la web, (2ˣ + 2⁻ˣ)² = 4ˣ + 2 + 4⁻ˣ. Sin él, el paso 1 brinca de 4ˣ + 4⁻ˣ a (2ˣ + 2⁻ˣ)² − 2 y no se ve de dónde sale (E10, C2).",
+    "debe": "Que la slide lleve, antes del problema 11, las tarjetas del binomio al cuadrado como la web, o por lo menos el renglón intermedio con 4ˣ + 2 + 4⁻ˣ antes de (2ˣ + 2⁻ˣ)² − 2.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-42·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D71 (ejemplo paso a paso, paso 8 «Sustituir el 4»)",
+    "que": "La tarjeta pasa de (3²)(3ˣ) a 9(4), o sea que hace dos cambios a la vez (3² → 9 y 3ˣ → 4). Además se salta el renglón «= 9(3ˣ)», que sí está en la web y que Coli dice en EG-16 (E10).",
+    "debe": "Partirla en dos tarjetas, como la web: «Calcular la potencia» con 9(3ˣ) y «Sustituir 3ˣ por 4» con 9(4).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-42·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07 (ejemplo paso a paso, paso 4 «Comprobar»)",
+    "que": "El comentario dice «Si da 40, con 3ˣ = 4 cada término debe sumar 40.», pero ningún término suma 40: uno da 36 y el otro 4. Los que suman 40 son los dos juntos.",
+    "debe": "«Si da 40, con 3ˣ = 4 los dos términos deben sumar 40.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-42·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-21",
+    "que": "Dice «con tres a la equis igual a cuatro cada término debe sumar cuarenta. Y suman cuarenta», pero ningún término suma cuarenta: uno da treinta y seis y el otro cuatro.",
+    "debe": "«Si da cuarenta, con tres a la equis igual a cuatro los dos términos juntos deben dar cuarenta. [pause] Y dan cuarenta.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-42·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S6-12 y S6-13",
+    "que": "Primero dice que el resultado «sale sin despejar» y en el paso siguiente arranca con «Despejando del cuadrado de la suma…». Suena a que se dice lo contrario, porque nunca aclara qué no se despeja (la equis) ni qué se despeja después.",
+    "debe": "S6-12: «Si la suma vale tres, cuatro a la equis más cuatro a la menos equis sale sin despejar equis.» S6-13: «Del cuadrado de la suma se quita el dos: es la suma al cuadrado, menos dos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-42·05"
+   }
+  ],
+  "ALG-48": [
+   {
+    "pieza": "slide",
+    "donde": "D32–D40 (ejemplo guiado)",
+    "que": "La comprobación sale dos veces: D32 «Comprobar» (paso 8) la hace en un bloque que se salta (4 − 1)³ y 8(8) − 12(4) + 6(2) − 1, y luego D33 reinicia la numeración en 0 con «Juntar los términos» (8x³ − 12x² + 6x − 1, que así aparece después de comprobar) y D34–D39 vuelven a comprobar paso por paso.",
+    "debe": "Seguir el orden de la web: … (−1)³ = −1 → «Juntar los términos» (8x³ − 12x² + 6x − 1) → una sola comprobación (puede ir en varias tarjetas, sin saltarse renglones) → Resultado, con numeración seguida o en partes con nombre (C28).",
+    "regla": "contenido (E10, S4, C28)",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-48·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D35 (ejemplo guiado, paso 2 de la segunda numeración)",
+    "que": "El título «Elevar» no corresponde a la cuenta (4 − 1)³ = 3³, que es una resta dentro del paréntesis; elevar es el paso siguiente (D36, 3³ = 27).",
+    "debe": "Un título que nombre la resta, por ejemplo «Restar en el paréntesis».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-48·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D13 (Los coeficientes)",
+    "que": "«Cada número es la suma de los dos de arriba.» es falso para los 1 de las orillas; la web dice «Cada número de adentro es la suma de los dos de arriba: el 3 sale de 1 más 2.»",
+    "debe": "«Cada número de adentro es la suma de los dos de arriba.»",
+    "regla": "contenido (E10)",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-48·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D22 (La suma y la diferencia de cubos)",
+    "que": "Se perdió «En el trinomio»: «Todo va con más:» queda encima de (a − b)(a² + ab + b²) = a³ − b³, que tiene dos restas, y «El producto va con menos:» no dice cuál producto.",
+    "debe": "Como en la web: «En el trinomio, el producto va con menos:» y «En el trinomio, todo va con más:».",
+    "regla": "contenido (E10)",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-48·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D15–D20 (El trinomio al cuadrado)",
+    "que": "La regla (a + b + c)² = a² + b² + c² + 2ab + 2ac + 2bc, la fórmula de la sección que Coli lee con [slow], no sale en ninguna lámina: se pasa directo al ejemplo (x + y + 1)².",
+    "debe": "Una lámina con la regla antes del problema, como D13 con la regla del cubo.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-48·05"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-05",
+    "que": "«…equis con uno e ye con uno»: delante de «ye» la conjunción es «y», no «e».",
+    "debe": "«Las parejas son equis con ye, equis con uno, y ye con uno:»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-48·06"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S5-06",
+    "que": "Dice que −2x² y +2x² «quedan juntos», pero en pantalla están separados por +4x (x³ − 2x² + 4x + 2x² − 4x + 8).",
+    "debe": "«Al multiplicar salen menos dos equis al cuadrado y más dos equis al cuadrado, [pause] y también más cuatro equis y menos cuatro equis.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-48·07"
+   }
+  ],
+  "ALG-49": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, paso 4 «Juntar el desarrollo»)",
+    "que": "La tarjeta «Juntar el desarrollo» muestra (x + 2y)² − 1, que todavía no lleva el desarrollo ni sale del renglón anterior (el paso 3 terminó en x² + 4xy + 4y²); x² + 4xy + 4y² − 1 solo aparece en el Resultado, aunque Coli lo lee en esta tarjeta (EG-10), y la slide no tiene esta tarjeta y lleva otros renglones (D39 «x² + 2(x)(2y) + (2y)² − 1», D40 «x² + 4xy + 4y² − 1»).",
+    "debe": "La tarjeta «Juntar el desarrollo» muestra x² + 4xy + 4y² − 1, y la web y la slide llevan los mismos renglones en los pasos 3 y 4.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-49·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D33 «Calcular» (Con números)",
+    "que": "La tarjeta «Calcular» muestra (3 − 1)(3 + 1)(3² + 1) = 80: no calcula nada ni sale del renglón anterior (8(10) = 80), solo repite el problema con su resultado, y no está en la web.",
+    "debe": "Quitar la tarjeta: después del 80 de factor por factor va el Resultado.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-49·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-08",
+    "que": "Para (2y)² Coli dice «más dos ye al cuadrado», que suena a 2y²; justo después (EG-09) dice «más cuatro ye al cuadrado» para 4y², y el alumno oye dos cosas que suenan igual de distinto valor.",
+    "debe": "«[fast] Es el cuadrado del primero, más el doble producto, dos por equis por dos ye, más dos ye, todo al cuadrado.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-49·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-11",
+    "que": "«Equis vale dos y ye vale uno.» lo dice como si fuera dato del problema, pero son valores que se escogen para comprobar.",
+    "debe": "«Para comprobar, se toma equis igual a dos y ye igual a uno. [pause] En el producto original, cada letra se cambia por su valor.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-49·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo paso a paso, comentario de «Comprobar») · EG-24",
+    "que": "«Si es x² + 4xy + 4y² − 1, con x = 2, y = 1 los dos deben dar 15.» queda enredada: «Si es» no dice qué es, y falta la coma antes de «los dos»; Coli la lee igual.",
+    "debe": "«Si el producto es x² + 4xy + 4y² − 1, con x = 2, y = 1, los dos deben dar 15.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-49·05"
+   }
+  ],
+  "ALG-56": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (ejemplo paso a paso, pasos 1 a 3)",
+    "que": "El renglón 2(x³ + x² − 9x − 9), resultado de «Sacar el factor común», no sale en la web: el paso 2 «Agrupar en parejas» arranca ya agrupado, 2[(x³ + x²) + (−9x − 9)], y en la misma tarjeta hace otro cambio, = 2[x²(x + 1) − 9(x + 1)], con la nota «Se saca −9, con su signo.», que es de sacar el factor de cada pareja y no de agrupar; ese renglón se repite en el paso 3. La slide sí lo trae en orden (D12 a D14).",
+    "debe": "Paso 2 «Agrupar en parejas» sobre 2(x³ + x² − 9x − 9); paso nuevo «Factorizar cada pareja» sobre 2[(x³ + x²) + (−9x − 9)] con la nota «Se saca −9, con su signo.»; luego «Sacar el paréntesis común» sobre 2[x²(x + 1) − 9(x + 1)].",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-56·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 4 «Factorizar la diferencia» y paso 5 «Comprobar»)",
+    "que": "De 2(x + 1)(x² − 9) se pasa directo a 2(1 + 1)(1 + 3)(1 − 3): la factorización 2(x + 1)(x + 3)(x − 3), que es donde se sustituye, no se ve antes de comprobar (sale hasta el Resultado); la slide sí la muestra antes (D16).",
+    "debe": "El paso «Comprobar» arranca con 2(x + 1)(x + 3)(x − 3) y de ahí sustituye x = 1.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-56·02"
+   }
+  ],
+  "ALG-58": [
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (S3, «Con factor común»); igual en D4",
+    "que": "El ejemplo no muestra lo que anuncia la frase «Cada término tiene que ser un cubo, o volverse cubo al sacar el factor común»: en 64a⁶ + 8b³ los dos términos ya son cubos (64a⁶ = (4a²)³, 8b³ = (2b)³), así que el 8 no se saca para volverlos cubos, y el alumno puede creer que 64a⁶ no es un cubo.",
+    "debe": "Un ejemplo donde un término solo se vuelve cubo al sacar el factor, como 16a⁶ + 2b³ = 2(8a⁶ + b³), o decir que el 8 se saca para que la factorización quede completa.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-58·01"
+   }
+  ],
+  "ALG-62": [
+   {
+    "pieza": "slide",
+    "donde": "D34 (Leer un dato, paso 5)",
+    "que": "La tarjeta «Restar b de a» muestra «a − b = 3 − 2», que es la sustitución de los valores; la resta (= 1) no aparece hasta «Resultado».",
+    "debe": "Título que nombre lo que se ve («Sustituir a y b»), o que la tarjeta muestre la resta hecha; Coli ya lo dice así: «Se ponen esos valores: tres menos dos».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-62·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D29 a D35 (Leer un dato del resultado)",
+    "que": "El problema (D28) es «(x² − 9)/(x² − x − 6) = (x + a)/(x + b)», pero el paso 0 solo trae la fracción de la izquierda; la forma (x + a)/(x + b) ya no se ve en ningún paso, y «Comparar» (D33, nota «El número de arriba y el de abajo») compara contra algo que no está en pantalla.",
+    "debe": "Paso 0 con la igualdad completa del problema, o la tarjeta «Comparar» con (x + 3)/(x + 2) = (x + a)/(x + b) antes de a = 3 y b = 2.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-62·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03/04 (S4, renglón «abajo, conjugados») y web-04 (S5, «arriba, conjugados»); D25 nota «Abajo: Los conjugados.»",
+    "que": "El mismo caso se llama «diferencia de cuadrados» en S2 y S3, y «conjugados» en S4 y S5, mientras Coli dice «diferencia de cuadrados» (S4-07, S5-04); la nota de D25 es solo «Los conjugados.».",
+    "debe": "Leyendas «abajo, diferencia de cuadrados» y «arriba, diferencia de cuadrados», y la nota de D25 igual o quitada.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-62·03"
+   }
+  ],
+  "ALG-69": [
+   {
+    "pieza": "slide",
+    "donde": "D27 (título)",
+    "que": "«Con la x² negativa» dice algo falso: x² nunca es negativa; lo negativo es el signo que lleva (la web: «Si la x² lleva un menos»; Coli: «Si la equis al cuadrado lleva un menos»).",
+    "debe": "«Cuando la x² lleva un menos».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-69·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-19",
+    "que": "«La altura a los te segundos: por eso se llama hache.» da una razón falsa en español: «altura» no empieza con h (la h viene de «height», en inglés).",
+    "debe": "«Hache es la altura a los te segundos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-69·02"
+   }
+  ],
+  "ALG-70": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (Ejemplo paso a paso, paso 6 «Comprobar»); igual en slide D55",
+    "que": "La comprobación usa y = 4 e y = −2 sin ningún renglón que las saque de y = 10 − 3x (solo Coli las dice de palabra en EG-14 y EG-16), y «2² + 4²» con el comentario «Si son 2 y 4…» se lee como si se sumaran los cuadrados de las dos soluciones x = 2 y x = 4.",
+    "debe": "Antes de los cuadrados, la y de cada x en pantalla («y = 10 − 3(2)», «= 4»; «y = 10 − 3(4)», «= −2») y luego cada pareja (2, 4) y (4, −2) en x² + y².",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-70·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 y D2 (portada e índice); en la web, S1 «Cambio de variable · Ver» (web-01)",
+    "que": "El título empieza con «Cambio de variable», pero la slide no tiene ninguna lámina ni tema del índice con él y en la web solo va en una caja cerrada al final de S1, aunque Coli sí lo explica (S1-12, S1-13).",
+    "debe": "O el cambio de variable entra visible en S1 (y en la slide), o sale del título de la lección.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-70·02"
+   }
+  ],
+  "ALG-73": [
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1 «Un radical abajo», tercer renglón)",
+    "que": "La leyenda dice «arriba √6, abajo 3», pero arriba quedó 6√6; Coli lo repite en S1-14 («Arriba raíz de seis, abajo tres»).",
+    "debe": "Leyenda «arriba 6√6, abajo 3»; Coli: «Arriba seis raíz de seis, abajo tres, ya sin radical.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-73·01"
+   }
+  ],
+  "GEO-15": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, nota «La regla de la altura»)",
+    "que": "La nota repite el teorema que ya está arriba en «La fórmula», pero con otras letras: «Con trozos de a y b en la hipotenusa: h² = ab», cuando toda la sección usa h² = mn (y A ya es el nombre de un vértice).",
+    "debe": "Quitar la nota (N3): la fórmula ya está escrita como «Teorema de la altura: h² = mn» en el cuadro de arriba.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-15·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 2 «Elevar al cuadrado»)",
+    "que": "La tarjeta vuelve a mostrar 12² = 9x, igual que el paso 1, con «= 9x» en gris fijo; 144 = 9x nunca sale en tinta (aparece ya en gris arriba del paso 3), mientras la slide (D12) sí muestra 144 = 9x en esa tarjeta.",
+    "debe": "Como el paso 3: 12² = 9x en gris arriba y debajo, en tinta, 144 = 9x; sin gris fijo en un trozo de la cuenta (B2).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-15·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 4 «Comprobar»)",
+    "que": "El comentario «Si x = 16, por 9 debe dar la altura al cuadrado.» queda cortado: no dice qué es lo que se multiplica por 9.",
+    "debe": "«Si x = 16, los dos lados deben dar 144.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-15·03"
+   }
+  ],
+  "GEO-22": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, «Los datos»)",
+    "que": "Los datos dicen «Base: b = 6» y «Altura: h = 8», pero la figura marca 8 cm en el lado de abajo (la base) y 6 cm en el lado vertical (la altura); la sustitución «d² = 6² + 8²» sigue el dato equivocado.",
+    "debe": "«Base: b = 8», «Altura: h = 6» y «d² = 8² + 6²» (o cambiar las cotas de la figura para que coincidan con los datos).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-22·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-23, S3-24, S3-05",
+    "que": "Coli dice «la base, be, es seis; la altura, hache, es ocho», al revés de la figura (base de 8 cm, altura de 6 cm).",
+    "debe": "S3-23: «Los datos: la base, be, es ocho;» · S3-24: «la altura, hache, es seis.» · S3-05: «con be igual a ocho y hache igual a seis: de al cuadrado es ocho al cuadrado más seis al cuadrado.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-22·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 2 «Sacar r²» → paso 3)",
+    "que": "El renglón «r² = 32» no aparece en ninguna tarjeta de la web: el paso 2 «Sacar r²» muestra otra vez «πr² = 32π» y el paso 3 ya muestra «d = 2r»; luego el paso 5 usa el 32 sin que se haya visto. La slide sí lo tiene (D9).",
+    "debe": "Que la web muestre «r² = 32» como la slide (D9), sin saltarse el renglón.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-22·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06/web-07 (ejemplo, paso 6 «Comprobar»)",
+    "que": "El comentario dice «Si el área es 64, la diagonal del lado 8 debe ser 2r», pero la cuenta calcula la diagonal al cuadrado (8² + 8² = 128 = 4(32)), no la diagonal; «la diagonal del lado 8» no tiene sentido (un lado no tiene diagonal) y el lado 8 aparece sin decir de dónde sale (√64).",
+    "debe": "Que el primer renglón diga qué se comprueba (por ejemplo «d² = 8² + 8²») y el comentario: «Si el área es 64, el lado mide 8 y d² debe dar (2r)² = 4(32).»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-22·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D7 a D17 (paso 0, columna izquierda y tarjeta «Planteamiento»)",
+    "que": "El planteamiento dice «círculo: 32π  A = ?»: no dice que 32π es el área del círculo (podría leerse como su circunferencia) y la A no dice de qué figura es.",
+    "debe": "«Área del círculo: 32π» y «Área del cuadrado: ?» (o con sus letras, como en «Los datos»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-22·05"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, títulos de los pasos 2 y 5)",
+    "que": "Los títulos en mayúsculas convierten la variable r en R: «SACAR R²», «SUSTITUIR R²» (en la slide dice «Sacar r²»). R es otra letra.",
+    "debe": "Que la letra de una variable dentro de un título no pase a mayúscula: «SACAR r²», «SUSTITUIR r²».",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-22·06"
+   }
+  ],
+  "GEO-23": [
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, frase de entrada; Coli la repite en S1-02)",
+    "que": "«Contar baldosas es dividir cada lado entre la baldosa» divide una longitud entre una pieza y deja fuera la multiplicación; la slide D3 sí dice «y se multiplica».",
+    "debe": "«Contar baldosas es dividir cada lado del piso entre el lado de la baldosa y multiplicar.» (igual en S1-02).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-23·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S2, «Con cualquier lado», renglón «1.44 − 1 = 0.44»)",
+    "que": "«1.44 − 1 = 0.44 | lo que crece» resta coeficientes y pierde la x²: lo que crece es 0.44x², y el «1» (la x² de antes) no está escrito en ningún renglón; solo lo dice Coli.",
+    "debe": "«1.44x² − x² = 0.44x²» y después «0.44 = 44 %».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-23·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, Resultado); igual en D5",
+    "que": "La pregunta es «¿cuál tiene el área más grande?», pero el recuadro verde da un área, «100 cm²» (en D5, «100»), no el rectángulo.",
+    "debe": "Que el recuadro diga cuál («el cuadrado de 10 cm por 10 cm») y la frase dé su área, o que la pregunta sea «¿cuál es el área más grande?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-23·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 6 «Comprobar»); igual en D16",
+    "que": "La comprobación arranca en «8² − 5²» sin el renglón que sustituye x = 5 en el problema: el 8 (5 + 3) no sale de ninguna cuenta.",
+    "debe": "Primer renglón «(5 + 3)² − 5²», luego «= 8² − 5²», «= 64 − 25», «= 39 ✓» (E8, C3).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-23·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5",
+    "que": "Todo va sin unidades: «perímetro de 40», «área 75», «área 100» y el recuadro verde «100», cuando la web dice 40 cm y 100 cm².",
+    "debe": "«perímetro de 40 cm», «área 75 cm²», «área 100 cm²» y el resultado «100 cm²», como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-23·05"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (enunciado)",
+    "que": "«El lado de un cuadrado crece 3 cm, y su área, 39 cm².» se puede leer como que el área mide 39 cm²; la web dice «su área aumenta 39 cm²».",
+    "debe": "«Si el lado de un cuadrado aumenta 3 cm, su área aumenta 39 cm².», igual que la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-23·06"
+   }
+  ]
+ }
+}

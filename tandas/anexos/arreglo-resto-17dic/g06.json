@@ -1,0 +1,381 @@
+{
+ "grupo": "g06",
+ "lecciones": {
+  "ALG-67": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo paso a paso, paso 5 «Igualar cada factor»)",
+    "que": "El renglón factorizado 0 = (x − 5)(x + 2) no sale en ningún paso de la web: el paso 4 «Factorizar» muestra 0 = x² − 3x − 10 y el paso 5 «Igualar cada factor» ya trae x − 5 = 0, x = 5, x + 2 = 0, x = −2 (iguala y despeja en una sola tarjeta); Coli lo lee igual en EG-10 («equis menos cinco por equis más dos, igual a cero») y la slide sí lo tiene (D32, 2.1).",
+    "debe": "El paso 5 «Igualar cada factor» muestra 0 = (x − 5)(x + 2), y despejar va en su propio paso (x − 5 = 0, x + 2 = 0 → x = 5, x = −2), con los mismos renglones que la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-67·01"
+   }
+  ],
+  "ALG-68": [
+   {
+    "pieza": "web",
+    "donde": "web-08 (Ejemplo paso a paso, pasos 4 y 5)",
+    "que": "Del paso 4 «Factorizar» (h² + 4h − 60 = 0) se salta al paso 5, que ya trae h + 10 = 0, h = −10, h − 6 = 0, h = 6: nunca aparece (h + 10)(h − 6) = 0, que sí está en la slide (D46) y que Coli lee en EG-07; además el paso 5 junta igualar a cero y despejar los dos factores.",
+    "debe": "Un paso con (h + 10)(h − 6) = 0 (el de «Igualar cada factor a cero») antes de las candidatas, con los mismos renglones que la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 y D22",
+    "que": "La slide nunca dice qué es la letra: D3 no trae «Si el primero es n, el siguiente par es n + 2» ni D22 «Si el corto es x, el largo es x + 2» (la web sí), y D4 y D23 arrancan con n(n + 2) = 120 y x² + (x + 2)² = 10² sin que se sepa qué son n y x.",
+    "debe": "La frase que define la letra en la tarjeta del problema, igual que en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02, web-03, web-04 y web-05 (S2, S3, S4 y el jardín de S6)",
+    "que": "Los enunciados no preguntan nada: «Un rectángulo tiene de largo x + 5 y de ancho x − 2. Su área es 60.», el de las dos áreas, el de Pitágoras y el del jardín terminan sin pregunta (en la slide, D12 y D22 solo la ponen como «se busca» en los datos), mientras S1, S5 y el ejemplo sí la traen.",
+    "debe": "Cada enunciado con su pregunta: «¿Cuánto miden el largo y el ancho?», «¿Cuánto mide cada cateto?», «¿Cuánto mide el ancho del camino?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (S6, el auto)",
+    "que": "El problema del auto usa v desde el primer renglón (120/v − 120/(v + 20) = 1) sin decir en pantalla qué es v ni qué se busca; solo Coli dice «Con la velocidad ve» (S6-34).",
+    "debe": "«Un auto recorre 120 km. A 20 km/h más, tardaría 1 hora menos. ¿A qué velocidad va?» y la letra definida: «Con la velocidad v, …».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D21",
+    "que": "El Resultado del rectángulo no trae la frase que responde («El rectángulo mide 12 de largo y 5 de ancho.», que sí está en la web); en su lugar va el error común «dar la incógnita como respuesta» en la franja verde y con palomita, como si fuera lo correcto.",
+    "debe": "Franja verde con «El rectángulo mide 12 de largo y 5 de ancho.»; el error común, si se queda, aparte y con su estilo de error.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·05"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D41",
+    "que": "El enunciado y los datos del ejemplo no son los de la web: la slide dice «Un triángulo de 30 cm² tiene base h + 4. ¿Cuánto mide la altura h?» con cuatro datos (área, base, altura, se busca); la web y Coli (EG-17 a EG-20) dicen «Un triángulo tiene 30 cm² de área, y su base mide 4 cm más que su altura h. ¿Cuánto mide la altura?» con dos datos.",
+    "debe": "El mismo enunciado y los mismos datos que la web (E10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-68·06"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 y web-07 (S6)",
+    "que": "Los rótulos en mayúsculas cambian la letra: «SE COMPRUEBA CON X = 2» y «SE COMPRUEBA CON V = 40», cuando la incógnita es x y v.",
+    "debe": "«SE COMPRUEBA» solo (como en S1, S2 y S4), o la letra como fórmula en minúscula: «Se comprueba con x = 2».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-68·07"
+   }
+  ],
+  "ALG-71": [
+   {
+    "pieza": "slide",
+    "donde": "D39 a D44 (S5, comprobación de los dos candidatos)",
+    "que": "La comprobación de S5 arranca otro paso a paso: el renglón 0 del historial pasa a ser «√16 = 4» en lugar de √(x + 10) = x − 2, la numeración vuelve a 0, la tarjeta 0 se titula solo «Calcular» con franja y número rosas (sus hermanas son azules) y el «Resultado x = 6» (D44) queda bajo un problema que dice √16 = 4; el primer paso a paso (D32 a D38) se corta en «Comprobar con 6» sin resultado.",
+    "debe": "Un solo paso a paso con √(x + 10) = x − 2 en el renglón 0 que siga con los pasos de la comprobación (o en partes con nombre, «Resolver» y «Comprobar», como S6), del mismo color y sin la tarjeta «Calcular».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-71·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D8, D20, D29, D56 y D65 (última tarjeta de cada comprobación)",
+    "que": "La cuenta hace más de lo que dice el título: «Sacar la raíz» muestra 7 + 3 = 10 (D8), «Sacar la raíz cúbica» −2 + 5 = 3 (D20), «Sacar las raíces» 3 + 2 = 5 (D56) y «Multiplicar» 8 − 1 = 7 (D65) ya traen también la suma o la resta, y «Sumar dentro» √25 = 5 (D29) ya saca la raíz; la web los tiene en dos renglones (= 7 + 3 y = 10; = √25 y = 5; = 8 − 1 y = 7). Además «Multiplicar» es una sola palabra y no dice qué se multiplica.",
+    "debe": "Cada tarjeta solo con el resultado de su paso (7 + 3, −2 + 5, √25, 3 + 2, 8 − 1) y una tarjeta más para el último renglón (= 10, = 3, = 5, = 5, = 7), como en la web; «Multiplicar» con 2 a 5 palabras («Multiplicar 2 por 4»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-71·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D51 (S6, paso 2.1 «Aislar el otro radical»)",
+    "que": "El título dice «Aislar el otro radical», pero la tarjeta muestra 10√x = 20, con la raíz todavía multiplicada por 10; queda sola hasta el paso siguiente, «Dividir entre 10» (√x = 2).",
+    "debe": "Un título que nombre lo que se hace en esa tarjeta, por ejemplo «Pasar el radical a un lado» o «Sumar 10√x y restar 5».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-71·03"
+   }
+  ],
+  "GEO-01": [
+   {
+    "pieza": "slide",
+    "donde": "D17-D18 (2.5 «Dividir entre 2» → 2.6 «Comprobar»)",
+    "que": "La slide nunca hace la división: 2.5 termina en «y = 80°/2» y la tarjeta siguiente ya comprueba con «40° + 40° + 100°»; el 40° no sale de ninguna tarjeta anterior (la web sí trae el renglón «= 40°»).",
+    "debe": "Agregar la tarjeta «y = 80°/2 ↓ y = 40°» («Hacer la división») antes de «Comprobar»; como la parte 2 pasaría a 7 pasos, «Comprobar» va como parte propia (C28).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-01·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D13-D19 (parte «2. Despejar y») y web-06 (título del paso 5 «DESPEJAR Y»)",
+    "que": "La y del título va como letra normal: en «Despejar y» se lee como la conjunción, y en la web, en mayúsculas, sale «DESPEJAR Y», que es otra letra.",
+    "debe": "La y como letra matemática en cursiva y en minúscula (\\(y\\)), o «Despejar la y».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-01·02"
+   }
+  ],
+  "GEO-02": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, paso 3 «Entre las dos manecillas hay 120°»); igual en slide D6 («Entre las dos: 120°»)",
+    "que": "El paso solo repite «120°»: no se ve la resta de las dos posiciones (minutero en 0°, horario en 120°) de la que sale el ángulo, como sí se hace en el ejemplo con 180° − 105°.",
+    "debe": "«120° − 0°» y debajo «= 120°».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-02·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-22",
+    "que": "«hay que ver cuántas horas las separan y dónde quedó la corta a la media hora»: anuncia un método que no se usa (los pasos ubican cada manecilla en grados desde el 12 y restan) y llama «la corta» al horario.",
+    "debe": "«Nos piden el ángulo entre las manecillas: [pause] el minutero quedó en el seis, y el horario ya pasó del tres.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-02·02"
+   }
+  ],
+  "GEO-03": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (ejemplo, paso 5, comentario)",
+    "que": "«B es el más grande.» (y Coli en EG-20) se afirma cuando A todavía no se ha calculado, sin decir por qué.",
+    "debe": "Dar la razón: en pantalla «Pasa de 90°: es el más grande.» y en Coli «Noventa y dos pasa de noventa, así que A no llega a noventa: B es el más grande.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-03·01"
+   }
+  ],
+  "GEO-04": [
+   {
+    "pieza": "slide",
+    "donde": "D12 («Comprobar»)",
+    "que": "La lámina muestra «60° + 30° = 90° ✓» sin decir de dónde salen el 60° y el 30°: en ninguna lámina aparecen a = 120° y b = 60° (la web sí lo dice: «Si siempre es 90°, con 120° y 60° también debe dar 90°.»).",
+    "debe": "La nota «Si…» de la web (o «Si a = 120° y b = 60°…») y el renglón «120°/2 + 60°/2» antes de «60° + 30°».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-04·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (figura «Pegados: suman 180°»; igual en web-01)",
+    "que": "Coli dice (S1-13) que «los arcos iguales dicen que miden lo mismo», pero en la figura de al lado el 124° y la y llevan cada uno un arco sencillo, igual que si midieran lo mismo (124° y 56°).",
+    "debe": "Marcar distinto los ángulos que no son iguales (o quitar de Coli la regla de los arcos y decir solo que están enfrente).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-04·02"
+   }
+  ],
+  "GEO-05": [
+   {
+    "pieza": "web",
+    "donde": "web-08 (ejemplo guiado, paso 3 «Despejar x» y paso 4 «Calcular el agudo»)",
+    "que": "El paso «Despejar x» solo muestra «40 = 2x» y el renglón «x = 20» no sale en ninguna tarjeta: el paso 4 ya sustituye un 20 que nunca se escribió («= 3(20) + 10»), aunque Coli dice «Equis vale veinte» (EG-22) y la slide D14 sí lo trae.",
+    "debe": "El paso «Despejar x» lleva «40 = 2x» y debajo «x = 20» (o el paso siguiente arranca con «x = 20»), como la slide D14.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-05·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07 y web-08 (ejemplo guiado, títulos de los pasos 2 y 3)",
+    "que": "Los títulos en mayúsculas cambian la variable: «JUNTAR LAS X», «DESPEJAR X», cuando la incógnita es x minúscula.",
+    "debe": "La x se queda minúscula en el título («JUNTAR LAS x», «DESPEJAR x») o el título va sin versalitas.",
+    "regla": "ortografía",
+    "alcance": "general",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-05·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-08",
+    "que": "«El cuadradito del dibujo marca ese recto»: el cuadradito está a la izquierda de L3, y el recto que llenan equis y el setenta está a la derecha.",
+    "debe": "«El cuadradito del dibujo marca que L tres es perpendicular a L dos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-05·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-24",
+    "que": "«Nos piden el ángulo.» no dice cuál: la pregunta es por cada ángulo obtuso, el del signo de interrogación; y «así que miden lo mismo» adelanta el paso 1, que EG-05 vuelve a decir.",
+    "debe": "«Nos piden cada ángulo obtuso, el que marca el signo de interrogación. [pause] A y be son alternos internos entre las paralelas.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-05·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S6-23",
+    "que": "«Primero hay que ver qué pareja forman A y be con la transversal»: A (arriba a la derecha en L1) y B (arriba a la izquierda en L2) no son ninguna de las cuatro parejas con nombre y Coli nunca dice cuál; lo que decide es un arco contra dos (S6-04).",
+    "debe": "«Nos piden ye. [pause] Primero hay que ver si A y be son iguales o suman ciento ochenta.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-05·05"
+   }
+  ],
+  "GEO-06": [
+   {
+    "pieza": "slide",
+    "donde": "D1",
+    "que": "La portada dice «Al final enseña el ángulo exterior», pero el exterior es la sección 3 y después viene «Con una razón» (así lo pone el índice D2); además no menciona la razón, que Coli sí nombra en AP-02, y repite «enseña… enseña».",
+    "debe": "Que diga lo que dice Coli: «Los tres ángulos de un triángulo siempre suman 180°. Esa suma sirve también en el isósceles y con una razón, y da un atajo para el ángulo exterior.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-06·01"
+   }
+  ],
+  "GEO-07": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3 «De la suma a los lados», frase debajo del recuadro verde «n = 9 lados»)",
+    "que": "La frase del resultado dice «Con la suma de sus ángulos se sabe cuántos lados tiene el polígono.»: no contesta «¿Cuántos lados tiene?». Coli (S3-07) dice otra cosa: «Así, el polígono tiene nueve lados».",
+    "debe": "«El polígono tiene 9 lados.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-07·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, columna «Cada ángulo exterior»); también slide D4 y Coli S2-12 y S2-09",
+    "que": "Coli presenta la columna del exterior como «Otra forma» y dice «Con ellos la cuenta es más corta», pero la columna termina en «= 60°» (y) y nunca llega a los 120° que pide la pregunta de la baldosa.",
+    "debe": "Agregar el renglón que regresa al interior («x = 180° − 60°», debajo «= 120°»), o que Coli no la presente como otra forma de sacar el ángulo de la baldosa.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-07·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, columna «Cada ángulo interior»); Coli S2-04",
+    "que": "Frase sin verbo: «En el hexágono regular, la suma, entre el número de ángulos.»; no dice que eso es lo que mide cada ángulo.",
+    "debe": "«En el hexágono regular, cada ángulo es la suma entre el número de ángulos.» (y Coli igual)",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-07·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (frase de entrada)",
+    "que": "«Con n lados hay n(n − 3) ÷ 2.» no dice qué hay: le falta «diagonales».",
+    "debe": "«Con n lados hay n(n − 3)/2 diagonales.» (la fracción como fórmula, C24).",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-07·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-09 (y el mismo texto en web-02, S1)",
+    "que": "«Las que salen parten el polígono en dos triángulos menos que lados»: al oído se entiende primero «en dos triángulos».",
+    "debe": "«Las que salen parten el polígono en tantos triángulos como lados, menos dos.» (y lo mismo en la pantalla, K2)",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-07·05"
+   }
+  ],
+  "GEO-08": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 3, «Elegir el mayor entero»)",
+    "que": "La tarjeta «Elegir el mayor entero» muestra otra vez «8 < x < 26» y el renglón «x = 25» no sale en ningún paso de la web: el 25 aparece por primera vez en «Comprobar»; la slide D12 sí trae «x = 25».",
+    "debe": "El paso 3 muestra «x = 25», igual que D12.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-08·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (y AP-01)",
+    "que": "«Un triángulo tiene dos nombres… Esta lección enseña los seis. Luego enseña cuándo…»: «los seis» no dice seis qué (acaba de decir «dos nombres») y repite «enseña»; además Coli dice otra cosa («Verás los seis, y cuándo…»).",
+    "debe": "«Un triángulo tiene dos nombres: uno por sus lados y otro por sus ángulos. Hay seis en total, y al final se ve cuándo tres medidas forman un triángulo.», y Coli lo lee igual.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-08·02"
+   }
+  ],
+  "GEO-10": [
+   {
+    "pieza": "guion",
+    "donde": "S3-18 a S3-20 (dibujos de la tabla de ternas)",
+    "que": "Sobre los tres dibujos de la tabla, Coli dice «Nos preguntan si es rectángulo: tres, cuatro y cinco», pero ahí nadie pregunta eso (los tres llevan marcado el ángulo recto); S3-19 y S3-20 solo repiten «Cinco, doce y trece» y «Ocho, quince y diecisiete», ya dichos en S3-04, sin decir qué ver en la figura (K35).",
+    "debe": "S3-18 «En cada dibujo, el número mayor va en la hipotenusa: el cinco en el de tres, cuatro y cinco.» · S3-19 «El trece en el de cinco, doce y trece.» · S3-20 «Y el diecisiete en el de ocho, quince y diecisiete.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-10·01"
+   }
+  ]
+ }
+}

@@ -1,0 +1,348 @@
+{
+ "grupo": "g02",
+ "lecciones": {
+  "ARI-17": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso «Comprobar en pesos», comentario)",
+    "que": "«Si quedan $600, quitar renta y comida a $1,200 debe dejar 600.» pone el signo de pesos en dos cantidades y en la última no.",
+    "debe": "«Si quedan $600, quitar renta y comida a $1,200 debe dejar $600.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-17·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S5-11",
+    "que": "«El perímetro es dos veces el largo más el ancho» se oye como dos por el largo, más el ancho; la pantalla dice 2(5/2 + 3/2).",
+    "debe": "«El perímetro es dos veces la suma del largo y el ancho: [pause] cinco medios más tres medios da ocho medios.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-17·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-21 (y el comentario de la web «Queda ¾ del resto.», web-06)",
+    "que": "«Queda tres cuartos del resto» no concuerda: son tres cuartos los que quedan, y el resto de la lección dice «quedan dos sextos», «quedan tres».",
+    "debe": "«Quedan tres cuartos del resto: [pause] por eso se multiplica por tres cuartos.» (y en pantalla, «Quedan ¾ del resto.»)",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-17·03"
+   }
+  ],
+  "ARI-18": [
+   {
+    "pieza": "slide",
+    "donde": "D5 (columna «Se busca el total»)",
+    "que": "La slide pone «100 ÷ 0.4 = 250» en un solo renglón y se salta el «= 1,000 ÷ 4» que trae la web y que Coli lee en S3-13 («mil entre cuatro»).",
+    "debe": "La misma cadena que la web: «100 ÷ 0.4», «= 1,000 ÷ 4», «= 250».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-18·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 4, «Comprobar con la parte»)",
+    "que": "El comentario «Si la parte es 15, entonces 30 % de 50 debe dar 15» arranca de lo que se va a comprobar, no de los resultados, y la cuenta «0.3(50) = 15» es la misma del paso «Buscar la parte» (no comprueba nada nuevo).",
+    "debe": "«Si el porcentaje es 30 % y el total es 50, la parte debe dar 15.», con la comprobación saliendo de los resultados de las preguntas 2 y 3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-18·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 3, «Buscar el total»)",
+    "que": "El comentario «La parte entre el decimal.» no dice qué decimal; lo que se divide es la parte entre el porcentaje escrito como decimal (así lo dice Coli en EG-13).",
+    "debe": "«La parte entre el porcentaje en decimal.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-18·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (frase de arriba)",
+    "que": "«Aumentar una cantidad un porcentaje es sumarle…» no lleva «en», mientras que la web y Coli (S4-03) dicen «en un porcentaje».",
+    "debe": "«Aumentar una cantidad en un porcentaje es sumarle ese porcentaje de ella, y disminuirla es restárselo.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-18·04"
+   }
+  ],
+  "ARI-19": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Resultado); igual en D12",
+    "que": "La pregunta pide dos cosas (el precio original y el porcentaje que tiene que subir), pero el recuadro verde solo muestra «25 %»; el $1,500 queda únicamente en la frase verde.",
+    "debe": "Que el resultado lleve los dos valores que se piden ($1,500 y 25 %), o que la pregunta pida solo la subida.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-19·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (paso 1 «Deshacer la bajada», comentario)",
+    "que": "«Bajar 20 % es por 0.8.» se lee cortado; Coli dice «es multiplicar por cero punto ocho».",
+    "debe": "«Bajar 20 % es multiplicar por 0.8.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-19·02"
+   }
+  ],
+  "ARI-20": [
+   {
+    "pieza": "slide",
+    "donde": "D4 (Error común: «sacar el 40 % del total»)",
+    "que": "«El 40 % del resto es de 680, no de 800.» se lee como si el 40 % del resto valiera 680, cuando 680 es el resto y su 40 % es 272.",
+    "debe": "«El 40 % se toma de 680, no de 800.» (como dice Coli en S2-12: «se toma de lo que queda»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-20·01"
+   }
+  ],
+  "ARI-21": [
+   {
+    "pieza": "slide",
+    "donde": "D7 (Error común) y web-03 S4 (párrafo final)",
+    "que": "«Mezclar al 10 % y al 25 % no da el promedio» y «no es el promedio de los porcentajes» se dicen en general, pero con los mismos litros de cada una sí da el promedio; lo que falla es promediar cuando las cantidades son distintas.",
+    "debe": "Atarlo al caso: «Con 40 L al 10 % y 20 L al 25 % no da el promedio, 17.5 %: la que tiene más litros cuenta más.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-21·01"
+   }
+  ],
+  "ARI-25": [
+   {
+    "pieza": "slide",
+    "donde": "D7",
+    "que": "La lámina se titula «Pasar a notación científica» y abre con «El punto del coeficiente va después de su primer dígito distinto de 0…», pero sus tres tarjetas van al revés, de la notación al número completo («5.2 × 10⁴ = 52000.», «3.6 × 10⁻³ = 0.0036», «Si faltan dígitos, se agregan ceros: 2.05 × 10⁻⁴ = 0.000205»). La web y Coli (S2-06) presentan esa misma parte como «Para escribir el número completo, el punto del coeficiente da los brincos que dice el exponente…».",
+    "debe": "Título y frase como en la web: «Escribir el número completo» y «El punto del coeficiente da los brincos que dice el exponente: a la derecha si es positivo, a la izquierda si es negativo».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-25·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-26",
+    "que": "«diez al cuadrado lleva dos ceros: vale cien, dividido entre diez;»: en voz se oye «cien dividido entre diez», que daría diez.",
+    "debe": "«vale cien: mil entre diez;»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-25·02"
+   }
+  ],
+  "ARI-27": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (tarjeta derecha)",
+    "que": "La tarjeta se titula «Sin repetir y en cualquier orden», pero solo enseña el orden ({3, 1, 2} = {1, 2, 3} y «El orden no cambia el conjunto.»); nada muestra que un elemento no se repite.",
+    "debe": "O se agrega el renglón de la repetición (por ejemplo {1, 1, 2} = {1, 2}) o el título dice solo «En cualquier orden».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-27·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (sección 2, bloque de A y B)",
+    "que": "La frase dice «En la tabla, U es el conjunto universal, y A y B son dos conjuntos dentro de él:», pero el bloque de abajo solo trae A = {1, 2, 3} y B = {2, 3, 4}; U = {1, 2, 3, 4, 5} no aparece hasta el cuarto renglón de la tabla, aunque el dibujo de Venn ya lo usa.",
+    "debe": "El bloque abre con U = {1, 2, 3, 4, 5} y debajo A y B.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ARI-27·02"
+   }
+  ],
+  "ARI-29": [
+   {
+    "pieza": "slide",
+    "donde": "D5 (tarjeta de la cuenta con números)",
+    "que": "La cadena «= 16 + 12 + 10 − 5 − 4 − 3 + 2» sale de la nada: la lámina no trae los datos |A| = 16, |B| = 12, |C| = 10, |A ∩ B| = 5, |A ∩ C| = 4, |B ∩ C| = 3, |A ∩ B ∩ C| = 2 que sí trae la web («Con números»), así que no se sabe qué es cada número.",
+    "debe": "Los siete datos antes de la sustitución, como en la web; si no caben, la cuenta pasa a otra lámina (S10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-29·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-15",
+    "que": "«Nos piden cuántos estudiantes hay» no es la pregunta del problema, que pide cuántos cursan solo una materia (en total hay 81); además vuelve a anunciar el llenado desde el centro, que ya dijo EG-02 y repite EG-04.",
+    "debe": "«Nos piden cuántos estudiantes cursan solo una materia.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ARI-29·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-11 y S3-12",
+    "que": "S3-11 termina con «Con ene elementos:» y S3-12 arranca otra vez con «Con ene elementos hay dos a la ene subconjuntos»: se oye lo mismo dos veces seguidas.",
+    "debe": "S3-12: «Hay dos a la ene subconjuntos: un dos por cada elemento.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ARI-29·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-30 y S2-31",
+    "que": "«porque dos menos uno da una» y «porque tres menos tres más uno da una» mezclan «uno» y «una» (veces) en la misma cuenta.",
+    "debe": "«porque dos menos una da una.» y «porque tres menos tres más una da una.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ARI-29·04"
+   }
+  ],
+  "ALG-01": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 4 «Comprobar»; igual en D8)",
+    "que": "La comprobación no comprueba la traducción: «Si es 3x + 10, con x = 2 debe salir otro número que sin la coma» y el 16 contra 36 solo muestran que 3x + 10 y 3(x + 10) dan distinto, cosa que pasa con cualquier par de expresiones distintas; nunca se sustituye en la frase del problema (E8).",
+    "debe": "Comprobar contra la frase: con x = 2, «el triple de 2, aumentado en 10» da 16, y 3(2) + 10 → = 6 + 10 → = 16 da lo mismo; comentario «Si x = 2, la frase y la expresión deben dar 16.». El 3(2 + 10) = 36 queda como el error de leer sin la coma, no como la comprobación.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-01·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, párrafo debajo de «50 + 7k»)",
+    "que": "«Si la grúa cobró $190, primero se quitan los $50 fijos: quedan 140. Después se divide entre 7, y da 20.» responde una pregunta que nunca se hace y no dice qué es el 20 (los kilómetros); además las dos cuentas van dentro de la oración (C1).",
+    "debe": "Hacer la pregunta («Si la grúa cobró $190, ¿cuántos kilómetros recorrió?»), las cuentas en su bloque (190 − 50 = 140, luego 140 entre 7 = 20) y cerrar con «Recorrió 20 km.».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-01·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-09",
+    "que": "«Sin la palabra que, el orden se invierte» se oye al revés de la regla: sin «que» la expresión va en el orden en que se lee (4 − x); es con «menos que» cuando el orden se invierte (x − 4). Además esa frase no está en pantalla (K12).",
+    "debe": "Cuatro menos un número: al cuatro se le quita el número; el cuatro va primero. (Sin la segunda frase, o: «Con menos que, el orden se invierte; sin el que, va como se lee.»)",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-01·03"
+   }
+  ],
+  "ALG-02": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 5 «Comprobar»)",
+    "que": "La comprobación arranca en «1 + 12» y en «16 − 10 + 7» sin ningún renglón con m = 2 puesto: no se ve de dónde salen el 1, el 12, el 16 y el 10.",
+    "debe": "Antes de cada cadena, la sustitución: «(2² − 4(2) + 5) + (3(2²) − 2 + 2)», «= (4 − 8 + 5) + (12 − 2 + 2)», «= 1 + 12», «= 13»; y «4(2²) − 5(2) + 7», «= 16 − 10 + 7», «= 13».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-02·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 y D5 (fichas de Monomio y polinomio y de Por su número de términos)",
+    "que": "Las fichas dejan el signo afuera («3x», «4m», «2x²», «6», con el «−» suelto entre fichas), aunque la lámina dice «Cada término va entero en su ficha» y «Cada signo va con el término que le sigue, como −3x», y Coli dice «es menos tres equis, no tres equis».",
+    "debe": "Cada ficha con su signo, como en D9–D11: «5x²» «−3x» «+8».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-02·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (tarjeta Polinomio) y web-02 (tabla Por su número de términos)",
+    "que": "Como en la slide, las fichas muestran «3x», «4m», «2x²» y «6» sin su signo, que queda suelto entre fichas; en la tarjeta Polinomio ese signo es un guion corto «-» con letra de texto, no el menos «−».",
+    "debe": "Cada ficha con su signo («−3x», «+8»), escrito con el menos «−» de la fórmula.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-02·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 (tarjeta Polinomio; igual en web-01)",
+    "que": "Con 5x² − 3x + 8 dice «Hay tres: es un polinomio», y la lámina siguiente enseña que tres términos es «Trinomio» y que «con cuatro o más, se dice solo polinomio».",
+    "debe": "«Hay tres: es un trinomio, que también es un polinomio.» (o un ejemplo de cuatro términos si la tarjeta quiere decir solo «polinomio»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-02·04"
+   }
+  ],
+  "ALG-04": [
+   {
+    "pieza": "guion",
+    "donde": "S1-05",
+    "que": "Dice «Menos dos al cuadrado es cuatro», que se oye como −2² (= −4), justo cuando S1-07 de la misma sección enseña que sin paréntesis el cuadrado no alcanza al signo.",
+    "debe": "«Menos dos, entre paréntesis, al cuadrado es cuatro, tres por cuatro es doce, y doce más dos da catorce.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-04·01"
+   }
+  ],
+  "ALG-05": [
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3, «Se suma para obtener» y «Se resta para obtener» con números; igual en D10)",
+    "que": "Las cuentas acaban en «□ = 8 − 5» y «□ = 8 − 3», en negrita y sin hacer, así que la pregunta de entrada «¿Qué le falta a 5 para llegar a 8?» nunca se contesta en pantalla; Coli sí dice «que da tres» (S3-15) y «que da cinco» (S3-16).",
+    "debe": "Un renglón más en cada una, «= 3» y «= 5», y la negrita solo en ese resultado.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-05·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S2, frase de entrada)",
+    "que": "Falta la coma tras la oración de «para»: «Para restar un cuarto menos un sexto buscas común denominador.»",
+    "debe": "«Para restar un cuarto menos un sexto, buscas común denominador.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-05·02"
+   }
+  ]
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "grupo": "g07",
+ "lecciones": {
+  "GEO-12": [
+   {
+    "pieza": "slide",
+    "donde": "D2 (índice) contra D5",
+    "que": "El índice promete «La altura del equilátero y del isósceles», pero ninguna lámina trae el isósceles: D5 «El equilátero» solo resuelve el equilátero de 6 cm.",
+    "debe": "O el índice dice «La altura del equilátero», o se agrega la lámina del isósceles (lados de 25 cm, base de 14 cm, h = 24 cm) que sí tienen la web y Coli (S3-16 a S3-24).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-12·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S3-22",
+    "que": "S3-22 cierra con punto («…catorce por veinticuatro, entre dos.») y S3-23 sigue con «que es trescientos treinta y seis entre dos,»: la frase queda cortada.",
+    "debe": "«Con eso, el área es catorce por veinticuatro, entre dos,»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-12·02"
+   }
+  ],
+  "GEO-13": [
+   {
+    "pieza": "slide",
+    "donde": "D4 (tabla, fila LLL)",
+    "que": "La fila LLL dice «Los tres lados miden lo mismo», que se lee como triángulo equilátero; la web y Coli (S1-10) dicen «los tres lados, iguales a sus parejas».",
+    "debe": "«Los tres lados, iguales a sus parejas» (y en LAL y ALA, «…, iguales a sus parejas»), como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-13·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D4 (subtítulo)",
+    "que": "«Basta una de estas tres parejas de datos»: cada criterio es un trío de datos (tres parejas), no una pareja; la web dice «basta uno de estos tres criterios».",
+    "debe": "«Basta uno de estos tres criterios. Con los tres ángulos iguales no basta: así son semejantes.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-13·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 y web-06 (ejemplo paso a paso, pasos 1 a 5)",
+    "que": "Web y slide usan modelos de tarjeta distintos: en la web «Despejar la altura» muestra h/16 = 1.8/2.4 (la misma cuenta del paso 1) con la nota «La h queda sola.», «Dividir la razón» muestra h = 16(1.8/2.4) con «La razón vale 0.75.», «Calcular la altura» muestra h = 16(0.75), y el renglón h = 12 no sale en ninguna tarjeta; en la slide (D11 a D13) cada título va sobre la cuenta que nombra y h = 12 sí aparece.",
+    "debe": "El mismo modelo y los mismos renglones en web y slide (E10): «Despejar la altura» con h = 16(1.8/2.4), «Dividir la razón» con h = 16(0.75), «Calcular la altura» con h = 12, sin repetir h/16 = 1.8/2.4 en dos tarjetas.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-13·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 y D5 (figura de S2)",
+    "que": "La figura no cuadra con sus medidas: DE (x = 10) se ve casi tan largo como EF (15) y AB (4) casi como BC (6); el triángulo grande sale unas 1.9 veces el chico, no 2.5.",
+    "debe": "Triángulos con razón 2.5 y lados proporcionales (DE dos tercios de EF, AB dos tercios de BC).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-13·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 y D3 (Semejantes), D1 y AP-01",
+    "que": "Lo semejante se presenta como de otro tamaño («Misma forma, otro tamaño», «La diferencia entre congruente y semejante es el tamaño», «aunque no el mismo tamaño»), pero dos figuras congruentes también son semejantes (razón 1); S1-13 sí dice «pueden ser de otro tamaño».",
+    "debe": "«Misma forma; el tamaño puede cambiar» y «aunque no necesariamente el mismo tamaño».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-13·05"
+   }
+  ],
+  "GEO-14": [
+   {
+    "pieza": "slide",
+    "donde": "D10 (paso 1.1 «Tomar la razón de áreas»), igual en web-06 paso 1",
+    "que": "La nota «Va del menor al mayor» acompaña a «k² = 9/4», que es lo del mayor entre lo del menor: choca con el enunciado «en razón 4 : 9» (menor a mayor) y con S1, donde «de la segunda a la primera» es «ocho a seis».",
+    "debe": "«Lo del mayor entre lo del menor.», como las notas de S2 y S3 («mayor entre menor»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-14·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3 «Del área al lado», figura), igual en D5",
+    "que": "El triángulo grande está dibujado como 1.8 veces el chico (la base x se ve de unos 11 cm junto a la de 6 cm), cuando la razón es 4/3 y x mide 8 cm.",
+    "debe": "Dibujar el grande a 4/3 del chico, para que x se vea de 8 cm.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-14·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-14",
+    "que": "Al señalar la figura dice «Nos preguntan qué recorta: el segmento entre los puntos medios corta un triángulo semejante de la mitad», pero lo que se pregunta es el área sombreada, y «de la mitad» suena a medio triángulo (son los lados a la mitad; el área es un cuarto).",
+    "debe": "«Nos piden lo sombreado: el triángulo entero menos el de arriba, que es semejante con los lados a la mitad.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-14·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-05",
+    "que": "«La razón va del menor al mayor: ka al cuadrado es nueve cuartos» dice lo contrario de la fracción (nueve cuartos es mayor entre menor) y del orden del enunciado, «cuatro a nueve».",
+    "debe": "«Lo del mayor entre lo del menor: ka al cuadrado es nueve cuartos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-14·04"
+   }
+  ],
+  "GEO-16": [
+   {
+    "pieza": "web",
+    "donde": "web-04 y web-05 (paso 2, «Sumar los términos con letra»)",
+    "que": "La tarjeta solo repite el renglón del paso 1, b + (2b − 6) + b + b = 50, y nunca muestra 5b − 6 = 50: ese renglón sale por primera vez ya en gris, como cuenta de antes, en el paso 3 (la slide D11 sí lo trae).",
+    "debe": "Debajo del renglón de antes en gris, el resultado del paso: 5b − 6 = 50, como en D11.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-16·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-30",
+    "que": "Dice «Nos piden los lados», pero la pregunta es «¿Cuánto mide la base mayor?».",
+    "debe": "«Nos piden la base mayor. [pause] Tres lados miden be, y la base mayor es dos be menos seis. [pause]»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-16·02"
+   }
+  ],
+  "GEO-17": [
+   {
+    "pieza": "web",
+    "donde": "web-05 y D8 (rótulo de la figura del ejemplo)",
+    "que": "El rótulo «las dos, con la misma área» empieza con minúscula, es una frase cortada y solo describe la figura.",
+    "debe": "Quitarlo, porque los datos ya dicen que las áreas son iguales, o escribir una frase completa con mayúscula que diga qué se busca: «Nos piden la altura h del triángulo: su área es la del rectángulo.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-17·01"
+   }
+  ],
+  "GEO-18": [
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, «Los datos» contra el dibujo)",
+    "que": "«Los datos» dicen «Lado corto: b = 3k» y «Lado largo: h = 4k», pero en el dibujo la base (el lado de abajo) mide 4k y la altura (el lado vertical) 3k: b y h quedan al revés de la figura con la fórmula A = bh.",
+    "debe": "Que la letra cuadre con el dibujo: «Base: b = 4k» y «Altura: h = 3k» (o el dibujo con 3k abajo y 4k de alto), y Coli igual en S2-20 y S2-21.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-18·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "AP-02",
+    "que": "Cierra con «Sirve con un cuadrado, un rectángulo, un trapecio y un jardín.», que mete un jardín en una lista de figuras (el jardín es un rectángulo) y no está en pantalla; además repite la idea de AP-01.",
+    "debe": "«A veces se sabe el área o el perímetro, y se busca un lado. [pause] Es la fórmula al revés: se escribe con la letra y se despeja.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-18·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-05",
+    "que": "«equis por equis más cinco, igual a ochenta y cuatro» se oye como x·x + 5, no como x(x + 5); en el resto de la lección se dice «por la suma» (S3-08, S3-18).",
+    "debe": "«El área es el ancho por el largo: equis por la suma equis más cinco, igual a ochenta y cuatro.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-18·03"
+   }
+  ],
+  "GEO-19": [
+   {
+    "pieza": "web",
+    "donde": "web-07 (paso «Comprobar»); D14",
+    "que": "La comprobación no parte del resultado: «2π(8) = 16π ✓» solo vuelve a probar el radio 8 y el área 64π no aparece en ninguna cuenta, aunque el comentario dice «Si el área es 64π, el radio 8 debe dar la circunferencia del dato»; un error en π(8²) no se notaría.",
+    "debe": "Partir de A = 64π: «π r² = 64π» → «r² = 64» → «r = 8» → «C = 2π(8) = 16π ✓», con el comentario «Si A = 64π, el radio debe dar la circunferencia del dato.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-19·01"
+   }
+  ],
+  "GEO-20": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (Con Pitágoras, paso 2)",
+    "que": "El rótulo dice «Raíz de 144» pero el 144 nunca aparece: de «x² + 5² = 13²» salta a «x = 12»; faltan «x² + 25 = 169», «x² = 169 − 25», «x² = 144» y «x = √144», que la web sí trae.",
+    "debe": "Llevar los renglones intermedios de la web (o partir la lámina) para que el 144 y el 12 salgan de la cuenta anterior.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-20·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (90° es un cuarto)",
+    "que": "«¼(8π)» y «¼(16π)» usan 8π y 16π sin haberlos calculado (faltan «2π(4) = 8π» y «π(4²) = 16π»), y el ¼ sale del título sin la cuenta 90/360 → ¼; además los rótulos nombran la fórmula sin su nombre formal («un cuarto de 2πr»).",
+    "debe": "Los mismos renglones de la web: 90/360 = ¼, C = 2π(4) = 8π, ¼(8π) = 2π, A = π(4²) = 16π, ¼(16π) = 4π, con rótulos «Perímetro del círculo, C = 2πr:» y «Área del círculo, A = πr²:» (partir en dos láminas si no cabe).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-20·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D8 y D9 (ejemplo: Las fórmulas y Planteamiento)",
+    "que": "La misma letra nombra dos áreas distintas: «Las fórmulas» dice «Área del círculo: A = πr²» (que da 144π) y el planteamiento pregunta «A = ?» por el área del sector (36π); Coli dice «Se busca el área, a» (EG-04).",
+    "debe": "Otra letra para el área del sector (por ejemplo «A_s = ?»), distinta de la A del área del círculo.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-20·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S2, Resultado)",
+    "que": "El resultado dice «A = 4π cm²» para el sector, pero en «Las fórmulas» A es el área del círculo («A = πr²», que dio 16π); y el arco va como «arco = 2π cm», con una palabra en lugar de letra.",
+    "debe": "Una letra propia para el área del sector y otra para el arco, distintas de A y C del círculo.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-20·04"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, tabla, renglón Cuerda)",
+    "que": "La celda mezcla puntuación: «une dos puntos del borde. La más larga es el diámetro» tiene punto en medio y ninguno al final, a diferencia de las demás celdas, que son una sola frase sin punto.",
+    "debe": "«une dos puntos del borde; la más larga es el diámetro» (o punto final en todas las celdas).",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-20·05"
+   }
+  ],
+  "GEO-24": [
+   {
+    "pieza": "slide",
+    "donde": "D15 (2.1 «Calcular el volumen»); igual en web-08, paso 4",
+    "que": "La nota se titula «Tres veces la arista» y dice «La arista, tres veces.»: tres veces la arista es 3a (15), no a³ (125); el comentario del paso 4 de la web repite «La arista, tres veces.».",
+    "debe": "Quitar la nota (en un problema con fórmulas no va, E5); si se queda, que diga «La arista al cubo».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-24·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-23",
+    "que": "Coli dice «Nos piden la arista, a», pero la pregunta del ejemplo es «¿Cuánto mide su volumen?» (y EG-04 dice después «Se busca el volumen»).",
+    "debe": "«Para el volumen hace falta la arista, a. [pause] El área total son seis caras como la de enfrente. [pause]»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-24·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-15",
+    "que": "En la sección del cubo, junto a la figura del volumen (un cubo con la base en gris), Coli dice «En el prisma importan la base y la arista, a»: la figura es un cubo, no el prisma.",
+    "debe": "«En el cubo, la base en gris y la arista, a. [pause]»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-24·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-10",
+    "que": "«El volumen es la arista tres veces: cinco al cubo»: «la arista tres veces» es el triple de la arista, no la arista al cubo.",
+    "debe": "«Para el volumen, la arista va al cubo: cinco al cubo,»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-24·04"
+   }
+  ],
+  "GEO-25": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (Las tres piezas del cilindro)",
+    "que": "La lámina solo trae el caso con números («2π(3)² = 18π cm²», «2π(3)(5) = 30π cm²») y nunca escribe las fórmulas 2πr², 2πrh ni 2πr² + 2πrh, que la web enseña con sus tres dibujos y que Coli dice en S1-04 y S1-05.",
+    "debe": "Poner en la slide las tres piezas con su fórmula, como en la web: «Las dos tapas: 2πr²», «La cara de alrededor: 2πrh», «El área total: 2πr² + 2πrh» (en otra lámina si no cabe).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-25·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6 (Sacar la altura)",
+    "que": "La slide plantea un solo cilindro («Un cilindro: radio de 5 cm y cara de alrededor de 50π cm²») y deja fuera el segundo (volumen de 75π cm³, h = 3), que sí resuelven la web y Coli (S4-03, S4-21 a S4-11).",
+    "debe": "Llevar a la slide el mismo problema de dos cilindros con su segundo procedimiento (π(5)²h = 75π → 25πh = 75π → h = 3), en dos láminas si no cabe.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-25·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, Resultado), web-04 (S4, Resultado), web-05 (S5, Resultado)",
+    "que": "La frase bajo el Resultado no contesta la pregunta («Igual que en el prisma.», «Se plantea la fórmula con lo que se sabe…», «Se cuentan solo las caras que existen.»), mientras Coli sí dice una respuesta que no está en pantalla (S2-06 «El volumen mide cuarenta pi…», S4-10/S4-11, S5-10 «La caja lleva ciento veinticuatro…»).",
+    "debe": "La frase del Resultado responde con sus unidades: «El volumen mide 40π cm³.», «El primer cilindro mide 5 cm de alto y el segundo, 3 cm.», «La caja lleva 124 cm² de cartón.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-25·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S4-07",
+    "que": "«con los datos: radio cinco,, igual a setenta y cinco pi.» lleva doble coma.",
+    "debe": "«Se pone el radio, cinco, y se iguala a setenta y cinco pi.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-25·04"
+   }
+  ],
+  "GEO-26": [
+   {
+    "pieza": "web",
+    "donde": "web-04/web-05 (S4, «Las fórmulas» y pasos 1 y 3)",
+    "que": "«Área de una cara: A = bh/2» usa h, que en «Los datos» es la altura de la pirámide (h = 4), pero en el paso 3 entra la apotema 5 «(6)(5)/2»; y b no es ningún dato. Además «B = 6² = 36» usa el área del cuadrado, que no está escrita en «Las fórmulas».",
+    "debe": "Escribir en «Las fórmulas» «Área de la base: B = l²» y «Área de una cara: A = la/2» (lado por apotema entre dos), y sustituir con esas letras.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-26·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D8 (paso 3 «Cuatro caras»)",
+    "que": "«4(15) = 60 cm²»: el 15 no sale de ningún renglón de la lámina; el área de una cara, (6)(5)/2 = 15, no aparece.",
+    "debe": "Poner antes el renglón del área de una cara, «A = (6)(5)/2» → «= 15», y luego «A_caras = 4(15)» → «= 60».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-26·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-19",
+    "que": "«Los pi se cancelan: hay uno en cada lado» va antes de dividir entre cuatro pi, pero el renglón siguiente sigue con π arriba y abajo (100π/4π); si se cancelaran uno de cada lado quedaría 4r² = 100, no 100π/4π.",
+    "debe": "Pasarlo después de EG-07 y decir: «Arriba y abajo hay un pi: se cancelan, y cien entre cuatro da veinticinco.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-26·03"
+   }
+  ],
+  "GEO-27": [
+   {
+    "pieza": "guion",
+    "donde": "EG-23",
+    "que": "En la figura, Coli dice «Nos preguntan si importa cómo se acomodan», pero la pregunta del problema (en negritas) es «¿Cuántas cajitas de 2 por 3 por 4 cm caben en una caja de 8 por 9 por 12 cm?».",
+    "debe": "Nos piden cuántas cajitas caben: [pause] hay que ver cuántas caben a lo largo, a lo ancho y a lo alto de la caja, ocho, nueve y doce. [pause]",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "GEO-27·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-05 (Ejemplo paso a paso, frase de entrada); también EG-02",
+    "que": "La frase de entrada pregunta «¿Importa cómo acomodas las cajitas dentro de la caja?» y el ejemplo nunca lo contesta: solo pone el 2 con el 8, el 3 con el 9 y el 4 con el 12, sin decir que con otro acomodo caben menos.",
+    "debe": "Que la frase abra lo que sí se resuelve (por ejemplo «Cada medida de la cajita va con una medida de la caja que la divida exacto.»), o que un renglón diga que sí importa.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "GEO-27·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-07 y S2-08",
+    "que": "«la mitad de la esfera» se dice dos veces seguidas: S2-07 termina «…la mitad de la esfera.» y S2-08 empieza «la mitad de la esfera, dos tercios de pi por erre al cubo.».",
+    "debe": "S2-08: «Su fórmula: [pause] ve es dos tercios de pi erre al cubo.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "GEO-27·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-14",
+    "que": "La frase queda cortada y sin verbo: «Treinta y seis cajitas de dos por tres por cuatro», y EG-21 vuelve a arrancar con «Treinta y seis por dos…».",
+    "debe": "Si son treinta y seis cajitas, deben llenar la caja entera. [pause] Se multiplican por las medidas de cada cajita: treinta y seis por dos por tres por cuatro.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "GEO-27·04"
+   }
+  ]
+ }
+}

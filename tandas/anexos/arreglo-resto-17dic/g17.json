@@ -1,0 +1,147 @@
+{
+ "grupo": "g17",
+ "lecciones": {
+  "FUN-24": [
+   {
+    "pieza": "slide",
+    "donde": "D6 (El problema)",
+    "que": "El enunciado dice «Con estas dos funciones» pero «Los datos» solo trae f(x) = 2x + 1: falta g(x) = x², que la web sí muestra, que Coli lee en EG-05 y sin la cual no se puede hacer el paso «Aplicar g: elevar al cuadrado».",
+    "debe": "«Los datos» con las dos funciones, un renglón cada una: f(x) = 2x + 1 y g(x) = x².",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-24·01"
+   }
+  ],
+  "FUN-25": [
+   {
+    "pieza": "slide",
+    "donde": "D6",
+    "que": "En «Los datos» solo está f(x) = 2x + 3; falta g(x) = x − k, sin la cual el problema no se puede resolver (la web sí trae las dos funciones).",
+    "debe": "Agregar el renglón g(x) = x − k en «Los datos», debajo de f(x) = 2x + 3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-25·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D16 a D18 (y web-04/web-05, pasos 4 y 5)",
+    "que": "El despeje termina en «4/2 = k» y ningún renglón muestra k = 2; aun así «Comprobar» ya usa k = 2 («f(4 − 2)», «Si k = 2…») y Coli dice «que da dos» (EG-15) sin que esté en pantalla.",
+    "debe": "Agregar antes de «Comprobar» el paso que simplifica 4/2 = k a k = 2 (por ejemplo «Simplificar 4/2»), en la slide y en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-25·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-22",
+    "que": "La frase quedó rota al meter EG-22: «Para comprobar, efe de ge de cuatro» · «efe de cuatro menos dos, con ka igual a dos;» · «es efe de dos,»; EG-22 no tiene verbo y el «es» de EG-17 queda colgado.",
+    "debe": "EG-16 «Para comprobar, con ka igual a dos, efe de ge de cuatro» · EG-22 «es efe de cuatro menos dos,» · EG-17 «que es efe de dos,».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "FUN-25·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-03",
+    "que": "«Si piden la entrada a que hace que efe de ge de a valga quince» se oye como la preposición «a» («la entrada a que hace que…») y se enreda; en pantalla (web-02) dice lo mismo.",
+    "debe": "«Si piden el valor de a con el que efe de ge de a vale quince, se escribe la compuesta con esa letra y se despeja.», y lo mismo en pantalla.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-25·04"
+   }
+  ],
+  "FUN-29": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 4 «Comprobar»); igual en D13 y en EG-11",
+    "que": "En «12(50) + 20(66)» el 66 no sale de ninguna cuenta anterior ni lo explica Coli («más veinte por sesenta y seis»): es 0 + 1 + ⋯ + 11, las veces que se suman los 20 pesos, y el alumno no tiene cómo saberlo.",
+    "debe": "Mostrar de dónde sale el 66 en su propio renglón, o comprobar con una cuenta cuyos números estén todos a la vista.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-29·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 1 «Hallar el último»); igual en D8 y en EG-06",
+    "que": "«50 + 11(20)» saca el último término con primero + saltos × diferencia, regla que no está escrita en ninguna parte de la lección (S1 ya da el último, 39, y solo enseña n = saltos + 1), y el 11 (12 − 1) llega sin renglón: solo la nota «Son 11 saltos de 20.».",
+    "debe": "Escribir la regla del último término en la tarjeta del problema y empezar el paso con su sustitución, «a₁₂ = 50 + (12 − 1)(20)», antes de «= 50 + 11(20)».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-29·02"
+   }
+  ],
+  "FUN-30": [
+   {
+    "pieza": "web",
+    "donde": "web-02 y web-03 (S3 «Un dibujo que crece y su fórmula»); también D5",
+    "que": "La sección no tiene ningún dibujo: el título, el índice («Hallar la fórmula de un dibujo»), el texto («se prueba en las primeras figuras») y Coli («Hay un palillo de la orilla y tres por cada cuadrado», «se usa en la figura veinte sin dibujarla», «Los mismos palillos que se contaron») hablan de figuras de palillos que no salen ni en la web ni en D5; sin ellas, «Una fila de cuadrados hechos con palillos usa 4, 7, 10 y 13 palillos» no se entiende.",
+    "debe": "Agregar el dibujo de las figuras 1 a 4 (1, 2, 3 y 4 cuadrados en fila, con 4, 7, 10 y 13 palillos y el palillo de la orilla marcado) en la web y en D5, con su paso de Coli (K35); o quitar del título, del texto y del guion lo que habla de dibujos.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-30·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-10 y EG-22",
+    "que": "«a cada término se le resta su cuadrado» y «cada término es su cuadrado más cuatro» dicen algo falso: al 13 no se le resta su cuadrado (169) sino 9, el cuadrado de su lugar; 1, 4, 9 y 16 son los cuadrados de 1, 2, 3 y 4, no de 5, 8, 13 y 20.",
+    "debe": "EG-10: «Como las diferencias crecen de dos en dos, se prueba con ene al cuadrado: a cada término se le resta el cuadrado de su lugar. [pause] Cinco menos uno da cuatro;» · EG-22: «Le sobran cuatro sobre ene al cuadrado: [pause] cada término es el cuadrado de su lugar, más cuatro.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-30·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D8 (1.1 «Probar una lineal»); también web-04 (paso 1)",
+    "que": "El primer paso prueba «3n + 2 → 5, 8, 11» antes de sacar ninguna diferencia: el 3 de 3n sale de 8 − 5 = 3, que aparece hasta el paso siguiente, y ni la pantalla ni Coli (EG-06) dicen de dónde salen el 3 y el 2; en la slide, además, ese paso abre la parte «1. Mirar las diferencias».",
+    "debe": "Decir de dónde sale la lineal (sube de 3 y empieza en 5: 3n + 2) o ponerla después de 8 − 5 = 3; y que la parte 1 no se llame «Mirar las diferencias» si su primer paso prueba una lineal.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-30·03"
+   }
+  ],
+  "FUN-33": [
+   {
+    "pieza": "web",
+    "donde": "web-03 a web-04 (ejemplo, del paso 1 al paso 2 «Dividir el tiempo»); igual en D9 a D10",
+    "que": "El paso 2 arranca en «6 ÷ 3/2», que no sale del renglón anterior «= (3/2)v»: la fórmula t = k/v del paso 0 nunca se usa (no se ve k = 6v ni t = 6v ÷ (3/2)v), y el porqué solo lo dice Coli en EG-09 («Como la velocidad se multiplica por tres medios, el tiempo se divide entre tres medios»).",
+    "debe": "Antes de «6 ÷ 3/2», los renglones que usan la fórmula: la constante con las 6 horas (k = 6v) y el tiempo nuevo t = 6v ÷ (3/2)v, de donde sale «6 ÷ 3/2»; igual en la slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-33·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 3 «Comprobar»); igual en D13 y en EG-13 a EG-14",
+    "que": "La comprobación dice que «tiempo por velocidad debe dar la misma constante», pero multiplica «4(3/2)» sin la v y llega a «= 6 ✓»: esa constante (6v) no está escrita en ningún lado y el 6 se lee como las 6 horas.",
+    "debe": "Con la velocidad completa: 4((3/2)v) = 6v, la misma constante k = 6v del principio (que debe quedar escrita antes, ver el hallazgo del paso 2).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-33·02"
+   }
+  ]
+ }
+}

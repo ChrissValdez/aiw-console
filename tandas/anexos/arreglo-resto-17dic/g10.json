@@ -1,0 +1,381 @@
+{
+ "grupo": "g10",
+ "lecciones": {
+  "FUN-04": [
+   {
+    "pieza": "slide",
+    "donde": "D3, D4 y D5 (títulos de la tarjeta)",
+    "que": "«Qué x da 16», «Qué x da 6» y «Qué x da 21» son preguntas (con «Qué» acentuado) sin signos de interrogación.",
+    "debe": "«¿Qué x da 16?», «¿Qué x da 6?», «¿Qué x da 21?».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-04·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (sección 3, «Con un cuadrado, dos candidatos»)",
+    "que": "La sección llama «candidatos» a 5 y −5 (título, texto «son candidatos, y se comprueban los dos») pero el rótulo de la cuenta dice «LAS DOS SOLUCIONES» antes de comprobar; además en x² = 25 las dos raíces siempre son solución, así que «candidatos» sugiere que alguna podría fallar.",
+    "debe": "Un solo nombre en toda la sección, «Las dos soluciones», y la comprobación como confirmación, no como filtro.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-04·02"
+   }
+  ],
+  "FUN-05": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 4 «Comprobar») y D15",
+    "que": "La comprobación usa la «función factorizada» x(3x − 4), que no está escrita en ningún lado: el renglón «2(3(2) − 4)» aparece sin decir de dónde sale, y solo Coli la nombra (EG-18, «equis por tres equis menos cuatro»), algo que no está en pantalla (K12).",
+    "debe": "Primer renglón con la forma factorizada escrita, f(x) = x(3x − 4), y debajo f(2) = 2(3(2) − 4), = 2(6 − 4)…; igual en D15.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-05·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, párrafo) y S2-03",
+    "que": "«se busca el a en el eje x» usa «el a», mientras S4 y el ejemplo dicen «la a» y «la b»; Coli lo repite en S2-03 («se busca el a»).",
+    "debe": "«se busca la a en el eje x» en pantalla y en S2-03.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-05·02"
+   }
+  ],
+  "FUN-06": [
+   {
+    "pieza": "slide",
+    "donde": "D13 y web-05 (paso 4, Comprobar)",
+    "que": "El comentario dice «Si es cuadrática, x² + 3 debe dar la tabla», pero ser cuadrática no hace que sea x² + 3, y la cuenta solo prueba x = 5 (y empieza con «5² + 3» sin decir que es f(5)), así que no comprueba «la tabla».",
+    "debe": "Comentario «Si f(x) = x² + 3, con x = 5 debe dar 28.» y la cadena desde «f(5) = 5² + 3», luego «= 25 + 3», «= 28 ✓», igual en web y slide.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-06·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-29",
+    "que": "Después de probar solo con el cinco, Coli dice «Si es cuadrática, equis al cuadrado más tres debe dar la tabla, y la da»: afirma que se comprobó toda la tabla y repite la condición equivocada.",
+    "debe": "«Si efe de equis es equis al cuadrado más tres, con equis igual a cinco debe dar veintiocho.» (leído antes de la cadena, como el «Si…» de Comprobar).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-06·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-08",
+    "que": "Coli dice «no hay raíz de un número negativo»; la raíz cúbica de un negativo sí existe, solo la cuadrada no.",
+    "debe": "«La raíz de equis empieza en el origen, porque no hay raíz cuadrada de un número negativo, [pause] y sube cada vez más despacio.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-06·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, nota final) y S2-11",
+    "que": "«En 2^x la x está en el exponente…» va sin coma y junta dos x; Coli lo dice igual, «En dos a la equis la equis está…», y se oye encimado.",
+    "debe": "«En 2^x, la x está en el exponente, no en la base: no es cuadrática, es exponencial.» y Coli «En dos a la equis, [pause] la equis está en el exponente…»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "FUN-06·04"
+   }
+  ],
+  "FUN-07": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo, paso 4 «Comprobar»)",
+    "que": "El comentario dice «Si la razón es 3, del 3 al 7 se debe llegar a 22.»: toda la lección (y Coli en EG-09) habla de «tasa», y «razón» es otro concepto (el de las sucesiones).",
+    "debe": "«Si la tasa es 3, del 3 al 7 se debe llegar a 22.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-07·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (S1, subtítulo)",
+    "que": "Bajo el título general «f(x) = mx + b» el subtítulo dice «Cada 1 que avanza, la recta sube 2.», que solo vale para el caso 2x − 1 y se lee como si fuera de toda lineal.",
+    "debe": "La frase de entrada de la web («La recta de álgebra regresa, ahora como función.») o una frase que no dependa del caso.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-07·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-04 (Ejemplo, paso 3 «Dividir»)",
+    "que": "El comentario dice «Sube entre lo que avanza.»: le falta el «Lo que» del principio y queda cortado (Coli dice «Lo que sube entre lo que avanza»).",
+    "debe": "«Lo que sube entre lo que avanza.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "FUN-07·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D2 (índice, tema 1)",
+    "que": "El tema dice «Leer la pendiente y la ordenada»: «la ordenada» sola es la coordenada y de cualquier punto, no la ordenada al origen que enseña la sección.",
+    "debe": "«Leer pendiente y ordenada al origen» (6 palabras).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-07·04"
+   }
+  ],
+  "FUN-09": [
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 2, comentario)",
+    "que": "El comentario «Cada factor vale 0.» dice que los dos factores valen 0 a la vez, lo contrario de la regla de la lección («Un producto es 0 cuando uno de sus factores es 0»): con x = 3/2 solo 2x − 3 vale 0.",
+    "debe": "«Se iguala a 0 cada factor.» (como dice Coli en EG-10).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-09·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (paso 3 «Dividir entre 2»)",
+    "que": "La tarjeta solo repite «2x = 3   x = −2», el último renglón del paso 2, y x = 3/2 no sale en ningún paso: el paso 4 ya sustituye 3/2 y el valor se ve por primera vez en el Resultado (Coli sí dice «equis es tres medios», EG-13).",
+    "debe": "Paso 3 con «2x = 3» y debajo «x = 3/2» (x = −2 aparte), como D15.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-09·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-07",
+    "que": "Dice que la x del medio se parte en «cuatro equis menos tres equis», pero ni Coli ni la pantalla dicen de dónde salen el 4 y el −3 (multiplicados dan −12, que es 2 por −6, y sumados 1); en S1-08 sí se explicó cómo salen los números.",
+    "debe": "«La equis del medio se parte en cuatro equis menos tres equis: [pause] cuatro por menos tres da menos doce, que es dos por menos seis, y sumados dan uno.» (con su apoyo en la pantalla).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-09·03"
+   }
+  ],
+  "FUN-11": [
+   {
+    "pieza": "slide",
+    "donde": "D3",
+    "que": "El renglón 2 dice «Cada 1 que avanza: 6/3 = 2». No nombra la base ni la b, cuando el renglón 1 sí dice «El valor inicial: a = 3» y la web pone «LA BASE: b = 6/3 = 2». A la frase le falta además quién avanza (la x).",
+    "debe": "«La base:» y debajo b = 6/3 = 2, como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-11·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D6",
+    "que": "Los renglones no son los de la web. Se salta 1,210/(1 + 0.1)² y 1,210/(1.1)², y escribe «1.1(1.1) = 1.21», que la web no tiene. «Se divide: 1,210/1.21» se queda sin resultado, pone r = 0.10 donde la web dice 0.1, y falta la comprobación 1,000(1.21) = 1,210 que Coli lee en S4-09.",
+    "debe": "La cadena de la web: V₀ = 1,210/(1 + 0.1)² = 1,210/(1.1)² = 1,210/1.21 = 1,000, con r = 0.1 y la comprobación 1,000(1.21) = 1,210.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-11·02"
+   }
+  ],
+  "FUN-12": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (paso 4 «Comprobar»); igual en D11 y en EG-08",
+    "que": "La comprobación no sale del resultado: «Si la suma es 6, los dos puntos deben estar en la gráfica» no se sigue (que algo sume 6 no obliga a que (4, 0) y (0, 2) estén en la gráfica), el renglón «(4, 0)  (0, 2) ✓» solo vuelve a leer la gráfica, y la palomita queda solo junto a (0, 2).",
+    "debe": "Que parta del 6 y lo diga, p. ej. «Si la suma es 6, el cero es 6 − 2 = 4», con el renglón que muestra que (4, 0) está en la gráfica; Coli igual en EG-08.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-12·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, frase de entrada); S1-02",
+    "que": "«Las soluciones de la ecuación se ven en la gráfica.» habla de «la ecuación» sin decir cuál (en S1 no aparece ninguna) y solo toca los ceros, no la ordenada al origen.",
+    "debe": "Decir de qué ecuación se habla (la que iguala la función a cero) o cambiarla por un puente que cubra los dos cortes; Coli igual en S1-02.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-12·02"
+   }
+  ],
+  "FUN-13": [
+   {
+    "pieza": "slide",
+    "donde": "D3 (Cada tramo)",
+    "que": "Los tramos se escriben como pares «(−4, −2) (3, 4)», «(−2, 0) (2, 3)», «(0, 2)», con la misma forma que los puntos que D4 marca enseguida («(−2, 3)» es un punto), mientras que la web los escribe «−4 < x < −2», «3 < x < 4», etc.",
+    "debe": "Los tramos como en la web, uno por renglón («−4 < x < −2», «3 < x < 4», «−2 < x < 0», «2 < x < 3», «0 < x < 2»), y sin el subtítulo «Cada par es un tramo del eje x».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-13·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, «El mínimo») y D4 (Tres puntos)",
+    "que": "(3, −2) se marca solo como «mínimo absoluto», pero Coli (S2-08) dice que además es mínimo relativo, y la sección define el mínimo relativo sin marcar ninguno en pantalla.",
+    "debe": "«(3, −2) | mínimo relativo y absoluto» en la web y «Mínimo relativo y absoluto: (3, −2)» en D4, como lo dice Coli.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-13·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S2-13",
+    "que": "Dice «En qué equis se alcanza es otra pregunta» y luego contesta con un punto («se alcanza en el punto tres, menos dos»), así que no se ve la diferencia entre el valor (−2) y la equis (3) que quiere enseñar.",
+    "debe": "«El valor máximo es la altura: cuatro. [pause] En qué equis se alcanza es otra pregunta, y no siempre coinciden: [pause] el mínimo vale menos dos y se alcanza en equis igual a tres.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-13·03"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 y web-04 (Ejemplo: enunciado, gráfica y paso 1) y D6",
+    "que": "Ni el enunciado («la distancia que recorre un ciclista en 6 horas») ni la gráfica (ejes «x» y «y») dicen que la distancia va en kilómetros, pero el paso 1 dice «Los mismos 30 km» y Coli habla de kilómetros (EG-04, EG-11).",
+    "debe": "Ejes con nombre y unidad («horas» y «km») en la gráfica del ejemplo, en la web y en la slide, o la unidad en el enunciado.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-13·04"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-04 y EG-05",
+    "que": "Los puntos se leen «dos, treinta; tres, treinta» y «de dos, treinta a tres, treinta», que en un problema de horas se oye como «de las dos y media a las tres y media» y choca con la respuesta «de dos a tres».",
+    "debe": "Leer cada punto con «coma»: EG-04 «cero coma cero; dos coma treinta; tres coma treinta; y seis coma cincuenta», y en EG-05 «del punto dos coma treinta al punto tres coma treinta».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-13·05"
+   }
+  ],
+  "FUN-15": [
+   {
+    "pieza": "guion",
+    "donde": "S2-05",
+    "que": "«el valor absoluto de equis menos tres» se oye igual que |x| − 3, justo en la sección que distingue restar dentro de restar fuera.",
+    "debe": "[fast] Su fórmula es efe de, entre paréntesis, equis menos tres: el valor absoluto de equis menos tres, con el menos tres dentro de las barras.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-15·01"
+   }
+  ],
+  "FUN-16": [
+   {
+    "pieza": "slide",
+    "donde": "D2 (índice, tema 3)",
+    "que": "«Voltear la desigualdad al dividir» se lee como si toda división volteara; solo voltea al dividir entre un negativo (en el ejemplo se divide entre 3 y no se voltea).",
+    "debe": "«Dividir entre un negativo voltea» o el título de la sección, «Cuando la x va con signo menos».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-16·01"
+   }
+  ],
+  "FUN-17": [
+   {
+    "pieza": "slide",
+    "donde": "D7 (El dominio que pone el problema)",
+    "que": "La lámina no dice que el perímetro es 20: el 10 de «A(x) = x(10 − x)» y de «10 − x > 0» sale de la nada (la web sí trae «perímetro 20» y «20/2 = 10»).",
+    "debe": "Poner el dato en D7, por ejemplo en el subtítulo «Un rectángulo de perímetro 20: sus lados miden más de 0.» o con el renglón «20/2 = 10» antes del área.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-17·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (Resultado, frase verde) y D17",
+    "que": "La frase dice «El dominio son todos los reales menos −5 y 3»: «menos −5» se lee «menos menos cinco»; en la sección 1 sí va con artículo («menos el 4»).",
+    "debe": "«El dominio son todos los reales menos el −5 y el 3.», igual en la web y en D17.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "FUN-17·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (paso 2 de «Nunca vale cero»)",
+    "que": "El rótulo dice «Se suma 4: nunca es 0:», con dos pares de dos puntos seguidos.",
+    "debe": "«Se suma 4:» (o «Se suma 4 y nunca es 0:»).",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "FUN-17·03"
+   }
+  ],
+  "FUN-18": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (S3, frase antes de «Con un menos delante»)",
+    "que": "Dice «Con un menos delante, el valor absoluto es 0 o menos», y eso contradice el título de la sección («El valor absoluto nunca es negativo»): lo que es 0 o menos es −|x + 2|, no el valor absoluto. Coli S3-10 lo lee igual.",
+    "debe": "«Con un menos delante, −|x + 2| es 0 o menos: el piso se vuelve techo.» (y Coli S3-10 igual).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-18·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-06 (Resultado del ejemplo) y D18",
+    "que": "La frase verde del resultado, «El piso es la y del vértice.», no contesta la pregunta del problema («¿Cuál es su rango?»): no dice el rango.",
+    "debe": "Una frase que responda: «El rango de f es [−5, ∞): f nunca baja de −5.», igual en la web y en D18.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "FUN-18·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D5 (El valor absoluto nunca es negativo)",
+    "que": "La lámina solo trae h(x) = |x + 2| − 3; falta el caso «con un menos delante» (−|x + 2| − 3, R = (−∞, −3]) que la web explica y Coli narra en S3-10 a S3-14.",
+    "debe": "Agregar ese caso a la lámina o en una segunda lámina.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "FUN-18·03"
+   }
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "grupo": "g04",
+ "lecciones": {
+  "ALG-28": [
+   {
+    "pieza": "slide",
+    "donde": "D23 (S5, «Paralelas: se van las dos letras»)",
+    "que": "La lámina escribe el sistema de las paralelas como «y = x + 1» y «y = x − 2» y salta directo a «0 = 3», mientras la web y Coli usan «−x + y = 1» y «−x + y = −2» («Menos equis más ye igual a uno», S5-14; «…igual a menos dos», S5-15) y el renglón «0 = 1 − (−2)» (S5-16): Coli lee renglones que la slide no tiene.",
+    "debe": "Los mismos renglones que la web: −x + y = 1, −x + y = −2, 0 = 1 − (−2), 0 = 3.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-28·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S2, leyenda de «− y = −2»)",
+    "que": "La leyenda «signo en los dos lados» queda cortada: no dice qué se hace con el signo.",
+    "debe": "«se cambia el signo en los dos lados».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-28·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-15",
+    "que": "«Se comprueba en la segunda, la que no sirvió para sacar be» suena a que esa ecuación no funcionó.",
+    "debe": "«Se comprueba en la segunda, la que no se usó para sacar be: [pause] dos por cinco más dos por dos,»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-28·03"
+   }
+  ],
+  "ALG-29": [
+   {
+    "pieza": "slide",
+    "donde": "D38-D41 (Reto: cambiar de letra)",
+    "que": "En la slide nunca se dice qué son u y v: la tarjeta 1 «Cambiar de letra» (D40) muestra directo 2u + 3v = 2 y 4u − 3v = 1, sin u = 1/x ni v = 1/y y sin la cuenta de antes; la web sí lo dice («La u es 1/x. La v es 1/y»).",
+    "debe": "Que la slide muestre u = 1/x y v = 1/y (en fracción) antes de reescribir el sistema, y la tarjeta con las ecuaciones de antes ↓ las de después.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-29·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-07 (S7, «El resultado» y caja «Se voltea la fracción»)",
+    "que": "«El resultado» muestra y = 3, pero en la web visible nunca se calcula la y: la cuenta de v y de y quedó dentro de «Se voltea la fracción», que está cerrada y cuyo título no dice que ahí sale la y.",
+    "debe": "Los renglones de la y (2(1/2) + 3v = 2 → 1 + 3v = 2 → 3v = 1 → v = 1/3 → 1/y = 1/3 → y = 3) en el procedimiento, antes de «El resultado».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-29·02"
+   }
+  ],
+  "ALG-30": [
+   {
+    "pieza": "slide",
+    "donde": "D10, D22 y D34 (paso 0 «Dividir entre 3», «Dividir entre 2», «Dividir entre 2» de S2, S3 y S4)",
+    "que": "La tarjeta que dice «Dividir entre 3» muestra ya y = 6,000 (igual u = 6 y v = 15), y el renglón 3y = 18,000 (2u = 12, 2v = 30) no sale nunca en la slide: solo como «0x + 3y» en la resta y en la nota «queda 3y = 18,000», mientras la web lo trae en «Se despeja».",
+    "debe": "Cada tarjeta muestra la cuenta que se divide y su resultado: 3y = 18,000 ↓ y = 6,000; 2u = 12 ↓ u = 6; 2v = 30 ↓ v = 15.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-30·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-03 (S3), web-04 (S4) y web-06 (S5), enunciado del problema; Coli S3-03, S4-03 y S5-03",
+    "que": "Los problemas de los dígitos, la corriente y el perímetro no dicen qué se pregunta (acaban en «el número es 10d + u:», «Con v la velocidad… :», «Con L el largo y a el ancho:»), y Coli tampoco lo dice, mientras la slide sí trae «¿Cuál es el número?», «¿A qué velocidad van la lancha y la corriente?» y «¿Cuánto mide cada lado?».",
+    "debe": "La pregunta en la web y en Coli, como en S1, S2 y S6: «¿Cuál es el número?», «¿A qué velocidad van la lancha y la corriente?», «¿Cuánto mide cada lado?».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-30·02"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D26 y D27 (cierre de S3)",
+    "que": "S3 no tiene tarjeta «Resultado» como sus hermanas (D13, D37, D47, D59): acaba en «Sumar» y pasa a D27, una gráfica con «En el plano, cada ecuación es una recta…» que no está en la web, cuyo recuadro «El resultado» da d = 3 y u = 6 pero no el número que se pregunta.",
+    "debe": "Una tarjeta «Resultado» con 10d + u = 36 en negrita y «El número es 36: al voltearlo, 63.»; la gráfica, solo si también va en la web y Coli la explica.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-30·03"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D3 (S1)",
+    "que": "Las cuentas usan c y p («3c + 2p = 54», «c + 2p = 26») pero la slide nunca dice qué son; la web y Coli (S1-03) sí: «Con c el cuaderno y p la pluma».",
+    "debe": "Agregar «Con c el cuaderno y p la pluma.» al enunciado de D3, como en la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-30·04"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D1 (también Coli AP-02)",
+    "que": "«se plantean dos ecuaciones: una por cada dato del problema» no es cierto: las ecuaciones salen de las condiciones, y en la corriente hay tres datos (36 km, 2 h, 3 h) y dos ecuaciones.",
+    "debe": "«…se plantean dos ecuaciones: una por cada condición del problema.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-30·05"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D60 y web-08 (enunciado del ejemplo)",
+    "que": "La oración arranca con cifra: «2 refrescos y 3 bolsas de papas cuestan $51, y 4 refrescos…», cuando S1 escribe «Tres cuadernos y dos plumas…».",
+    "debe": "«Dos refrescos y tres bolsas de papas cuestan $51, y cuatro refrescos y dos bolsas, $62.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-30·06"
+   }
+  ],
+  "ALG-32": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo, «Resultado»); igual en la slide D31",
+    "que": "El problema pide «Resuelve, comprueba y escribe como intervalo» y el paso anterior ya llega a «(−∞, −3]», pero el «Resultado» regresa a «p ≤ −3» y el intervalo solo queda en la frase verde.",
+    "debe": "El Resultado en negrita debe ser «(−∞, −3]», que es lo que se pide y lo que sale del paso anterior; la frase verde: «Cumple todo número menor o igual que −3.» (y Coli EG-16 lee el intervalo).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-32·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 (S1, «4 + 5 < 10»), web-02 (S2, «−2(−4) > 6») y web-04 (paso 3, «−4(0) < 12»); igual en la slide D28",
+    "que": "Al sustituir el número de fuera, el renglón ya cambia el signo del problema antes de hacer la cuenta: en «x + 5 > 10» con x = 4 escribe «4 + 5 < 10», y en «−4p ≥ 12» con p = 0 escribe «−4(0) < 12», cuando sustituir no voltea el signo.",
+    "debe": "Sustituir sin adelantar la conclusión, como en la prueba del borde: «4 + 5 = 9» y debajo «9 < 10», no cumple; «−4(0) = 0» y debajo «0 < 12», no cumple.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-32·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 y web-02 (leyendas de «Se prueba con tres números», S1 y S2)",
+    "que": "Las leyendas dicen «x en 6», «x en 5: el borde no entra», «x en 4», «x en 0», «x en −3», «x en −4», que no es como se dice en español.",
+    "debe": "«con x = 6», «con x = 5: el borde no entra», «con x = 4», etc.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-32·03"
+   }
+  ],
+  "ALG-33": [
+   {
+    "pieza": "slide",
+    "donde": "D44 (S5, Resultado)",
+    "que": "El Resultado 0 < x < 3 no sale de la tarjeta anterior (3 > x): la unión con x > 0 se hace dentro del Resultado con la nota «Se junta con x > 0.», y x > 0 no aparece como renglón en ningún paso.",
+    "debe": "Un paso «Juntar con x > 0» (3 > x ↓ 0 < x < 3), como el renglón «3 > x | con x > 0» de la web, y el Resultado con la frase «Cumple todo número entre 0 y 3, sin los bordes.».",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-33·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D57 y web-07 (ejemplo, Resultado)",
+    "que": "El problema pide «Resuelve y escribe como intervalo» y el paso anterior llega a (1, 3], pero el Resultado vuelve a 1 < x ≤ 3: no es la forma que se pide ni sale de la tarjeta anterior; en la slide además falta la frase verde, y Coli (EG-16, EG-14) nunca dice el intervalo.",
+    "debe": "Resultado (1, 3] en negrita, con la frase «Cumple todo número entre 1 y 3, sin el 1 y con el 3.» en la web y en la slide; EG-16: «El resultado es el intervalo de uno a tres, abierto en el uno y cerrado en el tres.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-33·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-01 a web-03 (S1 y S2, «Se prueba con tres números»; también D11 y D13)",
+    "que": "Al sustituir, el signo se cambia antes de hacer la cuenta: con x = 3 se escribe 3(3 − 2) + 5 = 2(3 + 1) y con x = 4, 3(4 − 2) + 5 > 2(4 + 1), aunque el problema dice «<»; en S2, 2(15 − 3)/5 > 4, 2(13 − 3)/5 = 4 y 2(10 − 3)/5 < 4 (el problema dice «≥»). El renglón de sustituir ya trae la respuesta que se quiere comprobar.",
+    "debe": "Sustituir con el signo del problema y que la cuenta diga si se cumple (3(3 − 2) + 5 < 2(3 + 1) → … → 8 < 8: no se cumple), o calcular cada lado y comparar al final.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-33·03"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S1-04",
+    "que": "Lee el problema sin su signo: «A la izquierda, tres por el paréntesis equis menos dos, y luego más cinco. A la derecha, dos por el paréntesis equis más uno.»; nunca dice «menor que», que es lo que lo hace desigualdad (S2-04 sí dice «Es mayor o igual que cuatro»).",
+    "debe": "«Tres por el paréntesis equis menos dos, más cinco, es menor que dos por el paréntesis equis más uno.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-33·04"
+   }
+  ],
+  "ALG-34": [
+   {
+    "pieza": "slide",
+    "donde": "D17 (Resultado de «Cuántos enteros hay») y D18",
+    "que": "El problema (D13) pide «Cuenta y suma los enteros que cumplen», pero el Resultado de D17 solo dice «6 enteros»: la suma (9) no sale en ninguna lámina, tampoco en D18 («Del −1 al 4, con los dos: son 6.»). La web y Coli (S3-07) sí la dan.",
+    "debe": "El resultado contesta las dos preguntas (6 enteros y suma 9), con el renglón de la suma −1 + 0 + 1 + 2 + 3 + 4 antes del Resultado, igual que la web.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-34·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D26 a D31 (Hacia abajo o hacia arriba, las cajas)",
+    "que": "Las cajas se resuelven como pasos 6 a 10 de la misma secuencia de las pulseras: a la izquierda el paso 0 sigue siendo 25 + 4p ≤ 50 mientras se resuelve 12c ≥ 100, «Escribir la desigualdad» sale como paso 6 y el único Resultado es c = 9. La respuesta de las pulseras («Alcanza para 6 pulseras.», que sí está en la web) no sale nunca en la slide.",
+    "debe": "Dos secuencias, como las dos columnas de la web: pulseras (paso 0: 25 + 4p ≤ 50 … Resultado p = 6, «Alcanza para 6 pulseras.») y cajas (paso 0: 12c ≥ 100 … Resultado c = 9, «Hacen falta 9 cajas.»).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-34·02"
+   }
+  ],
+  "ALG-35": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo, paso 1 «Multiplicar por 3»); igual en la nota «El signo» de D14",
+    "que": "El paso multiplica por 3, pero el comentario dice «Entre positivo, el signo queda.»: «entre» es dividir, no multiplicar.",
+    "debe": "«Por un positivo, el signo queda.» (en la web y en la nota de D14).",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-35·01"
+   }
+  ],
+  "ALG-36": [
+   {
+    "pieza": "slide",
+    "donde": "D32 (ejemplo, paso 5 «Dividir entre c: se voltea»)",
+    "que": "La nota con la etiqueta «Falsa» («Por eso a/c > b/c nunca se cumple.») va justo debajo de a/c < b/c, que es la cierta; en D28 y D31 la etiqueta «Cierta» sí califica la desigualdad de la tarjeta, así que aquí «Falsa» parece decir que a/c < b/c es falsa.",
+    "debe": "Que la nota diga de cuál habla, como la web: «a/c > b/c nunca se cumple: es la falsa.», sin la etiqueta «Falsa» sobre la cierta.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-36·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D17 (S4, paso 1, nota); igual la leyenda de web-03",
+    "que": "La nota «sale «mayor que»: no es» empieza con minúscula, no lleva punto y queda cortada (no dice qué no es), a diferencia de las otras notas («Cumple la primera.»); Coli la lee tal cual (S4-06: «Sale mayor que: no es.»).",
+    "debe": "«Sale «mayor que»: k no es positivo.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-36·02"
+   },
+   {
+    "pieza": "guion",
+    "donde": "S5-07",
+    "que": "«Entonces se escribe como doble» queda cortada: «doble» sin decir qué.",
+    "debe": "«Entonces se escribe como desigualdad doble: equis menos uno, entre menos dos y dos.»",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-36·03"
+   }
+  ],
+  "ALG-38": [
+   {
+    "pieza": "slide",
+    "donde": "D39–D42 Comprobar (igual en web-05/web-06, paso 4 «Comprobar»)",
+    "que": "La comprobación solo sustituye x = 2, y = 2 en el problema, (2(2²)/2³)³ = … = 1, y nunca evalúa el resultado 8x⁶/y⁹; la nota dice «las dos deben dar 1», pero solo se calcula una, así que no se comprueba nada.",
+    "debe": "Comprobar sale del resultado: además de la cadena del problema, el renglón 8(2⁶)/2⁹ → 8(64)/512 → 1 (o empezar por el resultado), para que se vea que las dos dan 1.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-38·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-16",
+    "que": "Coli dice «Y las dos dan uno: cumple», pero en pantalla solo se calcula el problema con x = 2, y = 2; el resultado 8x⁶/y⁹ nunca se evalúa. Además lee el «Si…» de la comprobación al final, después de hacer la cuenta.",
+    "debe": "Leer el «Si es ocho equis a la sexta entre ye a la novena, con equis igual a dos y ye igual a dos, las dos deben dar uno» al abrir Comprobar (antes de EG-11) y decir «las dos dan uno» solo cuando la pantalla calcule también el resultado.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-38·02"
+   }
+  ],
+  "ALG-39": [
+   {
+    "pieza": "web",
+    "donde": "web-05 (ejemplo, paso 5 «Comprobar») y D35–D40",
+    "que": "La comprobación solo evalúa el problema con x = 2, y = 2 ((3⁻¹(2⁴)(2⁻²))⁻² → … → 9/16); el resultado 9y⁴/x⁸ con esos valores nunca se calcula en pantalla, pero el comentario dice «las dos deben dar lo mismo» y nada muestra que el resultado también dé 9/16.",
+    "debe": "Agregar la otra mitad: 9(2⁴)/2⁸ → 9(16)/256 → 9/16, y el comentario en una frase clara: «Si x = 2 y y = 2, el problema y 9y⁴/x⁸ deben dar lo mismo.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-39·01"
+   },
+   {
+    "pieza": "guion",
+    "donde": "EG-19",
+    "que": "Coli dice «Y así es: las dos dan nueve dieciseisavos», pero en pantalla solo se calcula el problema; el resultado con x = 2, y = 2 nunca se ve dar 9/16, y «las dos» no tiene a qué referirse.",
+    "debe": "Si se agrega el cálculo del resultado: «Si es nueve ye a la cuarta entre equis a la octava, con equis y ye igual a dos, el problema y el resultado deben dar lo mismo. [pause] Y así es: los dos dan nueve dieciseisavos.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-39·02"
+   }
+  ],
+  "ALG-40": [
+   {
+    "pieza": "web",
+    "donde": "web-04 (ejemplo guiado, paso 4 «Comprobar»)",
+    "que": "La tarjeta solo trae «4³ = 64», pero el comentario dice «Si da 4, entonces 4³ y (−8)² deben dar lo mismo.»: falta el renglón (−8)² = 64, así que no se ve que los dos lados coinciden (Coli sí lo dice en EG-15).",
+    "debe": "Dos renglones, «4³ = 64» y «(−8)² = 64», para que se vea que los dos dan 64.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "contenido",
+    "id": "ALG-40·01"
+   },
+   {
+    "pieza": "slide",
+    "donde": "D30 (ejemplo guiado, nota del paso 2)",
+    "que": "La nota repite su título: «Índice impar» y debajo «Índice impar: la raíz de un negativo existe.».",
+    "debe": "Título «Índice impar» y texto «La raíz de un negativo existe.».",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "alta",
+    "tipo": "ortografía",
+    "id": "ALG-40·02"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, frase de entrada) y D15",
+    "que": "S2 abre con «Ya sabes que el denominador es la raíz: falta ver el numerador.», pero S1 ya enseñó el numerador: su cuadro «El exponente fraccionario» (web-02 y D15) trae «El numerador es la potencia» y «En cualquier orden», y Coli los explica en S1-16 y S1-17.",
+    "debe": "Dejar en S1 solo la fila del denominador (a^{1/n} = ⁿ√a) y pasar las otras dos a S2, o cambiar la frase de entrada de S2.",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-40·03"
+   }
+  ],
+  "ALG-41": [
+   {
+    "pieza": "slide",
+    "donde": "D64 (S6, paso 2 «Voltear el sentido»)",
+    "que": "La nota «Por qué: Con base menor que 1, se voltea.» no pone la condición completa: la base tiene que estar entre 0 y 1, como dicen D62, el título de la lámina, la web («base entre 0 y 1: se voltea») y Coli (S6-09).",
+    "debe": "«Con base entre 0 y 1, se voltea.»",
+    "regla": "contenido",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "contenido",
+    "id": "ALG-41·01"
+   },
+   {
+    "pieza": "web",
+    "donde": "web-02 (S2, subtítulos de las dos tarjetas)",
+    "que": "«Nueve a la x da 27» y «Ocho a la x da 4» mezclan el número en letra y en cifra y escriben la ecuación en palabras; en la slide son «Bases distintas: base 3» y «Bases distintas: base 2».",
+    "debe": "«Bases distintas: base 3» y «Bases distintas: base 2», como en la slide.",
+    "regla": "ortografía",
+    "alcance": "leccion",
+    "seguridad": "media",
+    "tipo": "ortografía",
+    "id": "ALG-41·02"
+   }
+  ]
+ }
+}

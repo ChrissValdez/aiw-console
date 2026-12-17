@@ -1,5 +1,15 @@
 # Reglas de formato y guion de Método Cantú
 
+> **v3.27 · 17 de diciembre de 2026 · Cuenta Chris.** La revisión de las lecciones de mate se arregla de fondo (Chris,
+> 17-dic: los errores se escapaban de las revisiones y las correcciones «para todas» regresaban). Toda revisión entra al
+> candado de cantu-lessons (`node candado/candado.cjs`), que sale en rojo si algo empeora contra su línea base, y cada
+> corrección de Chris lleva una trampa que prueba que el candado la atrapa (sección 11). C33 nueva, «La escalera de las
+> cuentas en el celular»: una cuenta que no cabe se acomoda con escalones fijos, nunca con una excepción de una sola lección.
+> La sección 10 suma los ocho estándares de diseño que se miden en lo dibujado (V1 a V8) y la hoja de la casa. C1 gana su
+> revisión en lo dibujado (R4, de ALG-12). Sin variantes de web ni de slide, y la revisión con IA queda en «Opus revisa,
+> Fable reescribe» (Chris, 17-dic: «apruebo tu estrategia»). El punto 6 de la sección 12 pide a Chris cómo leer el «nunca
+> se encoge» de C32 junto a C33.
+>
 > **v3.26 · 15 de diciembre de 2026 · Cuenta Chris.** Español: ESP-L2, ESP-L3, ESP-L13, ESP-L21, ESP-L30, ESP-L35 y ESP-L36
 > dicen lo que Chris aprobó sobre la revisión a fondo de la tanda 1 («vamos a tus recomendaciones»): la slide con Roboto
 > Slab e Inter, los rótulos y la acción en tinta café, la trampa pegada a su opción en vocabulario, la acción en el mismo
@@ -142,7 +152,8 @@
 - **Una regla nueva o corregida se escribe en su lugar,** no al final: se reescribe la regla con su clave, y la versión
   vieja se queda solo en el historial. Ninguna regla vieja que choque se deja escrita aquí.
 - **Si la aplica un programa** (el presentador de Coli, el programa que graba, una herramienta), el programa se cambia en el
-  mismo cambio que la regla. Si tiene revisión, la revisión también, y entra a `feedback.cjs --todo` el mismo día.
+  mismo cambio que la regla. Si tiene revisión, la revisión también, y entra al candado de `cantu-lessons`
+  (`node candado/candado.cjs`) el mismo día, con su trampa (sección 11).
 - **Si dos reglas chocan** y no está claro cuál vale, o el choque cambia lo que ve el alumno, va a la sección 12, «Lo que
   necesita a Chris», y no se adivina.
 - **Lo que este documento no cubre:** cómo se reparten las líneas y las cuentas (`LINEAS.md` y `ASIGNACIONES.md`, al
@@ -275,8 +286,11 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
 
 ### Cómo se acomoda una cuenta
 - **C1 · Texto y fórmula no van en el mismo renglón.** Toda operación con su resultado, comparación o comprobación va en su
-  bloque centrado, debajo del texto, con los renglones desde el mismo borde izquierdo.
-  ↳ Vale en: web y slide · Revisión: regla 29 (rojo en las cinco áreas) · Origen: regla 29.
+  bloque centrado, debajo del texto, con los renglones desde el mismo borde izquierdo. El «Procedimiento» va a todo lo
+  ancho y sus cuentas en ese bloque centrado.
+  ↳ Vale en: web y slide · Revisión: regla 29 (rojo en las cinco áreas) y, en lo dibujado, R4 de `revisa-dibujado.cjs`
+  (rojo, en el candado) · Origen: regla 29; lo dibujado, Chris 16-dic en ALG-12 (en `REGLAS-DEL-GUION.md` quedó como
+  «E8», que aquí es otra regla: «Comprobar» es paso propio).
 - **C2 · Procedimientos completos (no negociable).** Cada transformación en su renglón; si entre dos renglones hay dos
   operaciones, va el renglón de en medio.
   ↳ Vale en: web, slide y quizzes · Revisión: `un-paso.cjs` (criba, a mano) · Origen: A.3.
@@ -475,7 +489,27 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   enteras aunque en el celular queden bajo el piso. Solo ellas: cualquier otro renglón bajo el piso sigue en rojo.
   ↳ Vale en: web · Revisión: «El piso de la cuenta» de `tools/revision` en cantu-lessons (rojo); la excepción la aplica
   `geometria-analitica/herramientas/gan/excepciones.py` de metodo-cantu-uanl al traer el informe (PR 89) · Origen: la
-  349; la excepción, Chris 15-dic.
+  349; la excepción, Chris 15-dic. Cómo se parte o se reacomoda sin decidirlo lección por lección: C33 (y el punto 6 de la
+  sección 12).
+- **C33 · La escalera de las cuentas en el celular (Chris, 17-dic: «si se desborda, aplica esta solución»; «al generar
+  excepciones por doquier, las reglas ya no sirven»).** Cuando una cuenta no cabe a lo ancho de la web, la hoja de la casa
+  la mide y prueba estos escalones en orden; se queda con el primero que cabe:
+  1. **Escalón 1 · Cabe:** se queda como está.
+  2. **Escalón 2 · Una lista, una frase o una serie de datos con comas** pasan a renglones, uno debajo de otro.
+  3. **Escalón 3 · Se parte en el signo:** primero en el «=» (o «<», «>», «≤», «≥», «≠», «≈», «→», «⇒»); si no hay, en un «+»,
+     «−», «×» o «·». Se parte primero el renglón más largo, con su color, y cada trozo nuevo empieza con su signo, desde
+     la misma orilla (C6, C14). Después de cada corte se prueba si achicar un poco basta sin bajar del piso; si no, se
+     vuelve a partir, hasta seis cortes.
+  4. **Escalón 4 · Se achica,** nunca debajo de 24,3 px (C32).
+  5. **Escalón 5 · No cabe con nada:** la cuenta se queda entera, se desliza de lado con una sombra que lo avisa y sale en rojo
+     (V8), para partirla a mano en el borrador, en dos pasos.
+  Un caso nuevo que la escalera no resuelve se arregla con un escalón nuevo para todas las lecciones, nunca con una
+  excepción de una sola. Solo vale en la web: la slide tiene su propio acomodo (S8 a S11). Una tarjeta escondida del ejemplo
+  se mide cuando aparece.
+  ↳ Vale en: web · Lo aplica: la hoja de la casa (`tools/revision/lib/hoja-de-la-casa/casa.js` en cantu-lessons), que se
+  agrega a cada página al compilar · Revisión: V8 de `candado/estandares.cjs`, a 390 px y con todas las tarjetas abiertas
+  (rojo, en el candado) · Origen: Chris 17-dic, piloto con el bloque de cuentas (de 187 cuentas que no cabían en el
+  celular quedaron 20, anotadas en la línea base para partirse en el borrador).
 ---
 
 ## 4. El ejemplo guiado
@@ -961,6 +995,20 @@ web (secciones 2 a 5).
 - **Los guiones de mate no dicen «PAA» ni «sin calculadora»,** para que las grabaciones sirvan también en el curso de
   admisión UANL.
 - **Sin palabras del sistema:** ni ids, ni «bloque», ni nombres de archivos.
+- **Los estándares de diseño se miden en lo dibujado (Chris, 17-dic: espaciados, márgenes, combinación de color, exceso de
+  texto, diapositiva mal aprovechada).** Ocho medidas sobre la página ya pintada, en rojo dentro del candado
+  (`candado/estandares.cjs`): **V1** el motor achicó la letra a menos de 90 %; **V2** algo se sale de la lámina o la web se
+  mueve de lado en el celular; **V3** texto a menos de 24 px de la orilla de la lámina; **V4** más de 80 palabras de prosa
+  en una lámina; **V5** lo que hay ocupa menos de 35 % del alto de la lámina; **V6** contraste menor a 3:1 entre la letra y
+  su fondo; **V7** letra de menos de 18 px en la slide o de 11 px en la web; **V8** una cuenta que no cabe en el celular
+  (C33). Se llaman V para no confundirlas con las D de densidad.
+- **La forma común vive en la hoja de la casa (Chris, 17-dic: «corrijo algo en una lección y más adelante me vuelvo a
+  topar el mismo error»).** Lo que vale para todas las lecciones se escribe una vez en
+  `cantu-lessons/tools/revision/lib/hoja-de-la-casa/` y se agrega a cada página al compilar: la escalera de C33 y la guarda
+  del contraste. Ninguna lección lleva un `<style>` nuevo; el candado lo marca en rojo.
+- **La guarda del contraste (17-dic):** una letra que quedaría con menos de 3:1 porque usa el color del borde de un papel
+  (el verde o el dorado) se pinta con la tinta de ese mismo papel. Si Chris quiere otro tono, se cambia en la hoja de la
+  casa, en un solo lugar.
 - **El nombre del curso** que ve el alumno es «Curso para el examen de admisión UDEM y Tec» (el de PIEZAS-28, versión 49,
   sin el «(PAA)» que llevó hasta el 10-dic; antes, PIEZAS-9 decía «Curso para Examen de admisión»).
 
@@ -972,7 +1020,24 @@ web (secciones 2 a 5).
 - **Lo que Chris corrige en una lección se vuelve regla aquí**, no solo un arreglo en esa lección, y vale para cualquier
   curso nuevo.
 - **Una regla nueva entra con su guarda el mismo día,** y la guarda vieja que la contradiga se apaga en el mismo cambio.
-- **Herramientas de la lección:** `feedback.cjs --todo` (todas las revisiones juntas), `pasos.cjs`, `por-grabar.cjs`,
+- **Cada corrección de Chris es una de tres cosas, y se arregla en su lugar (17-dic):**
+  - **Una regla nueva** (vale para todas las lecciones): se escribe aquí, se arregla donde la comparten todas (la hoja de la
+    casa, el generador o el reproductor) y entra a `candado/errores-de-chris.json` con la revisión que la atrapa y su
+    trampa, una copia con el error metido que tiene que salir en rojo.
+  - **Un escalón nuevo** de una regla que ya existe (un caso que no cubría): se agrega a la escalera de esa pieza, para
+    todas las lecciones, con su prueba (C33). Nunca una excepción de una sola lección.
+  - **Un error de una sola lección** (un número, una palabra): ese sí se arregla en la lección.
+  Una corrección no se da por hecha hasta que el candado la atrapa.
+- **El candado no deja empeorar:** lo que ya fallaba queda en su línea base (`candado/linea-base.json`) y solo puede bajar.
+  Subirla para que pase un cambio necesita el sí de Chris.
+- **Sin variantes (Chris, 17-dic):** no se hacen variantes de web ni de slide, salvo que Chris pida ideas para un concepto
+  nuevo.
+- **La revisión con IA (Chris, 17-dic: «apruebo tu estrategia»):** primero el candado, que no cuesta; luego Opus 5.5 revisa
+  las fotos de las láminas y el guion de Coli, y Fable 5.2 solo reescribe las frases de Coli que se marcaron. Sonnet no
+  revisa: en la prueba del 17-dic vio 20 de 23 errores sembrados en las láminas, contra 22 o 23 de Opus y Fable, y se le fue
+  una falta de ortografía en las dos vueltas. El reporte: `/mnt/project-files/revision-de-fondo/Prueba-grande-modelos-17-dic.md`.
+- **Herramientas de la lección:** `node candado/candado.cjs` (todas las revisiones juntas, contra su línea base; incluye
+  `feedback.cjs`), `pasos.cjs`, `por-grabar.cjs`,
   `guiones-bloque.cjs`, `validar.cjs`, `compila-web.cjs` y `compila-slide.cjs` (en `cantu-lessons/voz-coli/herramientas/` y `tools/revision/`).
 - **Resumen de cada lección** en `voz-coli/resumen/<L>.md`: lo narrado, el texto que se quitó, los pasos agregados, los
   errores comunes y la revisión final.
@@ -1037,6 +1102,12 @@ Choques que no se pueden resolver con «gana la más reciente», o que cambian l
    sola vez.
 5. **El cuadro de dos columnas (C31) y la fórmula en la retro de los quizzes.** *Resueltos el 13-dic:* Chris aprobó las dos
    recomendaciones («sí»): el cuadro en todas las lecciones (C31) y la fórmula solo en retros nuevas o corregidas (sección 8).
+6. **El «nunca se encoge» de C32 y la escalera de C33 (17-dic).** C32 dice que una cuenta de la web que no cabe «se parte
+   por el «=» o se reacomoda, nunca se encoge». La escalera de C33 primero parte y reacomoda, pero sí achica un poco
+   cuando eso basta, sin bajar nunca de 24,3 px. Así está hoy en las 438 páginas.
+   **Recomendación:** leer «nunca se encoge» como «nunca debajo de 24,3 px», porque así una cuenta que casi cabe no se
+   parte en tres renglones por un pelo, y el piso que protege al alumno se respeta igual. Si Chris prefiere que nunca se
+   achique, se quita ese escalón en un solo lugar (`casa.js`) y unas 85 cuentas más se parten o se deslizan.
 
 ---
 
@@ -1108,6 +1179,7 @@ Ganó la regla más reciente, salvo donde se dice otra razón. Los documentos vi
 | El porqué de cada regla vieja (regla 29, sistema web y slide) | `cantu-lessons/docs/DISENO-DE-LECCIONES.md` |
 | Guion por bloque y fórmulas en voz alta | `cantu-lessons/voz-coli/GUIA-DE-ESTILO.md` (donde choque, manda este documento) |
 | Por qué se repetían los errores (13-dic) | `/mnt/project-files/reglas-mate/REPORTE-REGLAS-MATE-2026-12-13.md` |
+| La revisión de fondo: candado, trampas, escalera y modelos (17-dic) | `/mnt/project-files/revision-de-fondo/` |
 | Retro de Matemáticas | `cantu-quizzes-latex/PAA/Examen Simulador PAA (Aprende Libre)/manual-retroalimentacion.md` |
 | Historial de las reglas de español, con las palabras de Chris (no se lee para trabajar) | `cantu-espanol/docs/ESTRUCTURA-LECCION.md` |
 | Por qué se ordenaron las reglas de español (13-dic) | `/mnt/project-files/reglas-espanol/REPORTE-REGLAS-ESPANOL-2026-12-13.md` |

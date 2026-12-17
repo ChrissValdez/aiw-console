@@ -507,9 +507,10 @@ Vale para la web, la slide y, donde se dice, la retroalimentación de los quizze
   excepción de una sola. Solo vale en la web: la slide tiene su propio acomodo (S8 a S11). Una tarjeta escondida del ejemplo
   se mide cuando aparece.
   ↳ Vale en: web · Lo aplica: la hoja de la casa (`tools/revision/lib/hoja-de-la-casa/casa.js` en cantu-lessons), que se
-  agrega a cada página al compilar · Revisión: V8 de `candado/estandares.cjs`, a 390 px y con todas las tarjetas abiertas
-  (rojo, en el candado) · Origen: Chris 17-dic, piloto con el bloque de cuentas (de 187 cuentas que no cabían en el
-  celular quedaron 20, anotadas en la línea base para partirse en el borrador).
+  agrega a cada página al compilar. La cuenta partida sigue diciendo por dentro su LaTeX de siempre, porque Coli halla cada
+  renglón por él · Revisión: V8 de `candado/estandares.cjs`, a 390 px y con todas las tarjetas abiertas, y R5 de
+  `revisa-dibujado.cjs` (Coli halla la cuenta partida), las dos en rojo dentro del candado · Origen: Chris 17-dic, piloto con el bloque de cuentas (de 187 cuentas que no cabían en el
+  celular quedaron 22, en 20 lecciones, anotadas en la línea base para partirse en el borrador).
 ---
 
 ## 4. El ejemplo guiado

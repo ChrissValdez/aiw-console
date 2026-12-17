@@ -7291,6 +7291,399 @@
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/arreglo-resto-17dic",
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "alg-72",
+      "rama": "tanda/claridad-17dic/alg-72",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de ALG-72: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "ALG-72",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/alg-72",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "ari-16",
+      "rama": "tanda/claridad-17dic/ari-16",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de ARI-16: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "ARI-16",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/ari-16",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "est-13",
+      "rama": "tanda/claridad-17dic/est-13",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de EST-13: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "EST-13",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/est-13",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "est-26",
+      "rama": "tanda/claridad-17dic/est-26",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de EST-26: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "EST-26",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/est-26",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "fun-08",
+      "rama": "tanda/claridad-17dic/fun-08",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de FUN-08: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "FUN-08",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/fun-08",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "geo-11",
+      "rama": "tanda/claridad-17dic/geo-11",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de GEO-11: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "GEO-11",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/geo-11",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "geo-45",
+      "rama": "tanda/claridad-17dic/geo-45",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de GEO-45: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "GEO-45",
+        "ALCANCE": "Toda la lección: cada procedimiento de la teoría, sus casos y problemas, y el «Ejemplo paso a paso». Tu rama sale de origin/main.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/geo-45",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      }
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "resto-alg-65",
+      "rama": "tanda/claridad-17dic/resto-alg-65",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de ALG-65: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "ALG-65",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-alg-65",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "desde": "origin/claude/claridad-tanda1-17dic"
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "resto-alg-12",
+      "rama": "tanda/claridad-17dic/resto-alg-12",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de ALG-12: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "ALG-12",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-alg-12",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "desde": "origin/claude/claridad-tanda1-17dic"
+    },
+    {
+      "lote": "claridad-17dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "modelo": "claude-fable-5-2",
+      "esfuerzo": "high",
+      "id": "resto-ari-01",
+      "rama": "tanda/claridad-17dic/resto-ari-01",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Claridad completa de ARI-01: dos alumnos Opus leen todos los procedimientos, Fable reescribe, segunda ronda y corrección (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/claridad-17dic.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/claridad-17dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LEC": "ARI-01",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/claridad-17dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-ari-01",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "desde": "origin/claude/claridad-tanda1-17dic"
     }
   ]
 }

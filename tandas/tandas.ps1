@@ -144,8 +144,12 @@ function Tabla {
     $col = 'Gray'
     switch -Regex ($e.estado) { '^listo' { $col = 'Green' } '^corriendo' { $col = 'Cyan' } 'detenido|limite|fallo|bloqueado' { $col = 'Yellow' } }
     $extra = ''; if ($e.minutos) { $extra = (" · {0} min" -f $e.minutos) }
+    if ($e.costo_usd) { $extra += (" · {0:N2} USD" -f [double]$e.costo_usd) }
     Write-Host ("  {0,-22} {1,-34} {2}{3}" -f $t.id, $txt, ([string]$e.resultado).Replace('RESULTADO: ', ''), $extra) -ForegroundColor $col
   }
+  # el gasto del lote (claridad-17dic, Chris: «cómo podemos monitorear que no se pase de gasto»)
+  $g = 0.0; foreach ($t in $trabajos) { $g += [double]$est[$t.id].costo_usd }
+  Write-Host ("  Gastado en este lote: {0:N2} USD equivalentes (una sesión que sigue corriendo se suma al terminar; cada una se corta sola en su tope)." -f $g) -ForegroundColor Cyan
 }
 if ($Estado) { Tabla; exit 0 }
 

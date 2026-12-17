@@ -19,6 +19,9 @@
     -Estado     enseña cómo va el lote (se puede correr en otra ventana mientras trabaja)
     -Solo       ids separados por coma: corre solo esos trabajos del lote
     -SinPreguntar  no pide el SI de la cuenta (para lanzarlo desde otra sesión, sin nadie frente a la PC)
+    -TopeTotal  USD equivalentes para TODO el lote (lo de corridas anteriores también cuenta). Antes de arrancar cada
+                trabajo suma lo gastado y le agrega lo que costó el trabajo más caro hasta ahora (o su «estimado_usd»);
+                si no cabe, no lo arranca y se detiene limpio: ningún trabajo queda a la mitad. 0 = sin tope total.
 
   Dónde queda todo (fuera de los repos, en la carpeta Metodo_Cantu):
     _tandas\<lote>\<id>\                 el worktree de cada trabajo
@@ -35,6 +38,7 @@ param(
   [switch]$Probar,
   [switch]$Estado,
   [string]$Solo = '',
+  [double]$TopeTotal = 0,
   [switch]$SinPreguntar
 )
 
@@ -149,7 +153,8 @@ function Tabla {
   }
   # el gasto del lote (claridad-17dic, Chris: «cómo podemos monitorear que no se pase de gasto»)
   $g = 0.0; foreach ($t in $trabajos) { $g += [double]$est[$t.id].costo_usd }
-  Write-Host ("  Gastado en este lote: {0:N2} USD equivalentes (una sesión que sigue corriendo se suma al terminar; cada una se corta sola en su tope)." -f $g) -ForegroundColor Cyan
+  $de = ''; if ($TopeTotal -gt 0) { $de = (" de un tope total de {0:N2}" -f $TopeTotal) }
+  Write-Host ("  Gastado en este lote: {0:N2} USD equivalentes{1} (una sesión que sigue corriendo se suma al terminar)." -f $g, $de) -ForegroundColor Cyan
 }
 if ($Estado) { Tabla; exit 0 }
 
@@ -376,6 +381,21 @@ try {
 # ---------------------------------------------------------------- el ciclo: arrancar lo que se pueda, recoger lo que acabe
 $script:corriendo = @{}
 $script:parar = $false
+$script:topeTotal = $false
+# -TopeTotal (Chris, 17-dic: «prefiero que termine la mitad de lecciones a que deje lecciones a la mitad»): antes de
+# arrancar un trabajo, lo gastado en el lote más lo que podría costar (el más caro hasta ahora, o su «estimado_usd»,
+# o 25 USD) por cada sesión que corre y la nueva, tiene que caber en el tope total.
+function CabeEnElTope($t) {
+  if ($TopeTotal -le 0) { return $true }
+  $g = 0.0; $mayor = 0.0
+  foreach ($x in $trabajos) { $c = [double]$est[$x.id].costo_usd; $g += $c; if ($c -gt $mayor) { $mayor = $c } }
+  $uno = $mayor; if ($uno -le 0) { $uno = 25.0; if ($t.estimado_usd) { $uno = [double]$t.estimado_usd } }
+  $proy = $g + ($script:corriendo.Count + 1) * $uno
+  if ($proy -le $TopeTotal) { return $true }
+  $script:topeMsg = ("Se detuvo limpio: van {0:N2} USD y {1} costaría unos {2:N2} USD más (lo de la sesión más cara hasta ahora); no cabe en el tope total de {3:N2} USD. Ningún trabajo quedó a la mitad." -f $g, $t.id, $uno, $TopeTotal)
+  Anota $script:topeMsg
+  return $false
+}
 Anota "Lote ${Lote}: empieza con la cuenta $firma, hasta $Max a la vez$(if ($Continuar) { ' (-Continuar)' })"
 Write-Host ''
 Write-Host "Lote ${Lote}: hasta $Max sesiones a la vez. No cierres esta ventana. Para ver cómo va, en otra ventana:" -ForegroundColor Cyan
@@ -393,12 +413,13 @@ while ($true) {
       if ($d -and ((EstadoDe $d) -match '^(detenido|fallo|limite|bloqueado)$')) { $e.estado = 'bloqueado'; $e.resultado = "Espera a $d, que no terminó LISTO."; Guarda; break }
     }
   }
-  if (-not $script:parar) {
+  if (-not $script:parar -and -not $script:topeTotal) {
     foreach ($t in $trabajos) {
       if ($script:corriendo.Count -ge $Max) { break }
       if ($est[$t.id].estado -ne 'pendiente' -or (NoSeCorre $t)) { continue }
       $listas = $true
       foreach ($d in @($t.depende_de)) { if ($d -and ((EstadoDe $d) -notmatch '^listo')) { $listas = $false } }
+      if ($listas -and -not (CabeEnElTope $t)) { $script:topeTotal = $true; break }
       if ($listas) { Arranca $t; Guarda }
     }
   }
@@ -427,7 +448,11 @@ $gasto = 0.0; foreach ($e in $est.Values) { $gasto += [double]$e.costo_usd }
 Write-Host ''
 Write-Host ("Equivalente de este lote: {0:N2} USD (la suscripción no lo cobra; sirve para comparar)." -f $gasto)
 $pend = @($trabajos | Where-Object { $est[$_.id].estado -match '^(pendiente|detenido|fallo|limite|bloqueado)$' -and -not (NoSeCorre $_) })
-if ($script:parar) {
+if ($script:topeTotal) {
+  Ojo $script:topeMsg
+  Ojo "Para seguir con un tope mayor, en esta misma ventana:"
+  Ojo "   powershell -ExecutionPolicy Bypass -File tandas\tandas.ps1 -Lote $Lote -Cuenta $Cuenta -Continuar -TopeTotal <USD>"
+} elseif ($script:parar) {
   $otra = 'chris'; if ($Cuenta -eq 'chris') { $otra = 'pato' }
   Ojo "La cuenta $Cuenta llegó a su límite. Sigue donde se quedó con la otra, en esta misma ventana:"
   Ojo "   powershell -ExecutionPolicy Bypass -File tandas\tandas.ps1 -Lote $Lote -Cuenta $otra -Continuar"

@@ -7603,14 +7603,14 @@
       "vars": {
         "MC": "{{MC}}",
         "LEC": "ALG-65",
-        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (aprobado por Chris y ya en main: el commit c1e680e18, «Claridad tanda 1») y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
         "TOPE": "60",
         "REG": "{{MC}}/_tandas/registro/claridad-17dic",
         "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-alg-65",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       },
-      "desde": "origin/claude/claridad-tanda1-17dic",
+      "desde": "origin/main",
       "estimado_usd": 25
     },
     {
@@ -7644,14 +7644,14 @@
       "vars": {
         "MC": "{{MC}}",
         "LEC": "ALG-12",
-        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (aprobado por Chris y ya en main: el commit c1e680e18, «Claridad tanda 1») y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
         "TOPE": "60",
         "REG": "{{MC}}/_tandas/registro/claridad-17dic",
         "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-alg-12",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       },
-      "desde": "origin/claude/claridad-tanda1-17dic",
+      "desde": "origin/main",
       "estimado_usd": 25
     },
     {
@@ -7685,14 +7685,14 @@
       "vars": {
         "MC": "{{MC}}",
         "LEC": "ARI-01",
-        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (rama origin/claude/claridad-tanda1-17dic, de la que sale tu rama, sin fusionar todavía) y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
+        "ALCANCE": "El «Ejemplo paso a paso» de esta lección ya se rehízo con este método la noche del 17-dic (aprobado por Chris y ya en main: el commit c1e680e18, «Claridad tanda 1») y pasó dos rondas de alumnos. Ahora toca el resto: cada procedimiento de la teoría, sus casos y problemas. Los alumnos leen la lección completa; en el ejemplo, arregla solo lo que marquen como grave.",
         "TOPE": "60",
         "REG": "{{MC}}/_tandas/registro/claridad-17dic",
         "TRABAJO": "{{MC}}/_tandas/registro/claridad-17dic/resto-ari-01",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       },
-      "desde": "origin/claude/claridad-tanda1-17dic",
+      "desde": "origin/main",
       "estimado_usd": 25
     }
   ]

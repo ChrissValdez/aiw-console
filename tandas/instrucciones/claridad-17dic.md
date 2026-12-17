@@ -86,7 +86,7 @@ seguir cada renglón de cada procedimiento y luego resolver uno parecido solo:
 - **Los alumnos pueden equivocarse.** Si un hallazgo no procede, no lo hagas. Si pide algo contrario a REGLAS, gana la
   regla, o va a «Para Chris».
 - **Ejemplos de esta misma revisión:** el «Ejemplo paso a paso» de ALG-65, ALG-12 y ARI-01 ya pasó por el método.
-  `git diff origin/main origin/claude/claridad-tanda1-17dic -- <fichero>` te enseña cómo quedó (borradores y
+  `git show c1e680e18 -- <fichero>` (ya en main, aprobado por Chris) te enseña cómo quedó (borradores y
   `voz-coli/pasos/`). En ARI-01, el procedimiento hecho a mano en un `htmlBlock` se pasó al bloque nativo `timeline`.
 
 **Qué ficheros tocas:** solo los de {{LEC}}: su borrador (`webBlocks` y `slideBlocks`), su `.slide.variantes.json`, su

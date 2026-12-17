@@ -8,7 +8,9 @@ PC (hora de Monterrey).
   es `RESULTADO: EN CURSO` mientras trabajas, y al final `RESULTADO: LISTO` o `RESULTADO: DETENIDO — <por qué>`. Si ya
   existe, sigue desde donde se quedó.
 - **Tu carpeta de trabajo:** `{{TRABAJO}}` (material, respuestas de los alumnos, bitácoras), fuera de git.
-- **Tu tope:** la sesión se corta sola al llegar a {{TOPE}} USD. Trabaja con economía (abajo, «Gasto»).
+- **Gasto:** el lote tiene un tope total que el lanzador revisa antes de arrancar cada lección, para que ninguna quede
+  a la mitad. Tu sesión solo tiene un freno de emergencia de {{TOPE}} USD (dos o tres veces lo normal). Trabaja con
+  economía (abajo, «Gasto»).
 
 ## Para qué
 
@@ -119,8 +121,7 @@ y nunca en `../cantu-revisiones`. Nada se fusiona: Chris revisa primero.
 - Lee `{{REGLAS_CASA}}` por regla, no completa. Para leer bitácoras largas de compilación o del candado, usa un subagente
   con `model: sonnet` que te devuelva solo lo que salió en rojo o amarillo nuevo.
 - No repitas una compilación si no cambió nada.
-- Si ves que no te alcanza para la ronda 2, deja la ronda 1 con commit y el candado en verde, y termina en `DETENIDO —
-  sin tope para la ronda 2`.
+- Haz commit al cerrar la ronda 1 (con el candado en verde): si algo corta la sesión, lo hecho no se pierde.
 
 ## Tu reporte
 

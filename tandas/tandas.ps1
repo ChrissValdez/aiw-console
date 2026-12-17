@@ -12,7 +12,9 @@
 
   Parámetros:
     -Lote       el lote de la cola que se corre (el campo «lote» de cada trabajo)
-    -Cuenta     pato (por omisión: usa $HOME\.claude-pato) o chris (la carpeta normal de Claude Code)
+    -Cuenta     pato (por omisión: usa $HOME\.claude-pato), chris (la carpeta normal de Claude Code) o api (los créditos
+                de API de la organización: la llave va en $env:ANTHROPIC_API_KEY de esta ventana o en el fichero
+                $HOME\.llave-anthropic-api; ahí el USD de -Estado es dinero de verdad, y conviene -TopeTotal)
     -Max        cuántas sesiones a la vez (por omisión 6)
     -Continuar  sigue un lote que ya corrió: lo LISTO no se repite y lo cortado sigue desde su reporte
     -Probar     solo enseña qué correría y en qué orden; no gasta nada
@@ -32,7 +34,7 @@
 #>
 param(
   [Parameter(Mandatory = $true)][string]$Lote,
-  [ValidateSet('pato', 'chris')][string]$Cuenta = 'pato',
+  [ValidateSet('pato', 'chris', 'api')][string]$Cuenta = 'pato',
   [int]$Max = 6,
   [switch]$Continuar,
   [switch]$Probar,
@@ -198,17 +200,29 @@ if ($Probar) {
   exit 0
 }
 
-# ---------------------------------------------------------------- la cuenta (sin llave de API)
+# ---------------------------------------------------------------- la cuenta (sin llave de API, salvo -Cuenta api)
+# -Cuenta api (Chris, 17-dic: los 200 USD de API de la organización): la llave sale de esta ventana o de un fichero que
+# solo vive en la PC; nunca se escribe en el registro ni en git. Las sesiones usan su propia carpeta de Claude Code.
+$llave = ''
+if ($Cuenta -eq 'api') {
+  $llave = [string]$env:ANTHROPIC_API_KEY
+  $fLlave = Join-Path $HOME '.llave-anthropic-api'
+  if (-not $llave -and (Test-Path $fLlave)) { $llave = ([string](Get-Content $fLlave -Raw)).Trim() }
+  if (-not $llave) { Alto "Con -Cuenta api falta la llave: ponla en esta ventana con `$env:ANTHROPIC_API_KEY = '...' o en $fLlave." }
+}
 Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
 Remove-Item Env:ANTHROPIC_AUTH_TOKEN -ErrorAction SilentlyContinue
-if ($Cuenta -eq 'pato') { $env:CLAUDE_CONFIG_DIR = Join-Path $HOME '.claude-pato' } else { Remove-Item Env:CLAUDE_CONFIG_DIR -ErrorAction SilentlyContinue }
+if ($Cuenta -eq 'pato') { $env:CLAUDE_CONFIG_DIR = Join-Path $HOME '.claude-pato' }
+elseif ($Cuenta -eq 'api') { $env:CLAUDE_CONFIG_DIR = Join-Path $HOME '.claude-api'; $env:ANTHROPIC_API_KEY = $llave }
+else { Remove-Item Env:CLAUDE_CONFIG_DIR -ErrorAction SilentlyContinue }
 $cfg = [string]$env:CLAUDE_CONFIG_DIR
 foreach ($c in @('claude', 'git')) { if (-not (Get-Command $c -ErrorAction SilentlyContinue)) { Alto "No encuentro «$c» en esta PC." } }
 $conf = Join-Path $HOME '.claude.json'; if ($cfg) { $conf = Join-Path $cfg '.claude.json' }
 $correo = ''
 if (Test-Path $conf) { $txt = Get-Content $conf -Raw -Encoding UTF8; if ($txt -match '"emailAddress"\s*:\s*"([^"]+)"') { $correo = $Matches[1] } }
 Write-Host ''
-if ($correo) { Write-Host "Las sesiones van a usar la cuenta: $correo" -ForegroundColor Cyan }
+if ($Cuenta -eq 'api') { $correo = 'creditos-api'; Write-Host 'Las sesiones van a usar los créditos de API de la organización: es dinero de verdad.' -ForegroundColor Cyan }
+elseif ($correo) { Write-Host "Las sesiones van a usar la cuenta: $correo" -ForegroundColor Cyan }
 else { Ojo "No pude ver la cuenta de Claude Code en $conf. Si nunca entraste con ella, corre «claude», entra, y sal con /exit." }
 if ($SinPreguntar) { $si = 'SI'; Write-Host 'Sin preguntar (-SinPreguntar): se usa esa cuenta.' } else { $si = Read-Host 'Si es la cuenta que quieres gastar, escribe SI' }
 if ($si.Trim().ToUpper() -ne 'SI') { Alto 'No lancé nada.' }
@@ -288,10 +302,11 @@ function Instrucciones($t, [string]$dir) {
 
 # Cada sesión corre en su propio proceso de PowerShell (Start-Job), en su worktree.
 $bloque = {
-  param($dir, $cfg, $claudeArgs, $salida)
+  param($dir, $cfg, $claudeArgs, $salida, $llave)
   [Console]::OutputEncoding = [Text.Encoding]::UTF8
   $env:PYTHONUTF8 = '1'
   Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
+  if ($llave) { $env:ANTHROPIC_API_KEY = $llave }
   if ($cfg) { $env:CLAUDE_CONFIG_DIR = $cfg } else { Remove-Item Env:CLAUDE_CONFIG_DIR -ErrorAction SilentlyContinue }
   Set-Location $dir
   $a = @($claudeArgs)
@@ -333,7 +348,7 @@ function Arranca($t) {
   foreach ($x in @($t.dirs_extra)) { if ($x) { $args2 += @('--add-dir', (Join-Path $mc $x)) } }
   if ($sigue -and $e.sesion -and ($e.cuenta -eq $firma)) { $args2 += @('--resume', [string]$e.sesion) }
   $salida = Join-Path $reg ("{0}-{1}.json" -f $t.id, (Get-Date -Format 'yyyyMMdd-HHmmss'))
-  $job = Start-Job -Name $t.id -ScriptBlock $bloque -ArgumentList $dir, $cfg, $args2, $salida
+  $job = Start-Job -Name $t.id -ScriptBlock $bloque -ArgumentList $dir, $cfg, $args2, $salida, $llave
   $e.estado = 'corriendo'; $e.inicio = (Get-Date -Format 's'); $e.cuenta = $firma; $e.intentos = [int]$e.intentos + 1
   $e | Add-Member -Force NoteProperty reanudar $false
   $script:corriendo[$t.id] = @{ job = $job; salida = $salida; t0 = (Get-Date); modelo = $modelo; tope = $tope }
@@ -355,7 +370,7 @@ function Termina([string]$id) {
   }
   $costo = 0.0; $tipo = 'sin-json'; $fallo = $false; $res = ''
   if ($j) { $costo = [double]$j.total_cost_usd; $tipo = [string]$j.subtype; $fallo = [bool]$j.is_error; $res = [string]$j.result; if ($j.session_id) { $e.sesion = [string]$j.session_id } }
-  $limite = ($fallo -and ($res -match '(?i)limit')) -or ((-not $j) -and ($txt -match '(?i)usage limit|hit your limit|limit reached'))
+  $limite = ($fallo -and ($res -match '(?i)limit|credit balance')) -or ((-not $j) -and ($txt -match '(?i)usage limit|hit your limit|limit reached'))
   $r = PrimerRenglon (Join-Path $reg "$id.md")
   $e.fin = (Get-Date -Format 's'); $e.minutos = [double]$e.minutos + $min; $e.costo_usd = [double]$e.costo_usd + $costo; $e.resultado = $r
   if ($r -match '^RESULTADO: LISTO') {

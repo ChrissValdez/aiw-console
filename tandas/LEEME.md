@@ -71,6 +71,21 @@ Un trabajo nuevo lleva `"repo": "metodo-cantu-uanl"` y sus rutas empiezan con la
 `calculo-diferencial/herramientas/quizzes/generar.py`). Los trabajos viejos de `cola.json` conservan sus rutas de antes;
 los de Cálculo ya apuntan al repo nuevo y los de Geometría al viejo, que se archiva.
 
+## Con los créditos de API (`-Cuenta api`)
+
+Para gastar los créditos de API de una organización (por ejemplo los 200 USD mensuales de «Pato's Individual Org»), en
+lugar de una suscripción. Aquí el gasto **es dinero de verdad**, así que siempre va con `-TopeTotal`.
+
+1. En console.anthropic.com, dentro de esa organización, se crea una llave (API Keys → Create Key) y se copia.
+2. En la ventana de PowerShell de la PC: `$env:ANTHROPIC_API_KEY = 'sk-ant-...'` (dura lo que dure la ventana). Si se
+   quiere dejar guardada, va en el fichero `$HOME\.llave-anthropic-api`, que solo vive en la PC. Nunca en git ni en el registro.
+3. Primero sin gastar: `tandas.ps1 -Lote <lote> -Probar`.
+4. Después: `tandas.ps1 -Lote <lote> -Cuenta api -TopeTotal 170 -Max 2` (y `-Continuar` si el lote ya había corrido).
+
+Con `-Cuenta api`, el `-TopeTotal` cuenta **solo lo que se pagó con la llave** (las filas `api` de `costos.csv`); lo que el
+mismo lote gastó antes con una suscripción no se come el tope. `-Estado` enseña aparte lo pagado con la llave. `-Max 2`
+porque una organización nueva tiene un límite de tokens por minuto bajo: más sesiones a la vez solo se estorban.
+
 ## Lo que todavía no hace
 
 - La consola no se actualiza sola: un hilo la vuelve a armar leyendo el registro de la PC y la republica en la misma liga.

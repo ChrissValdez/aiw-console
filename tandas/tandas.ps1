@@ -396,7 +396,9 @@ try {
 # ---------------------------------------------------------------- el ciclo: arrancar lo que se pueda, recoger lo que acabe
 $script:corriendo = @{}
 $script:parar = $false
-$script:topeTotal = $false
+# Ojo: PowerShell no distingue mayúsculas, así que esta bandera NO puede llamarse $topeTotal: borraría el
+# parámetro -TopeTotal y el lanzador correría sin tope (pasó el 17-dic: EST-13 arrancó con 66 USD de un tope de 75).
+$script:paroPorTope = $false
 # -TopeTotal (Chris, 17-dic: «prefiero que termine la mitad de lecciones a que deje lecciones a la mitad»): antes de
 # arrancar un trabajo, lo gastado en el lote más lo que podría costar (el más caro hasta ahora, o su «estimado_usd»,
 # o 25 USD) por cada sesión que corre y la nueva, tiene que caber en el tope total.
@@ -428,13 +430,13 @@ while ($true) {
       if ($d -and ((EstadoDe $d) -match '^(detenido|fallo|limite|bloqueado)$')) { $e.estado = 'bloqueado'; $e.resultado = "Espera a $d, que no terminó LISTO."; Guarda; break }
     }
   }
-  if (-not $script:parar -and -not $script:topeTotal) {
+  if (-not $script:parar -and -not $script:paroPorTope) {
     foreach ($t in $trabajos) {
       if ($script:corriendo.Count -ge $Max) { break }
       if ($est[$t.id].estado -ne 'pendiente' -or (NoSeCorre $t)) { continue }
       $listas = $true
       foreach ($d in @($t.depende_de)) { if ($d -and ((EstadoDe $d) -notmatch '^listo')) { $listas = $false } }
-      if ($listas -and -not (CabeEnElTope $t)) { $script:topeTotal = $true; break }
+      if ($listas -and -not (CabeEnElTope $t)) { $script:paroPorTope = $true; break }
       if ($listas) { Arranca $t; Guarda }
     }
   }
@@ -463,7 +465,7 @@ $gasto = 0.0; foreach ($e in $est.Values) { $gasto += [double]$e.costo_usd }
 Write-Host ''
 Write-Host ("Equivalente de este lote: {0:N2} USD (la suscripción no lo cobra; sirve para comparar)." -f $gasto)
 $pend = @($trabajos | Where-Object { $est[$_.id].estado -match '^(pendiente|detenido|fallo|limite|bloqueado)$' -and -not (NoSeCorre $_) })
-if ($script:topeTotal) {
+if ($script:paroPorTope) {
   Ojo $script:topeMsg
   Ojo "Para seguir con un tope mayor, en esta misma ventana:"
   Ojo "   powershell -ExecutionPolicy Bypass -File tandas\tandas.ps1 -Lote $Lote -Cuenta $Cuenta -Continuar -TopeTotal <USD>"

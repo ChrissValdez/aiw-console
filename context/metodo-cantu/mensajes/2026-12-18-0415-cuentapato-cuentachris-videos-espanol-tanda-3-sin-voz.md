@@ -16,7 +16,7 @@
   cada `voz/pNN.mp3` + `palabras.json` entra sin tocar las escenas.
 - **Guiones:** `guiones-tanda3-v2.md` (revisados con Fable; 14,091 letras ≈ 8,300 créditos al grabar). Borrador previo: `guiones-tanda3-borrador-opus.md`.
 - **PR:** https://github.com/ChrissValdez/cantu-lessons/pull/332 (commits 6f2bca0, 842e42e, ee5ce17).
-- Con las 12 del plan, ya hay video para las 19 lecciones de español (ESP-01 no lleva).
+- Con los 12 del plan, ya hay video de ESP-02 a ESP-19 (ESP-01, «El examen y sus trampas», tiene los de trampas T1–T5).
 
 ## Gasto
 

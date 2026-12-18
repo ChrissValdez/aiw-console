@@ -319,6 +319,12 @@ Vienen de la memoria de la PC (`C:\Users\chris\.claude\projects\C--Users-chris-D
 - **El tablero del estado de los quizzes** es https://claude.ai/artifact/DWYMW5XrP5kHSkDJbx7myk (sale de `cantu-quizzes-latex/PAA/herramientas/indice/tablero.py`) y se republica siempre en esa misma liga. Las tablas dicen solo «Verificado»; las versiones de cada verificación van en la tabla de abajo (Pato, 28-nov: no recuerda qué es cada versión).
 - **Desde el 28-nov (01:40 UTC) lo lleva Cuenta Chris** (traspaso de Pato para ahorrar tokens; receta en el buzón, aviso «traspaso-tablero-quizzes»). La tarea programada de Cuenta Pato está apagada. Antes la vigilaba cada 3 horas el hilo «Publicar el estado de los quizzes»: si cambió `PAA/` en `main`, revisa el índice contra los repos vecinos, sube `de-fuera.json` si quedó viejo y republica el tablero. Avisa a Pato solo si cambia algún porcentaje.
 
+**De la voz en los videos de redes (Línea K, Pato, 2026-12-18 23:33 UTC):**
+- **Todo video de prueba de redes** se graba con la voz gratis de Microsoft Edge `es-MX-JorgeNeural` (Jorge, México), la misma del modo revisión de Mate con Coli (`metodo-cantu-dashboard`, PR 511). No pide llave ni cuenta. Las letras de variables se escriben solas («la b») para que diga «be».
+- **ElevenLabs no se usa en videos de prueba.** Solo un video que **Chris apruebe por escrito** se graba con ElevenLabs, y **solo con la cuenta de ElevenLabs que Chris pase más adelante**. Las cuentas de Chris y de Pato no se usan: casi no les quedan créditos. Si un video aprobado está listo y aún no llega la cuenta nueva, se deja en espera y se le avisa.
+- **Antes de cada grabación con ElevenLabs** se le dice cuántos créditos va a gastar.
+- Ojo técnico (medido el 18-dic): `edge-tts` usa WebSocket, y el proxy de los hilos en la nube no deja pasar WebSocket (`speech.platform.bing.com` falla). La voz de Jorge se genera en la máquina (PC o laptop) o por Remote Control.
+
 **Del negocio:**
 - **Español y Matemáticas van separados:** un diagnóstico cada uno. Solo se juntan en el simulador.
 - **Las guías de la UDEM:** solo Álgebra I y II. Una referencia nueva se aprueba antes.

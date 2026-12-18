@@ -140,6 +140,17 @@ function NoSeCorre($t) {
   return ''
 }
 
+# Lo que costaron de verdad las sesiones de este lote que corrieron con -Cuenta api (sale de costos.csv). Con -Cuenta api,
+# -TopeTotal cuenta solo esto: lo que corrió antes con una suscripción no se pagó y no debe comerse el tope de los créditos.
+function GastoApi {
+  if (-not (Test-Path $costos)) { return 0.0 }
+  $g = 0.0
+  foreach ($f in @(Import-Csv $costos -Delimiter ';' -Encoding UTF8)) {
+    if ([string]$f.cuenta -like 'api*') { $g += [double]::Parse(([string]$f.costo_usd), $inv) }
+  }
+  return $g
+}
+
 # ---------------------------------------------------------------- -Estado: solo enseñar
 function Tabla {
   Write-Host ''
@@ -157,6 +168,8 @@ function Tabla {
   $g = 0.0; foreach ($t in $trabajos) { $g += [double]$est[$t.id].costo_usd }
   $de = ''; if ($TopeTotal -gt 0) { $de = (" de un tope total de {0:N2}" -f $TopeTotal) }
   Write-Host ("  Gastado en este lote: {0:N2} USD equivalentes{1} (una sesión que sigue corriendo se suma al terminar)." -f $g, $de) -ForegroundColor Cyan
+  $ga = GastoApi
+  if ($ga -gt 0) { Write-Host ("  De eso, pagado con los créditos de API (dinero de verdad): {0:N2} USD." -f $ga) -ForegroundColor Cyan }
 }
 if ($Estado) { Tabla; exit 0 }
 
@@ -226,7 +239,7 @@ elseif ($correo) { Write-Host "Las sesiones van a usar la cuenta: $correo" -Fore
 else { Ojo "No pude ver la cuenta de Claude Code en $conf. Si nunca entraste con ella, corre «claude», entra, y sal con /exit." }
 if ($SinPreguntar) { $si = 'SI'; Write-Host 'Sin preguntar (-SinPreguntar): se usa esa cuenta.' } else { $si = Read-Host 'Si es la cuenta que quieres gastar, escribe SI' }
 if ($si.Trim().ToUpper() -ne 'SI') { Alto 'No lancé nada.' }
-Write-Host 'Probando la suscripción (gasta muy poco)...'
+if ($Cuenta -eq 'api') { Write-Host 'Probando la llave de API (gasta centavos)...' } else { Write-Host 'Probando la suscripción (gasta muy poco)...' }
 # Se prueba una vez cada modelo que pide el lote (por ejemplo Fable), para no arrancar trabajos que van a fallar.
 $modelos = @('opus') + @($trabajos | Where-Object { $_.modelo -and -not (NoSeCorre $_) } | ForEach-Object { [string]$_.modelo })
 foreach ($m in @($modelos | Sort-Object -Unique)) {
@@ -234,7 +247,7 @@ foreach ($m in @($modelos | Sort-Object -Unique)) {
   $okP = $false; try { $okP = -not ($prueba | ConvertFrom-Json).is_error } catch { }
   if (-not $okP) { Write-Host $prueba; Alto "La prueba con el modelo $m falló (arriba). Si dice que llegó a su límite, corre con la otra cuenta: -Cuenta chris o -Cuenta pato." }
 }
-Bien 'Suscripción lista.'
+if ($Cuenta -eq 'api') { Bien 'Llave lista.' } else { Bien 'Suscripción lista.' }
 $firma = ("$Cuenta $correo").Trim()
 
 # ---------------------------------------------------------------- lo que pueden usar las sesiones
@@ -406,6 +419,7 @@ function CabeEnElTope($t) {
   if ($TopeTotal -le 0) { return $true }
   $g = 0.0; $mayor = 0.0
   foreach ($x in $trabajos) { $c = [double]$est[$x.id].costo_usd; $g += $c; if ($c -gt $mayor) { $mayor = $c } }
+  if ($Cuenta -eq 'api') { $g = GastoApi }
   $uno = $mayor; if ($uno -le 0) { $uno = 25.0; if ($t.estimado_usd) { $uno = [double]$t.estimado_usd } }
   $proy = $g + ($script:corriendo.Count + 1) * $uno
   if ($proy -le $TopeTotal) { return $true }
@@ -463,12 +477,16 @@ Guarda
 Tabla
 $gasto = 0.0; foreach ($e in $est.Values) { $gasto += [double]$e.costo_usd }
 Write-Host ''
-Write-Host ("Equivalente de este lote: {0:N2} USD (la suscripción no lo cobra; sirve para comparar)." -f $gasto)
+if ($Cuenta -eq 'api') { Write-Host ("Pagado con los créditos de API en este lote: {0:N2} USD (dinero de verdad). Equivalente de todo el lote: {1:N2} USD." -f (GastoApi), $gasto) }
+else { Write-Host ("Equivalente de este lote: {0:N2} USD (la suscripción no lo cobra; sirve para comparar)." -f $gasto) }
 $pend = @($trabajos | Where-Object { $est[$_.id].estado -match '^(pendiente|detenido|fallo|limite|bloqueado)$' -and -not (NoSeCorre $_) })
 if ($script:paroPorTope) {
   Ojo $script:topeMsg
   Ojo "Para seguir con un tope mayor, en esta misma ventana:"
   Ojo "   powershell -ExecutionPolicy Bypass -File tandas\tandas.ps1 -Lote $Lote -Cuenta $Cuenta -Continuar -TopeTotal <USD>"
+} elseif ($script:parar -and $Cuenta -eq 'api') {
+  Ojo "Se acabaron los créditos de API (o la organización llegó a su límite de gasto). Lo que iba a la mitad sigue después con:"
+  Ojo "   powershell -ExecutionPolicy Bypass -File tandas\tandas.ps1 -Lote $Lote -Cuenta chris -Continuar"
 } elseif ($script:parar) {
   $otra = 'chris'; if ($Cuenta -eq 'chris') { $otra = 'pato' }
   Ojo "La cuenta $Cuenta llegó a su límite. Sigue donde se quedó con la otra, en esta misma ventana:"

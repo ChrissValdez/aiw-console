@@ -1,0 +1,1656 @@
+{
+ "_leeme": "Decisiones aprobadas por Chris el 18-dic-2026 (nivel 1 de Simplificar-219-lecciones-propuesta.pdf). a: K se queda, R se queda con recortes, J se junta en 'into', Q se quita (se archiva). cut: partes que se quitan ya. vid: partes que sustituye un video; NO se quitan hasta que ese video exista y esté aprobado. mv: partes de una lección que se quita y pasan a otra.",
+ "lecciones": {
+  "ARI-01": {
+   "a": "J",
+   "into": "ARI-03",
+   "cut": [
+    "S2"
+   ],
+   "why": "Casi no la usa el examen (0.07); pares e impares ya está en ARI-14. Lo que queda (los conjuntos de números y el valor absoluto) abre la lección de signos.",
+   "titulo": "Qué es cada número",
+   "coli_seg": 251
+  },
+  "ARI-02": {
+   "a": "R",
+   "vid": {
+    "S2": "V07"
+   },
+   "why": "La lección más larga de la base (10 min). El video de la distributiva explica el porqué y Coli se queda con el uso.",
+   "titulo": "Las propiedades de las operaciones",
+   "coli_seg": 607
+  },
+  "ARI-03": {
+   "a": "K",
+   "why": "Base de todo; el video de signos (V03) la acompaña.",
+   "titulo": "Operar con signos",
+   "coli_seg": 332
+  },
+  "ARI-04": {
+   "a": "K",
+   "why": "Pesa mucho (jerarquía, 21 preguntas).",
+   "titulo": "El orden de las operaciones",
+   "coli_seg": 312
+  },
+  "ARI-05": {
+   "a": "J",
+   "into": "ARI-06",
+   "cut": [
+    "S3",
+    "S4"
+   ],
+   "why": "Pesa poco (0.19). «Estimar» y «descartar opciones» pasan al video de tip T3; valor posicional y redondeo se juntan con los decimales.",
+   "titulo": "Valor posicional, redondeo y estimación",
+   "coli_seg": 386
+  },
+  "ARI-06": {
+   "a": "K",
+   "why": "Recibe valor posicional y redondeo (ARI-05) y la multiplicación y división (ARI-07): una sola lección de decimales.",
+   "titulo": "Sumar y restar con decimales",
+   "coli_seg": 212
+  },
+  "ARI-07": {
+   "a": "J",
+   "into": "ARI-06",
+   "cut": [
+    "S3",
+    "S4"
+   ],
+   "why": "Dos partes sin título y sin pregunta que las use; lo demás se junta con ARI-06.",
+   "titulo": "Multiplicar y dividir con decimales",
+   "coli_seg": 362
+  },
+  "ARI-08": {
+   "a": "K",
+   "why": "Convertir unidades es de lo más usado (15 preguntas); el video nuevo N10 lo apoya.",
+   "titulo": "Preparar un problema verbal",
+   "coli_seg": 293
+  },
+  "ARI-09": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "El reparto proporcional se enseña completo en ALG-17.",
+   "titulo": "Cómo se plantea un problema verbal",
+   "coli_seg": 291
+  },
+  "ARI-10": {
+   "a": "K",
+   "why": "Muy usada (37 preguntas).",
+   "titulo": "Ritmos y precios en un problema verbal",
+   "coli_seg": 269
+  },
+  "ARI-11": {
+   "a": "R",
+   "cut": [
+    "S8"
+   ],
+   "vid": {
+    "S5": "N07"
+   },
+   "why": "La lección más importante de aritmética (7.6 apariciones) y la más larga (12:46). Se quita la parte sin título y el video nuevo explica de dónde sale contar divisores.",
+   "titulo": "Divisibilidad y factorización prima",
+   "coli_seg": 766
+  },
+  "ARI-12": {
+   "a": "K",
+   "why": "Pesa mucho (2.4).",
+   "titulo": "MCD, MCM y coprimos",
+   "coli_seg": 340
+  },
+  "ARI-13": {
+   "a": "K",
+   "why": "Pesa mucho (2.1); el video nuevo N11 de ciclos la apoya.",
+   "titulo": "Residuos, ciclos y conteo",
+   "coli_seg": 415
+  },
+  "ARI-14": {
+   "a": "K",
+   "why": "Pesa mucho (2.4).",
+   "titulo": "Modelar números con álgebra",
+   "coli_seg": 409
+  },
+  "ARI-15": {
+   "a": "R",
+   "cut": [
+    "S1",
+    "S7"
+   ],
+   "vid": {
+    "S4": "V01"
+   },
+   "why": "9 minutos; «Qué es una fracción» y la parte sin título no las usa ninguna pregunta, y el video de simplificar sustituye la explicación larga de S4.",
+   "titulo": "La fracción: leer, simplificar y comparar",
+   "coli_seg": 546
+  },
+  "ARI-16": {
+   "a": "R",
+   "vid": {
+    "S1": "V02"
+   },
+   "why": "El video de sumar fracciones explica por qué hace falta el mismo denominador; Coli se queda con el procedimiento.",
+   "titulo": "Operar con fracciones y el orden de resolución",
+   "coli_seg": 578
+  },
+  "ARI-17": {
+   "a": "K",
+   "why": "La más usada de fracciones (43 preguntas).",
+   "titulo": "Leer un problema de fracciones",
+   "coli_seg": 533
+  },
+  "ARI-18": {
+   "a": "R",
+   "cut": [
+    "S1"
+   ],
+   "vid": {
+    "S4": "V05"
+   },
+   "why": "«El porcentaje» (S1) lo repite S2; el video del porcentaje como factor sustituye S4.",
+   "titulo": "Qué es un porcentaje y los tres cálculos",
+   "coli_seg": 405
+  },
+  "ARI-19": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "«La reversión» repite S1.",
+   "titulo": "Aplicar y deshacer un porcentaje",
+   "coli_seg": 357
+  },
+  "ARI-20": {
+   "a": "K",
+   "why": "Muy usada (35 preguntas).",
+   "titulo": "Encadenar porcentajes",
+   "coli_seg": 407
+  },
+  "ARI-21": {
+   "a": "R",
+   "cut": [
+    "S3",
+    "S5"
+   ],
+   "why": "Comisiones por tramos y los dos grupos que se solapan casi no salen.",
+   "titulo": "Porcentaje ¿de qué?",
+   "coli_seg": 516
+  },
+  "ARI-22": {
+   "a": "Q",
+   "why": "Interés simple: cero apariciones en las formas oficiales de la PAA.",
+   "titulo": "Interés simple",
+   "coli_seg": 395
+  },
+  "ARI-23": {
+   "a": "Q",
+   "why": "Interés compuesto: cero apariciones en la PAA.",
+   "titulo": "Interés compuesto",
+   "coli_seg": 546
+  },
+  "ARI-24": {
+   "a": "Q",
+   "why": "Decidir entre ofertas: cero apariciones en la PAA.",
+   "titulo": "Decidir entre ofertas",
+   "coli_seg": 351
+  },
+  "ARI-25": {
+   "a": "Q",
+   "why": "Notación científica: cero apariciones en la PAA.",
+   "titulo": "Notación científica: escribir y comparar",
+   "coli_seg": 374
+  },
+  "ARI-26": {
+   "a": "Q",
+   "why": "Operar en notación científica: cero apariciones en la PAA (9:43).",
+   "titulo": "Operar en notación científica",
+   "coli_seg": 583
+  },
+  "ARI-27": {
+   "a": "Q",
+   "why": "Conjuntos: cero apariciones en la PAA.",
+   "titulo": "Qué es un conjunto y cómo se escribe",
+   "coli_seg": 297
+  },
+  "ARI-28": {
+   "a": "Q",
+   "why": "Venn y leyes: cero apariciones; el diagrama de Venn que sí sale se enseña en EST-34.",
+   "titulo": "Operaciones, Venn y leyes",
+   "coli_seg": 415
+  },
+  "ARI-29": {
+   "a": "Q",
+   "why": "Contar con conjuntos: cero apariciones; los dos conjuntos que se cuentan dos veces ya están en EST-30 S1 / EST-34.",
+   "titulo": "Contar con conjuntos",
+   "coli_seg": 484
+  },
+  "ALG-01": {
+   "a": "K",
+   "why": "Base de todo el álgebra.",
+   "titulo": "Traducir del español al álgebra",
+   "coli_seg": 288
+  },
+  "ALG-02": {
+   "a": "J",
+   "into": "ALG-03",
+   "cut": [
+    "S1"
+   ],
+   "why": "Polinomios casi no sale (2 apariciones). Términos semejantes y la suma se juntan con la resta en una sola lección.",
+   "titulo": "Términos semejantes y la suma de polinomios",
+   "coli_seg": 305
+  },
+  "ALG-03": {
+   "a": "K",
+   "why": "Recibe la suma (ALG-02) y la identidad «para todo valor de x» (ALG-47 S3).",
+   "titulo": "El menos antes del paréntesis y la resta de polinomios",
+   "coli_seg": 295
+  },
+  "ALG-04": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "Partir un segmento con expresiones casi no sale (1 pregunta, 90 s).",
+   "titulo": "Sustituir y evaluar una expresión",
+   "coli_seg": 387
+  },
+  "ALG-05": {
+   "a": "K",
+   "why": "Base de racionales.",
+   "titulo": "Polinomios con fracciones, decimales y nombre propio",
+   "coli_seg": 355
+  },
+  "ALG-06": {
+   "a": "Q",
+   "why": "Complementaria, pesa poco (0.33): la expresión de una figura ya sale en GEO, y la ganancia en ALG-01 S3.",
+   "titulo": "La expresión de una figura y de una ganancia",
+   "coli_seg": 308
+  },
+  "ALG-07": {
+   "a": "J",
+   "into": "ALG-08",
+   "vid": {
+    "S2": "V06"
+   },
+   "why": "El video «Despejar» sustituye la explicación de la operación contraria; lo que queda abre ALG-08.",
+   "titulo": "Qué es una ecuación, cómo se despeja y cómo se comprueba",
+   "coli_seg": 283
+  },
+  "ALG-08": {
+   "a": "K",
+   "why": "Recibe ALG-07: una sola lección de ecuaciones de primer grado.",
+   "titulo": "La incógnita en los dos lados y con paréntesis",
+   "coli_seg": 324
+  },
+  "ALG-09": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "«El valor excluido» no lo usa ninguna pregunta; ya se ve en ALG-59 S1.",
+   "titulo": "Ecuaciones con denominadores",
+   "coli_seg": 319
+  },
+  "ALG-10": {
+   "a": "K",
+   "why": "Despejar fórmulas: muy usada. Recibe d = vt (ALG-24 S1).",
+   "titulo": "Despejar una letra de una fórmula",
+   "coli_seg": 282
+  },
+  "ALG-11": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "«El valor que la deja sin solución» no lo usa ninguna pregunta.",
+   "titulo": "Resolver lo que se pide, y las ecuaciones sin solución",
+   "coli_seg": 259
+  },
+  "ALG-12": {
+   "a": "K",
+   "why": "Plantear la ecuación: muy usada.",
+   "titulo": "Plantear la ecuación de un problema",
+   "coli_seg": 340
+  },
+  "ALG-13": {
+   "a": "K",
+   "why": "En la tanda de hoy de la Cuenta Pato; no se toca.",
+   "titulo": "Fracciones, porcentajes y mezclas con letra",
+   "coli_seg": 432
+  },
+  "ALG-14": {
+   "a": "K",
+   "why": "Valor absoluto, se queda.",
+   "titulo": "Valor absoluto: una ecuación, dos casos",
+   "coli_seg": 289
+  },
+  "ALG-15": {
+   "a": "R",
+   "vid": {
+    "S1": "V09"
+   },
+   "why": "El video de razón y proporción sustituye «qué es una razón».",
+   "titulo": "Razón y proporción",
+   "coli_seg": 298
+  },
+  "ALG-16": {
+   "a": "R",
+   "vid": {
+    "S1": "V09"
+   },
+   "why": "«¿Directa o inversa?» lo explica el video de razón y proporción; lo demás rinde mucho y se queda.",
+   "titulo": "Regla de tres directa e inversa, y la variación",
+   "coli_seg": 289
+  },
+  "ALG-17": {
+   "a": "K",
+   "why": "Pesa mucho (2.3).",
+   "titulo": "Repartir en una razón",
+   "coli_seg": 310
+  },
+  "ALG-18": {
+   "a": "R",
+   "why": "De razón a porcentaje es ARI-18 otra vez.",
+   "titulo": "Parte-todo, razones encadenadas y la razón a/b",
+   "coli_seg": 292
+  },
+  "ALG-19": {
+   "a": "K",
+   "why": "Se queda completa: sus partes rinden.",
+   "titulo": "Proporcionalidad compuesta y tasas con nombre",
+   "coli_seg": 321
+  },
+  "ALG-20": {
+   "a": "K",
+   "why": "Complementaria pero pesa casi 1 aparición.",
+   "titulo": "La razón que cambia",
+   "coli_seg": 302
+  },
+  "ALG-21": {
+   "a": "K",
+   "why": "Repite k, k² y k³ de GEO-14 y GEO-28, pero rinde (0.87 apariciones en 4:44): se queda.",
+   "titulo": "Escalas y semejanza: k, k² y k³",
+   "coli_seg": 284
+  },
+  "ALG-22": {
+   "a": "Q",
+   "why": "Trabajo en equipo: cero apariciones en la PAA.",
+   "titulo": "Trabajo en equipo: la tasa 1/t",
+   "coli_seg": 361
+  },
+  "ALG-23": {
+   "a": "Q",
+   "why": "Trabajo que cambia: cero apariciones en la PAA.",
+   "titulo": "Trabajo que cambia a mitad",
+   "coli_seg": 384
+  },
+  "ALG-24": {
+   "a": "Q",
+   "mv": {
+    "S1": "ALG-10"
+   },
+   "why": "Velocidad: cero apariciones; d = vt y sus despejes pasan a ALG-10 como fórmula que se despeja.",
+   "titulo": "Distancia, velocidad y tiempo",
+   "coli_seg": 299
+  },
+  "ALG-25": {
+   "a": "Q",
+   "why": "Encuentro y alcance: cero apariciones en la PAA (7 min).",
+   "titulo": "Encuentro y alcance",
+   "coli_seg": 426
+  },
+  "ALG-26": {
+   "a": "Q",
+   "why": "Velocidad media: cero apariciones en la PAA.",
+   "titulo": "La velocidad media no es el promedio",
+   "coli_seg": 302
+  },
+  "ALG-27": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "Igualación es la misma sustitución; casi no sale.",
+   "titulo": "Sistemas: sustitución e igualación",
+   "coli_seg": 371
+  },
+  "ALG-28": {
+   "a": "R",
+   "vid": {
+    "S4": "V11"
+   },
+   "why": "El video de las dos rectas que se cruzan sustituye «la solución es el cruce».",
+   "titulo": "Sistemas por eliminación, y las dos rectas",
+   "coli_seg": 415
+  },
+  "ALG-29": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "why": "La doble igualdad casi no sale.",
+   "titulo": "Lo que pide la pregunta: combinaciones, parámetros y tres ecuaciones",
+   "coli_seg": 454
+  },
+  "ALG-30": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "Los dígitos de un número ya están en ARI-14 S3.",
+   "titulo": "Problemas de dos incógnitas",
+   "coli_seg": 479
+  },
+  "ALG-31": {
+   "a": "K",
+   "why": "Complementaria pero pesa 1.6.",
+   "titulo": "Problemas de edades y de dos tipos",
+   "coli_seg": 307
+  },
+  "ALG-32": {
+   "a": "K",
+   "vid": {
+    "S4": "N04"
+   },
+   "why": "Desigualdades: 6 lecciones (33 min) para una sola pregunta por examen. Se quedan dos. Esta recibe ALG-33.",
+   "titulo": "Qué es resolver una desigualdad, y cómo se escribe la solución",
+   "coli_seg": 355
+  },
+  "ALG-33": {
+   "a": "J",
+   "into": "ALG-32",
+   "cut": [
+    "S4",
+    "S5"
+   ],
+   "why": "Se junta con ALG-32: con paréntesis, con denominadores y la doble.",
+   "titulo": "Desigualdades con paréntesis, denominadores y dobles",
+   "coli_seg": 421
+  },
+  "ALG-34": {
+   "a": "J",
+   "into": "ALG-36",
+   "cut": [
+    "S4"
+   ],
+   "why": "El entero del borde va con «razonar con desigualdades».",
+   "titulo": "El entero del borde",
+   "coli_seg": 301
+  },
+  "ALG-35": {
+   "a": "K",
+   "why": "Pesa poco (0.36); el promedio mínimo ya está en EST-14 y el plan que conviene casi no sale.",
+   "titulo": "Promedio mínimo y el plan que conviene",
+   "coli_seg": 301
+  },
+  "ALG-36": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "why": "Recibe ALG-34; «con valor absoluto» no lo usa ninguna pregunta.",
+   "titulo": "Razonar con desigualdades",
+   "coli_seg": 372
+  },
+  "ALG-37": {
+   "a": "K",
+   "why": "Complementaria, pero corta y rinde (0.42 en 4:13).",
+   "titulo": "Regiones del plano",
+   "coli_seg": 253
+  },
+  "ALG-38": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "vid": {
+    "S2": "V10"
+   },
+   "why": "«De dónde salen» lo explica el video de exponentes; área y volumen con monomios casi no sale.",
+   "titulo": "Las leyes de los exponentes",
+   "coli_seg": 383
+  },
+  "ALG-39": {
+   "a": "R",
+   "vid": {
+    "S2": "V10"
+   },
+   "why": "«De dónde salen» el cero y el negativo: mismo video.",
+   "titulo": "Exponente cero y exponente negativo",
+   "coli_seg": 413
+  },
+  "ALG-40": {
+   "a": "K",
+   "why": "Exponente fraccionario: se queda.",
+   "titulo": "El exponente fraccionario es una raíz, y las potencias de un número entre 0 y 1",
+   "coli_seg": 293
+  },
+  "ALG-41": {
+   "a": "R",
+   "cut": [
+    "S5",
+    "S6"
+   ],
+   "why": "Igualar bases desde la factorización prima y la desigualdad con potencias casi no salen. Recibe ALG-42 S2.",
+   "titulo": "Ecuaciones exponenciales, y la desigualdad con potencias",
+   "coli_seg": 429
+  },
+  "ALG-42": {
+   "a": "Q",
+   "mv": {
+    "S2": "ALG-41"
+   },
+   "why": "Complementaria de 8:43. Solo «en términos de una potencia conocida» se usa de verdad (va a ALG-41). En la tanda de hoy de Pato: decidir después de la tanda.",
+   "titulo": "Manipular potencias y el crecimiento exponencial",
+   "coli_seg": 523
+  },
+  "ALG-43": {
+   "a": "K",
+   "why": "En la tanda de hoy de Pato.",
+   "titulo": "Raíz de un monomio y extraer factores",
+   "coli_seg": 368
+  },
+  "ALG-44": {
+   "a": "K",
+   "why": "Radicales: muy usada.",
+   "titulo": "Sumar, restar, multiplicar y dividir radicales",
+   "coli_seg": 383
+  },
+  "ALG-45": {
+   "a": "J",
+   "into": "ALG-46",
+   "cut": [
+    "S3",
+    "S4"
+   ],
+   "why": "Multiplicar binomios casi no sale por sí solo (0.02). Los cuatro productos y el atajo abren la lección de productos notables.",
+   "titulo": "Multiplicar binomios",
+   "coli_seg": 308
+  },
+  "ALG-46": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "vid": {
+    "S2": "V08"
+   },
+   "why": "Recibe ALG-45. El video del cuadrado que se parte sustituye «por qué sale el doble»; S5 se junta con S6. Recibe también la suma de los cuadrados (ALG-50 S1).",
+   "titulo": "El binomio al cuadrado y la suma por la diferencia",
+   "coli_seg": 423
+  },
+  "ALG-47": {
+   "a": "Q",
+   "mv": {
+    "S3": "ALG-03"
+   },
+   "why": "Pesa poco (0.28). La identidad «para todo valor de x» pasa a ALG-03.",
+   "titulo": "Grado, identidad y coeficientes de un polinomio",
+   "coli_seg": 371
+  },
+  "ALG-48": {
+   "a": "Q",
+   "why": "Binomio al cubo y trinomio al cuadrado: cero apariciones en la PAA (8 min).",
+   "titulo": "El binomio al cubo, el trinomio al cuadrado y los cubos",
+   "coli_seg": 477
+  },
+  "ALG-49": {
+   "a": "Q",
+   "why": "Cero apariciones; en la tanda de hoy de Pato: decidir antes de gastar más.",
+   "titulo": "Agrupar y encadenar productos",
+   "coli_seg": 397
+  },
+  "ALG-50": {
+   "a": "Q",
+   "mv": {
+    "S1": "ALG-46"
+   },
+   "why": "Cero apariciones; la suma de los cuadrados desde a + b y ab (el truco que más sale) pasa a ALG-46.",
+   "titulo": "De a + b y ab a a² + b²",
+   "coli_seg": 288
+  },
+  "ALG-51": {
+   "a": "Q",
+   "why": "Cero apariciones; en la tanda de hoy de Pato.",
+   "titulo": "Productos notables para calcular, comparar coeficientes y resolver",
+   "coli_seg": 337
+  },
+  "ALG-52": {
+   "a": "K",
+   "vid": {
+    "S1": "V07"
+   },
+   "why": "Factor común; el video de la distributiva al revés sustituye S1. Recibe ALG-53.",
+   "titulo": "Factor común",
+   "coli_seg": 324
+  },
+  "ALG-53": {
+   "a": "J",
+   "into": "ALG-52",
+   "why": "Diferencia de cuadrados (4:33) se junta con factor común: la primera lección de factorizar.",
+   "titulo": "Diferencia de cuadrados",
+   "coli_seg": 273
+  },
+  "ALG-54": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "why": "La raíz de un trinomio cuadrado perfecto casi no sale.",
+   "titulo": "Trinomio cuadrado perfecto, y su raíz",
+   "coli_seg": 382
+  },
+  "ALG-55": {
+   "a": "K",
+   "why": "Trinomios: se queda; el video nuevo N06 la apoya.",
+   "titulo": "Trinomios x²+bx+c y ax²+bx+c",
+   "coli_seg": 316
+  },
+  "ALG-56": {
+   "a": "Q",
+   "why": "Agrupación: complementaria y casi no sale (0.1).",
+   "titulo": "Factorizar por agrupación",
+   "coli_seg": 304
+  },
+  "ALG-57": {
+   "a": "Q",
+   "mv": {
+    "S1": "ALG-64"
+   },
+   "why": "Complementaria (0.25); la cuadrática disfrazada pasa a ALG-64.",
+   "titulo": "Cambio de variable y del área al lado",
+   "coli_seg": 367
+  },
+  "ALG-58": {
+   "a": "Q",
+   "why": "Suma y diferencia de cubos: una sola pregunta del banco y cero en la PAA. En la tanda de hoy de Pato.",
+   "titulo": "Suma y diferencia de cubos",
+   "coli_seg": 372
+  },
+  "ALG-59": {
+   "a": "K",
+   "why": "Recibe los opuestos (a − b) y (b − a) de ALG-62.",
+   "titulo": "Simplificar una fracción algebraica, y dónde se indefine",
+   "coli_seg": 322
+  },
+  "ALG-60": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Simplificar con trinomios",
+   "coli_seg": 328
+  },
+  "ALG-61": {
+   "a": "R",
+   "cut": [
+    "S1",
+    "S4"
+   ],
+   "why": "El banco no trae multiplicar ni dividir fracciones algebraicas; «el mismo denominador» se ve dentro de S2.",
+   "titulo": "Sumar, restar y simplificar fracciones algebraicas complejas",
+   "coli_seg": 521
+  },
+  "ALG-62": {
+   "a": "Q",
+   "mv": {
+    "S1": "ALG-59"
+   },
+   "why": "Complementaria (0.21); los opuestos pasan a ALG-59.",
+   "titulo": "Dos pasos de factorización y los opuestos (a − b) y (b − a)",
+   "coli_seg": 404
+  },
+  "ALG-63": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Despejar el cuadrado y sacar la raíz",
+   "coli_seg": 273
+  },
+  "ALG-64": {
+   "a": "K",
+   "why": "Muy usada. Recibe la cuadrática disfrazada (ALG-57 S1).",
+   "titulo": "Resolver factorizando: el producto nulo",
+   "coli_seg": 337
+  },
+  "ALG-65": {
+   "a": "R",
+   "cut": [
+    "S1"
+   ],
+   "why": "Ninguna pregunta del banco pide completar el cuadrado; la fórmula general y el discriminante se quedan.",
+   "titulo": "Completar el cuadrado y la fórmula general: dos, una o ninguna solución",
+   "coli_seg": 401
+  },
+  "ALG-66": {
+   "a": "K",
+   "why": "En la tanda de hoy de Pato (después se puede quitar S2, que ninguna pregunta usa).",
+   "titulo": "Lo que dicen las raíces: el factor, el residuo, la suma y el producto",
+   "coli_seg": 339
+  },
+  "ALG-67": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Ecuaciones racionales y las soluciones extrañas",
+   "coli_seg": 400
+  },
+  "ALG-68": {
+   "a": "K",
+   "why": "En la tanda de hoy de Pato (después se puede quitar S5, sin título ni pregunta).",
+   "titulo": "Problemas que dan una cuadrática",
+   "coli_seg": 451
+  },
+  "ALG-69": {
+   "a": "K",
+   "why": "Desigualdades cuadráticas: complementaria y pesa poco (0.39). En la tanda de hoy de Pato: decidir antes de gastar más.",
+   "titulo": "Desigualdades cuadráticas",
+   "coli_seg": 371
+  },
+  "ALG-70": {
+   "a": "K",
+   "why": "Complementaria (0.44); suma y producto ya están en ALG-66.",
+   "titulo": "Cambio de variable, valor absoluto y sistemas no lineales",
+   "coli_seg": 419
+  },
+  "ALG-71": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "Se queda; «una raíz igual a un negativo» va dentro de la solución extraña (S5).",
+   "titulo": "Ecuaciones con radicales",
+   "coli_seg": 456
+  },
+  "ALG-72": {
+   "a": "K",
+   "why": "Índices distintos y radicales anidados: complementaria y pesa poco (0.43), 7:37.",
+   "titulo": "Índices distintos y radicales anidados",
+   "coli_seg": 457
+  },
+  "ALG-73": {
+   "a": "R",
+   "cut": [
+    "S3",
+    "S5"
+   ],
+   "why": "Con raíz cúbica y racionalizar el numerador casi no salen.",
+   "titulo": "Racionalizar y el conjugado",
+   "coli_seg": 430
+  },
+  "EST-01": {
+   "a": "K",
+   "why": "Muy usada. Recibe EST-02.",
+   "titulo": "La población y la muestra",
+   "coli_seg": 280
+  },
+  "EST-02": {
+   "a": "J",
+   "into": "EST-01",
+   "cut": [
+    "S3"
+   ],
+   "why": "Dato, variable, población y muestra van juntos en una lección.",
+   "titulo": "Dato, variable, población y muestra en un mismo enunciado",
+   "coli_seg": 208
+  },
+  "EST-03": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Los tipos de variable",
+   "coli_seg": 273
+  },
+  "EST-04": {
+   "a": "K",
+   "why": "Complementaria, pero corta y rinde (0.46 apariciones en 4:29).",
+   "titulo": "Censo o muestreo, y la muestra que no representa",
+   "coli_seg": 269
+  },
+  "EST-05": {
+   "a": "K",
+   "vid": {
+    "S1": "N01"
+   },
+   "why": "Leer tablas y gráficas: tres lecciones se vuelven una con el video nuevo N01, que enseña a leer cada tipo de gráfica.",
+   "titulo": "Leer una tabla: de frecuencias, acumulada y de doble entrada",
+   "coli_seg": 238
+  },
+  "EST-06": {
+   "a": "J",
+   "into": "EST-05",
+   "vid": {
+    "S1": "N01",
+    "S3": "N01"
+   },
+   "why": "Leer cada tipo de gráfica lo explica el video N01; las barras apiladas y la circular quedan como práctica.",
+   "titulo": "Leer una gráfica de barras, de líneas o circular",
+   "coli_seg": 277
+  },
+  "EST-07": {
+   "a": "J",
+   "into": "EST-05",
+   "vid": {
+    "S1": "N01",
+    "S3": "N01"
+   },
+   "why": "Histograma y tallo y hoja: los explica el video N01; queda el diagrama de puntos.",
+   "titulo": "Leer un histograma, un tallo y hoja y un diagrama de puntos",
+   "coli_seg": 274
+  },
+  "EST-08": {
+   "a": "J",
+   "into": "EST-09",
+   "cut": [
+    "S1"
+   ],
+   "why": "Leer un valor ya lo enseña el video N01; sumar y comparar van con los porcentajes en una gráfica.",
+   "titulo": "Leer un valor, sumar y comparar en una tabla o una gráfica",
+   "coli_seg": 207
+  },
+  "EST-09": {
+   "a": "K",
+   "why": "Recibe EST-08.",
+   "titulo": "La parte y el total: porcentajes en una gráfica",
+   "coli_seg": 297
+  },
+  "EST-10": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.16).",
+   "titulo": "Comparar y juzgar: dos series, la variación y las razones por unidad",
+   "coli_seg": 297
+  },
+  "EST-11": {
+   "a": "K",
+   "why": "Muy usada; el video V18 del promedio la apoya.",
+   "titulo": "La media y la suma total",
+   "coli_seg": 225
+  },
+  "EST-12": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "La mediana, la moda y cuál de las tres responde",
+   "coli_seg": 323
+  },
+  "EST-13": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Las tres medidas desde una tabla o una gráfica",
+   "coli_seg": 365
+  },
+  "EST-14": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Añadir, quitar o corregir un dato",
+   "coli_seg": 273
+  },
+  "EST-15": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Promedios de grupos: el ponderado y la calificación final",
+   "coli_seg": 275
+  },
+  "EST-16": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "Enteros consecutivos ya están en ARI-14.",
+   "titulo": "Reconstruir los datos: con letras, consecutivos o con las tres medidas",
+   "coli_seg": 225
+  },
+  "EST-17": {
+   "a": "R",
+   "vid": {
+    "S1": "V18"
+   },
+   "why": "El video del promedio («un dato muy grande jala») sustituye la explicación larga del valor extremo. Recibe el valor atípico de EST-23.",
+   "titulo": "El valor extremo, la forma y el punto de equilibrio",
+   "coli_seg": 353
+  },
+  "EST-18": {
+   "a": "K",
+   "why": "El rango: muy usado.",
+   "titulo": "El rango",
+   "coli_seg": 295
+  },
+  "EST-19": {
+   "a": "K",
+   "vid": {
+    "S1": "N09"
+   },
+   "why": "La desviación se interpreta, no se calcula (el temario oficial lo dice); el video nuevo N09 la muestra.",
+   "titulo": "Qué dice y qué no dice la desviación estándar",
+   "coli_seg": 322
+  },
+  "EST-20": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "Se queda; «quién destaca más» casi no sale.",
+   "titulo": "A cuántas desviaciones de la media",
+   "coli_seg": 338
+  },
+  "EST-21": {
+   "a": "K",
+   "why": "Complementaria, pero rinde (0.59): se queda.",
+   "titulo": "Sumar o multiplicar todos los datos",
+   "coli_seg": 389
+  },
+  "EST-22": {
+   "a": "K",
+   "why": "La distribución normal: complementaria y pesa poco (0.41), 7:18.",
+   "titulo": "La distribución normal: la regla 68-95-99.7 y estandarizar",
+   "coli_seg": 438
+  },
+  "EST-23": {
+   "a": "Q",
+   "mv": {
+    "S3": "EST-17"
+   },
+   "why": "Complementaria (0.27); el valor atípico pasa a EST-17 y «apretados o regados» lo muestra el video N09.",
+   "titulo": "La dispersión en una gráfica y el valor atípico",
+   "coli_seg": 318
+  },
+  "EST-24": {
+   "a": "K",
+   "vid": {
+    "S1": "V19"
+   },
+   "why": "Recibe EST-25. El video del árbol de opciones sustituye «una elección tras otra».",
+   "titulo": "Sumar o multiplicar las opciones",
+   "coli_seg": 259
+  },
+  "EST-25": {
+   "a": "J",
+   "into": "EST-24",
+   "cut": [
+    "S4"
+   ],
+   "why": "El factorial y las permutaciones van con la regla del producto.",
+   "titulo": "Ordenar: el factorial y las permutaciones",
+   "coli_seg": 385
+  },
+  "EST-26": {
+   "a": "K",
+   "vid": {
+    "S2": "V19"
+   },
+   "why": "Combinaciones: el video del comité sin orden sustituye «¿se pueden intercambiar?».",
+   "titulo": "Combinaciones: cuándo el orden no importa",
+   "coli_seg": 357
+  },
+  "EST-27": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Formar números y claves con restricciones",
+   "coli_seg": 354
+  },
+  "EST-28": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "Recibe EST-29; «separados» se resuelve con «juntos» (todos menos los juntos) y casi no sale.",
+   "titulo": "«Al menos uno», juntos, separados y alternados",
+   "coli_seg": 355
+  },
+  "EST-29": {
+   "a": "J",
+   "into": "EST-28",
+   "cut": [
+    "S4"
+   ],
+   "why": "«Al menos uno» y los comités con condiciones van juntos.",
+   "titulo": "Comités con condiciones",
+   "coli_seg": 336
+  },
+  "EST-30": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.29).",
+   "titulo": "Contar con conjuntos, en figuras, en torneos y en páginas",
+   "coli_seg": 323
+  },
+  "EST-31": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Casos favorables entre casos totales",
+   "coli_seg": 347
+  },
+  "EST-32": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "La probabilidad leída de una tabla, de una gráfica o de lo observado",
+   "coli_seg": 357
+  },
+  "EST-33": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "El espacio muestral: dos dados, monedas y un rango de enteros",
+   "coli_seg": 372
+  },
+  "EST-34": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "La regla de la suma y el diagrama de Venn",
+   "coli_seg": 393
+  },
+  "EST-35": {
+   "a": "R",
+   "vid": {
+    "S3": "V20"
+   },
+   "why": "El video «al menos uno» sustituye S3.",
+   "titulo": "Eventos independientes, sin reemplazo y «al menos uno»",
+   "coli_seg": 384
+  },
+  "EST-36": {
+   "a": "R",
+   "why": "«Juntos en una fila» ya está en EST-28.",
+   "titulo": "Probabilidad con combinaciones y permutaciones",
+   "coli_seg": 477
+  },
+  "EST-37": {
+   "a": "Q",
+   "why": "Condicional: pesa poco (0.16) y la sostienen 1.5 preguntas; lo que sí sale (el grupo acotado de una tabla) ya está en EST-32 S2.",
+   "titulo": "La probabilidad condicional",
+   "coli_seg": 351
+  },
+  "EST-38": {
+   "a": "K",
+   "why": "Probabilidad geométrica: complementaria y pesa poco (0.32).",
+   "titulo": "La probabilidad geométrica",
+   "coli_seg": 314
+  },
+  "FUN-01": {
+   "a": "J",
+   "into": "FUN-02",
+   "cut": [
+    "S2",
+    "S5"
+   ],
+   "vid": {
+    "S1": "N03"
+   },
+   "why": "Pesa poco (0.13). El video nuevo N03 (la máquina de entrada y salida) sustituye S1; lo que queda abre «evaluar».",
+   "titulo": "Qué es una función y cómo se escribe",
+   "coli_seg": 259
+  },
+  "FUN-02": {
+   "a": "K",
+   "why": "Recibe FUN-01.",
+   "titulo": "Evaluar una función",
+   "coli_seg": 258
+  },
+  "FUN-03": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.25).",
+   "titulo": "Combinar evaluaciones, evaluar en una expresión y en un modelo",
+   "coli_seg": 322
+  },
+  "FUN-04": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Al revés: de f(x) = k a la x, y la constante que falta",
+   "coli_seg": 315
+  },
+  "FUN-05": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "La gráfica: leer f(a) y el punto que está en ella",
+   "coli_seg": 285
+  },
+  "FUN-06": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Las familias de funciones: reconocerlas en la fórmula, la situación y la tabla",
+   "coli_seg": 345
+  },
+  "FUN-07": {
+   "a": "K",
+   "why": "Corta (3:30) y rinde mucho para lo que dura: se queda aunque repite la recta de GEO-36 y GEO-37.",
+   "titulo": "La lineal y la tasa de cambio",
+   "coli_seg": 210
+  },
+  "FUN-08": {
+   "a": "K",
+   "why": "Recibe el máximo en el vértice (FUN-10 S3).",
+   "titulo": "La parábola: vértice, eje y apertura",
+   "coli_seg": 414
+  },
+  "FUN-09": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "Ninguna pregunta pide la fórmula general (el banco lo dice); la cúbica casi no sale.",
+   "titulo": "Los ceros, el signo y dónde se cortan dos gráficas",
+   "coli_seg": 455
+  },
+  "FUN-10": {
+   "a": "K",
+   "why": "Complementaria; la cuota fija ya está en ALG-01 S3 y el máximo pasa a FUN-08.",
+   "titulo": "Modelar con una recta o una parábola, y el máximo",
+   "coli_seg": 350
+  },
+  "FUN-11": {
+   "a": "R",
+   "cut": [
+    "S5"
+   ],
+   "why": "La vida media casi no sale.",
+   "titulo": "La exponencial: valor inicial, base, crecer y decaer",
+   "coli_seg": 373
+  },
+  "FUN-12": {
+   "a": "K",
+   "why": "Recibe FUN-13: leer una gráfica completa.",
+   "titulo": "Cortes con los ejes, y el dominio y el rango en la gráfica",
+   "coli_seg": 224
+  },
+  "FUN-13": {
+   "a": "J",
+   "into": "FUN-12",
+   "cut": [
+    "S3"
+   ],
+   "why": "Crece, decrece, máximos y mínimos van con los cortes y el dominio en la gráfica.",
+   "titulo": "Dónde crece y dónde decrece, máximos y mínimos",
+   "coli_seg": 226
+  },
+  "FUN-14": {
+   "a": "K",
+   "why": "Complementaria y pesa poco (0.39).",
+   "titulo": "El signo y dos gráficas: comparar y contar soluciones",
+   "coli_seg": 281
+  },
+  "FUN-15": {
+   "a": "K",
+   "vid": {
+    "S1": "V17",
+    "S2": "V17"
+   },
+   "why": "El video de mover y reflejar sustituye «arriba y abajo» y «derecha e izquierda».",
+   "titulo": "Mover, reflejar y la simetría de una gráfica",
+   "coli_seg": 263
+  },
+  "FUN-16": {
+   "a": "K",
+   "why": "Recibe FUN-17.",
+   "titulo": "El dominio y el rango, y el dominio de una raíz",
+   "coli_seg": 236
+  },
+  "FUN-17": {
+   "a": "J",
+   "into": "FUN-16",
+   "cut": [
+    "S5"
+   ],
+   "why": "El dominio de una raíz y el de una fracción van juntos.",
+   "titulo": "El dominio de una fracción, y con dos condiciones",
+   "coli_seg": 368
+  },
+  "FUN-18": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "Recibe la raíz que arranca en 0 (FUN-19 S1). «Desde ax² + bx + c» no lo usa ninguna pregunta.",
+   "titulo": "El rango de una parábola y de un valor absoluto",
+   "coli_seg": 283
+  },
+  "FUN-19": {
+   "a": "Q",
+   "mv": {
+    "S1": "FUN-18"
+   },
+   "why": "Complementaria; «la raíz arranca en 0» pasa a FUN-18.",
+   "titulo": "El rango de una raíz y con el dominio recortado",
+   "coli_seg": 271
+  },
+  "FUN-20": {
+   "a": "J",
+   "into": "FUN-21",
+   "why": "Operar funciones en un punto: cero apariciones, pero es corta (3 min) y prepara componer. Se junta con FUN-21.",
+   "titulo": "Operar dos funciones en un punto",
+   "coli_seg": 190
+  },
+  "FUN-21": {
+   "a": "K",
+   "why": "Componer en un punto: sí sale.",
+   "titulo": "Componer en un punto",
+   "coli_seg": 195
+  },
+  "FUN-22": {
+   "a": "Q",
+   "why": "Cero apariciones en la PAA.",
+   "titulo": "El cociente sin definir, las entradas incómodas y el dominio del resultado",
+   "coli_seg": 274
+  },
+  "FUN-23": {
+   "a": "Q",
+   "why": "Cero apariciones en la PAA.",
+   "titulo": "Operar con expresiones",
+   "coli_seg": 272
+  },
+  "FUN-24": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.21).",
+   "titulo": "Componer dos veces y con expresiones",
+   "coli_seg": 261
+  },
+  "FUN-25": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.1).",
+   "titulo": "La función que deshace y la compuesta al revés",
+   "coli_seg": 250
+  },
+  "FUN-26": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Aritméticas y geométricas: el siguiente término y el término n",
+   "coli_seg": 298
+  },
+  "FUN-27": {
+   "a": "K",
+   "why": "Se queda; el video nuevo N11 de ciclos la apoya.",
+   "titulo": "Patrones que se repiten: ciclos y dos reglas alternadas",
+   "coli_seg": 200
+  },
+  "FUN-28": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Cuando la diferencia crece, y las recurrencias",
+   "coli_seg": 299
+  },
+  "FUN-29": {
+   "a": "K",
+   "why": "Complementaria (0.35); sumar una aritmética ya está en ARI-13 S4.",
+   "titulo": "Sumar una progresión y el crecimiento geométrico",
+   "coli_seg": 290
+  },
+  "FUN-30": {
+   "a": "Q",
+   "why": "Complementaria y pesa poco (0.29).",
+   "titulo": "Otros patrones: potencias, letras, figuras y la fórmula",
+   "coli_seg": 248
+  },
+  "FUN-31": {
+   "a": "K",
+   "why": "Recibe el razonamiento del factor (FUN-32 S2).",
+   "titulo": "Directa e inversa: reconocerla en palabras, ecuación, tabla y gráfica",
+   "coli_seg": 225
+  },
+  "FUN-32": {
+   "a": "Q",
+   "mv": {
+    "S2": "FUN-31"
+   },
+   "why": "Complementaria; el razonamiento del factor pasa a FUN-31.",
+   "titulo": "Variación con potencias: el razonamiento del factor",
+   "coli_seg": 256
+  },
+  "FUN-33": {
+   "a": "K",
+   "why": "Complementaria y pesa poco (0.2).",
+   "titulo": "Variación en problemas: leyes físicas, encadenada y porcentajes",
+   "coli_seg": 188
+  },
+  "GEO-01": {
+   "a": "J",
+   "into": "GEO-02",
+   "cut": [
+    "S3",
+    "S4"
+   ],
+   "why": "Pesa poco (0.29). Cómo se nombra y lo que dicen las marcas abren la lección de ángulos.",
+   "titulo": "Cómo se nombra y cómo se lee una figura",
+   "coli_seg": 306
+  },
+  "GEO-02": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "Los ángulos del reloj no los usa ninguna pregunta. Recibe GEO-01 y GEO-03 S1.",
+   "titulo": "Clasificar un ángulo, el complementario y el suplementario",
+   "coli_seg": 295
+  },
+  "GEO-03": {
+   "a": "Q",
+   "mv": {
+    "S1": "GEO-02"
+   },
+   "why": "Pesa poco (0.28) y repite GEO-02 con letra; la parte «con dos expresiones» pasa a GEO-02.",
+   "titulo": "Complementarios y suplementarios con letra",
+   "coli_seg": 373
+  },
+  "GEO-04": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Rectas que se cortan y la bisectriz",
+   "coli_seg": 292
+  },
+  "GEO-05": {
+   "a": "R",
+   "cut": [
+    "S5",
+    "S6"
+   ],
+   "vid": {
+    "S2": "V13"
+   },
+   "why": "7:26; «x + y» y «con dos expresiones» casi no salen. El video de las paralelas sustituye «iguales o suman 180°».",
+   "titulo": "Paralelas cortadas por una transversal",
+   "coli_seg": 446
+  },
+  "GEO-06": {
+   "a": "R",
+   "vid": {
+    "S1": "V13"
+   },
+   "why": "El video de las esquinas que se juntan sustituye «los tres suman 180°».",
+   "titulo": "Los ángulos del triángulo y el ángulo exterior",
+   "coli_seg": 393
+  },
+  "GEO-07": {
+   "a": "K",
+   "why": "Pesa mucho (2.9).",
+   "titulo": "Los ángulos de un polígono y sus diagonales",
+   "coli_seg": 364
+  },
+  "GEO-08": {
+   "a": "K",
+   "why": "Pesa mucho (2.0).",
+   "titulo": "Los nombres del triángulo y la desigualdad triangular",
+   "coli_seg": 277
+  },
+  "GEO-09": {
+   "a": "K",
+   "why": "Pesa mucho (3.3).",
+   "titulo": "Perímetro y área del triángulo",
+   "coli_seg": 277
+  },
+  "GEO-10": {
+   "a": "R",
+   "vid": {
+    "S1": "V12",
+    "S2": "V12"
+   },
+   "why": "El video de Pitágoras sustituye catetos e hipotenusa y el ir y volver; Coli se queda con las ternas.",
+   "titulo": "Pitágoras y las ternas que se reconocen de vista",
+   "coli_seg": 372
+  },
+  "GEO-11": {
+   "a": "R",
+   "cut": [
+    "S2"
+   ],
+   "why": "9:24; «el rectángulo y su diagonal» (2 min) casi no sale.",
+   "titulo": "Pitágoras en un problema",
+   "coli_seg": 564
+  },
+  "GEO-12": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Los triángulos especiales: 45-45-90, 30-60-90 y el equilátero",
+   "coli_seg": 286
+  },
+  "GEO-13": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "Sombras y alturas no las usa ninguna pregunta.",
+   "titulo": "Semejanza y Thales",
+   "coli_seg": 381
+  },
+  "GEO-14": {
+   "a": "R",
+   "vid": {
+    "S1": "V15"
+   },
+   "why": "El video de la escala sustituye «por k y por k²».",
+   "titulo": "El factor de escala: perímetros con k, áreas con k²",
+   "coli_seg": 386
+  },
+  "GEO-15": {
+   "a": "R",
+   "cut": [
+    "S1"
+   ],
+   "why": "Las cuatro rectas como lista no las usa ninguna pregunta; se nombran dentro de S2.",
+   "titulo": "Las rectas y los puntos notables del triángulo",
+   "coli_seg": 415
+  },
+  "GEO-16": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Los cuadriláteros y el perímetro",
+   "coli_seg": 341
+  },
+  "GEO-17": {
+   "a": "R",
+   "vid": {
+    "S1": "V14"
+   },
+   "why": "El video de dónde salen las fórmulas sustituye la presentación de las cinco.",
+   "titulo": "Las fórmulas de área",
+   "coli_seg": 406
+  },
+  "GEO-18": {
+   "a": "R",
+   "cut": [
+    "S1"
+   ],
+   "why": "El cuadrado al revés casi no sale.",
+   "titulo": "Del área o el perímetro al lado",
+   "coli_seg": 355
+  },
+  "GEO-19": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "El círculo: circunferencia, área y las vueltas de una rueda",
+   "coli_seg": 448
+  },
+  "GEO-20": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Cuerdas, arcos, sectores y ángulos en el círculo",
+   "coli_seg": 395
+  },
+  "GEO-21": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Figuras compuestas: sumar y restar áreas",
+   "coli_seg": 427
+  },
+  "GEO-22": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "Inscrito en el círculo casi no sale.",
+   "titulo": "Polígonos regulares, inscritos y circunscritos",
+   "coli_seg": 382
+  },
+  "GEO-23": {
+   "a": "K",
+   "why": "Complementaria pero pesa 1.3.",
+   "titulo": "Baldosas, cambio porcentual del área y el rectángulo más grande",
+   "coli_seg": 318
+  },
+  "GEO-24": {
+   "a": "R",
+   "vid": {
+    "S1": "N05"
+   },
+   "why": "Las partes de un sólido las muestra el video nuevo N05 (el sólido que se abre).",
+   "titulo": "El cubo y el prisma",
+   "coli_seg": 449
+  },
+  "GEO-25": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "vid": {
+    "S1": "N05"
+   },
+   "why": "Las tres piezas del cilindro las muestra N05; «cuál pide el problema» no lo usa ninguna pregunta.",
+   "titulo": "El cilindro",
+   "coli_seg": 423
+  },
+  "GEO-26": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Cono, esfera y pirámide",
+   "coli_seg": 490
+  },
+  "GEO-27": {
+   "a": "K",
+   "why": "Pesa mucho.",
+   "titulo": "Sólidos compuestos, huecos y cajas",
+   "coli_seg": 389
+  },
+  "GEO-28": {
+   "a": "R",
+   "cut": [
+    "S2",
+    "S3"
+   ],
+   "vid": {
+    "S1": "V15"
+   },
+   "why": "El video de la escala sustituye S1; «en porcentaje» y «al revés» casi no salen.",
+   "titulo": "Escalar un sólido: áreas con k², volúmenes con k³",
+   "coli_seg": 379
+  },
+  "GEO-29": {
+   "a": "K",
+   "why": "Complementaria pero pesa 1.2.",
+   "titulo": "El volumen se conserva: fundir, llenar y sumergir",
+   "coli_seg": 412
+  },
+  "GEO-30": {
+   "a": "R",
+   "cut": [
+    "S3"
+   ],
+   "why": "Igualar volumen con área casi no sale.",
+   "titulo": "Sólidos inscritos, de revolución y cortados",
+   "coli_seg": 375
+  },
+  "GEO-31": {
+   "a": "K",
+   "why": "Muy usada. Recibe «el punto de un eje» (GEO-35 S2).",
+   "titulo": "El plano cartesiano y la distancia entre dos puntos",
+   "coli_seg": 320
+  },
+  "GEO-32": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "El punto medio y dividir un segmento",
+   "coli_seg": 253
+  },
+  "GEO-33": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Figuras con los vértices en el plano",
+   "coli_seg": 420
+  },
+  "GEO-34": {
+   "a": "Q",
+   "why": "La ecuación de la circunferencia: complementaria, pesa poco (0.4) y dura 10:24.",
+   "titulo": "La ecuación de la circunferencia",
+   "coli_seg": 624
+  },
+  "GEO-35": {
+   "a": "K",
+   "why": "Lugares geométricos: complementaria de 10 min; la mediatriz ya está en GEO-38 S5 y el punto de un eje pasa a GEO-31.",
+   "titulo": "Puntos que equidistan y lugares geométricos",
+   "coli_seg": 605
+  },
+  "GEO-36": {
+   "a": "K",
+   "why": "Recibe la tasa de cambio de FUN-07.",
+   "titulo": "La pendiente y cómo se ve en la gráfica",
+   "coli_seg": 395
+  },
+  "GEO-37": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "La ecuación de la recta",
+   "coli_seg": 454
+  },
+  "GEO-38": {
+   "a": "K",
+   "why": "Muy usada.",
+   "titulo": "Paralelas y perpendiculares",
+   "coli_seg": 543
+  },
+  "GEO-39": {
+   "a": "Q",
+   "why": "Complementaria (0.59); el punto donde se cortan dos rectas ya está en ALG-28.",
+   "titulo": "Dónde se cortan dos rectas",
+   "coli_seg": 449
+  },
+  "GEO-40": {
+   "a": "K",
+   "why": "Complementaria (0.56), 8:24.",
+   "titulo": "La recta en un problema: modelar, los ejes y la distancia",
+   "coli_seg": 504
+  },
+  "GEO-41": {
+   "a": "R",
+   "cut": [
+    "S1"
+   ],
+   "vid": {
+    "S2": "N02",
+    "S4": "N02"
+   },
+   "why": "El video nuevo N02 (mover una figura en el plano) sustituye trasladar y reflejar en los ejes.",
+   "titulo": "Trasladar y reflejar en los ejes",
+   "coli_seg": 304
+  },
+  "GEO-42": {
+   "a": "R",
+   "vid": {
+    "S1": "N02",
+    "S2": "N02"
+   },
+   "why": "El mismo video N02 muestra girar 180° y 90°.",
+   "titulo": "Rotar, y reflejar en el origen y en y = x",
+   "coli_seg": 282
+  },
+  "GEO-43": {
+   "a": "R",
+   "cut": [
+    "S4"
+   ],
+   "why": "«Dos que se juntan en uno» casi no sale.",
+   "titulo": "Qué movimiento se aplicó, componer y deshacer",
+   "coli_seg": 428
+  },
+  "GEO-44": {
+   "a": "K",
+   "why": "Complementaria (0.5); mover una parábola ya está en FUN-15.",
+   "titulo": "Mover la ecuación de una recta, una parábola o una circunferencia",
+   "coli_seg": 362
+  },
+  "GEO-45": {
+   "a": "R",
+   "cut": [
+    "S3",
+    "S7"
+   ],
+   "why": "12:21, la más larga. Su tema no salió en las formas oficiales transcritas, pero está en el temario; se quitan «leer las razones en una figura» y «elevación y depresión».",
+   "titulo": "Seno, coseno y tangente en el triángulo rectángulo",
+   "coli_seg": 741
+  },
+  "GEO-46": {
+   "a": "K",
+   "why": "Se queda.",
+   "titulo": "Ampliar y reducir una figura desde el origen",
+   "coli_seg": 298
+  }
+ }
+}

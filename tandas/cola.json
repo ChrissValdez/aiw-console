@@ -1,6 +1,6 @@
 {
   "version": 0,
-  "actualizada": "2026-12-17",
+  "actualizada": "2026-12-18",
   "doctrina": "context/CLASIFICACION-DE-RUNS.md (§2 cierre, §10 relación, §11 vehículo)",
   "atencion": {
     "UNATTENDED": "corre sola y nadie la revisa",
@@ -7694,6 +7694,365 @@
       },
       "desde": "origin/main",
       "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b2",
+      "rama": "tanda/algebra-alumnos-18dic/b2",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-10 a ALG-18 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-10 ALG-11 ALG-12 ALG-13 ALG-14 ALG-15 ALG-16 ALG-17 ALG-18",
+        "LECS_TXT": "ALG-10 a ALG-18",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b2",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b3",
+      "rama": "tanda/algebra-alumnos-18dic/b3",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-19 a ALG-27 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-19 ALG-20 ALG-21 ALG-22 ALG-23 ALG-24 ALG-25 ALG-26 ALG-27",
+        "LECS_TXT": "ALG-19 a ALG-27",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b3",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b4",
+      "rama": "tanda/algebra-alumnos-18dic/b4",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-28 a ALG-36 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-28 ALG-29 ALG-30 ALG-31 ALG-32 ALG-33 ALG-34 ALG-35 ALG-36",
+        "LECS_TXT": "ALG-28 a ALG-36",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b4",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b5",
+      "rama": "tanda/algebra-alumnos-18dic/b5",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-37 a ALG-45 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-37 ALG-38 ALG-39 ALG-40 ALG-41 ALG-42 ALG-43 ALG-44 ALG-45",
+        "LECS_TXT": "ALG-37 a ALG-45",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b5",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b6",
+      "rama": "tanda/algebra-alumnos-18dic/b6",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-46 a ALG-54 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-46 ALG-47 ALG-48 ALG-49 ALG-50 ALG-51 ALG-52 ALG-53 ALG-54",
+        "LECS_TXT": "ALG-46 a ALG-54",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b6",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b7",
+      "rama": "tanda/algebra-alumnos-18dic/b7",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-55 a ALG-63 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-55 ALG-56 ALG-57 ALG-58 ALG-59 ALG-60 ALG-61 ALG-62 ALG-63",
+        "LECS_TXT": "ALG-55 a ALG-63",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b7",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b8",
+      "rama": "tanda/algebra-alumnos-18dic/b8",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-64 a ALG-73 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-64 ALG-65 ALG-66 ALG-67 ALG-68 ALG-69 ALG-70 ALG-71 ALG-72 ALG-73",
+        "LECS_TXT": "ALG-64 a ALG-73",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b8",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "medium",
+      "id": "b1",
+      "rama": "tanda/algebra-alumnos-18dic/b1",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Alumnos Opus leen ALG-01 a ALG-09 (web y Coli); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-bloque.md",
+      "tope_usd": 30,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-01 ALG-02 ALG-03 ALG-04 ALG-05 ALG-06 ALG-07 ALG-08 ALG-09",
+        "LECS_TXT": "ALG-01 a ALG-09",
+        "TOPE": "30",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b1",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 9
+    },
+    {
+      "lote": "algebra-alumnos-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "cierre",
+      "rama": "tanda/algebra-alumnos-18dic/cierre",
+      "relacion": "cierre",
+      "depende_de": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6",
+        "b7",
+        "b8"
+      ],
+      "titulo": "Cierre: el análisis completo de Álgebra con lo que leyeron los alumnos (Fable); solo analizar",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-alumnos-18dic-cierre.md",
+      "tope_usd": 40,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "TOPE": "40",
+        "REG": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/cierre",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-alumnos-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic"
+      },
+      "estimado_usd": 15,
+      "modelo": "claude-fable-5-2"
     }
   ]
 }

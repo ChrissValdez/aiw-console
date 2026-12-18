@@ -8091,10 +8091,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b1",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b1",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8135,10 +8136,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b2",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b2",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8179,10 +8181,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b3",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b3",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8223,10 +8226,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b4",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b4",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8267,10 +8271,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b5",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b5",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8311,10 +8316,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b6",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b6",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8355,10 +8361,11 @@
         "FUERA": "",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b7",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b7",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
     },
@@ -8399,12 +8406,238 @@
         "FUERA": "ALG-72 no es tuya en este lote: antes hay que publicar la slide de la tanda 2 y volver a leerla (decisión 9).",
         "TOPE": "150",
         "TRABAJO": "{{MC}}/_tandas/registro/algebra-correccion-18dic/b8",
-        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic/b8",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
         "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
         "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
-        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-correccion-18dic"
       },
       "estimado_usd": 90
+    },
+    {
+      "lote": "algebra-diez-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "p1",
+      "rama": "tanda/algebra-diez-18dic/p1",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-41 y ALG-42 (de las diez que más cuestan) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-diez-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-41 ALG-42",
+        "LECS_TXT": "ALG-41 y ALG-42",
+        "PRIMERO": "ALG-42",
+        "FUERA": "Esta tanda es el piloto de Chris: solo las diez lecciones que más cuestan, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-diez-18dic/p1",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-diez-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-diez-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "p2",
+      "rama": "tanda/algebra-diez-18dic/p2",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-13 y ALG-43 (de las diez que más cuestan) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-diez-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-13 ALG-43",
+        "LECS_TXT": "ALG-13 y ALG-43",
+        "PRIMERO": "ALG-43",
+        "FUERA": "Esta tanda es el piloto de Chris: solo las diez lecciones que más cuestan, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-diez-18dic/p2",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-diez-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-diez-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "p3",
+      "rama": "tanda/algebra-diez-18dic/p3",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-49 y ALG-51 (de las diez que más cuestan) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-diez-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-49 ALG-51",
+        "LECS_TXT": "ALG-49 y ALG-51",
+        "PRIMERO": "ALG-51",
+        "FUERA": "Esta tanda es el piloto de Chris: solo las diez lecciones que más cuestan, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-diez-18dic/p3",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-diez-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-diez-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "p4",
+      "rama": "tanda/algebra-diez-18dic/p4",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-58 y ALG-66 (de las diez que más cuestan) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-diez-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-58 ALG-66",
+        "LECS_TXT": "ALG-58 y ALG-66",
+        "PRIMERO": "ALG-58",
+        "FUERA": "Esta tanda es el piloto de Chris: solo las diez lecciones que más cuestan, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-diez-18dic/p4",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-diez-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-diez-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "p5",
+      "rama": "tanda/algebra-diez-18dic/p5",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-68 y ALG-69 (de las diez que más cuestan) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-diez-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-68 ALG-69",
+        "LECS_TXT": "ALG-68 y ALG-69",
+        "PRIMERO": "ALG-68",
+        "FUERA": "Esta tanda es el piloto de Chris: solo las diez lecciones que más cuestan, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-diez-18dic/p5",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-diez-18dic"
+      },
+      "estimado_usd": 25
     }
   ]
 }

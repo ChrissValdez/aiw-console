@@ -1,6 +1,6 @@
-# Lote algebra-correccion-18dic · corregir {{LECS_TXT}} con lo que encontraron los alumnos
+# Lote {{LOTE}} · corregir {{LECS_TXT}} con lo que encontraron los alumnos
 
-Trabajas solo y nadie te va a contestar: no hagas preguntas. Eres el trabajo `{{ID}}` del lote `algebra-correccion-18dic`
+Trabajas solo y nadie te va a contestar: no hagas preguntas. Eres el trabajo `{{ID}}` del lote `{{LOTE}}`
 (Línea B, Lecciones mate). Tu carpeta es un worktree propio de `cantu-lessons` en la rama `{{RAMA}}`. Hoy es {{HOY}} en la
 PC (hora de Monterrey).
 
@@ -25,8 +25,9 @@ lecciones con eso.
 2. `{{ANEXOS}}/HALLAZGOS-ARITMETICA.md`: lo que Chris encontró al revisar Aritmética y que también vale aquí.
 3. `{{ANEXOS}}/ANALISIS.md`: el análisis completo. Lee los problemas 1 a 10, la tabla de tus lecciones, «Las diez
    lecciones que más cuestan» y, sobre todo, «Errores de matemáticas o de dato» de tus lecciones.
-4. De tu bloque, en `{{ALUMNOS}}`: `resumen-bloque.md` y, por lección, `ALG-xx/alumno-web.md` y `ALG-xx/alumno-oyente.md`.
-   Son las respuestas de los alumnos sobre la lección como está hoy: no hay que volver a lanzarlos para la primera ronda.
+4. Lo que leyeron los alumnos, en `{{ALUMNOS}}` (el registro del lote `algebra-alumnos-18dic`): cada lección está en la
+   carpeta del bloque que la tuvo (`b1/ALG-01` a `b8/ALG-73`), con `alumno-web.md` y `alumno-oyente.md`, y el resumen de
+   ese bloque en `bN/resumen-bloque.md`. Son las respuestas de los alumnos sobre la lección como está hoy: no hay que volver a lanzarlos para la primera ronda.
 
 Reglas: `{{REGLAS_CASA}}` (larga: búscala por regla, no la leas entera), `voz-coli/REGLAS-DEL-GUION.md`, y `CLAUDE.md` y
 `CONTRATO-HILO-LECCIONES.md` de tu carpeta. Si un alumno pide algo contrario a una regla, gana la regla o va a «Para

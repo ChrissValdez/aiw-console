@@ -8638,6 +8638,347 @@
         "LOTE": "algebra-diez-18dic"
       },
       "estimado_usd": 25
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "quitar",
+      "rama": "tanda/simplificar-219/quitar",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Quitar las 39 lecciones que salen del temario de la PAA (archivarlas y rescatar sus partes)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-quitar.md",
+      "tope_usd": 35,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "35",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/quitar",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "estimado_usd": 20
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "alg",
+      "rama": "tanda/simplificar-219/alg",
+      "relacion": "paralelo",
+      "depende_de": [
+        "quitar"
+      ],
+      "titulo": "Recortar y juntar las lecciones de Álgebra según el temario nuevo",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-area.md",
+      "tope_usd": 45,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "45",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/alg",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "PREFIJO": "ALG",
+        "AREA_TXT": "Álgebra"
+      },
+      "estimado_usd": 28
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "ari",
+      "rama": "tanda/simplificar-219/ari",
+      "relacion": "paralelo",
+      "depende_de": [
+        "quitar"
+      ],
+      "titulo": "Recortar y juntar las lecciones de Aritmética según el temario nuevo",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-area.md",
+      "tope_usd": 25,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "25",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/ari",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "PREFIJO": "ARI",
+        "AREA_TXT": "Aritmética"
+      },
+      "estimado_usd": 14
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "geo",
+      "rama": "tanda/simplificar-219/geo",
+      "relacion": "paralelo",
+      "depende_de": [
+        "quitar"
+      ],
+      "titulo": "Recortar y juntar las lecciones de Geometría según el temario nuevo",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-area.md",
+      "tope_usd": 30,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "30",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/geo",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "PREFIJO": "GEO",
+        "AREA_TXT": "Geometría"
+      },
+      "estimado_usd": 18
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "est",
+      "rama": "tanda/simplificar-219/est",
+      "relacion": "paralelo",
+      "depende_de": [
+        "quitar"
+      ],
+      "titulo": "Recortar y juntar las lecciones de Datos y probabilidad según el temario nuevo",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-area.md",
+      "tope_usd": 30,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "30",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/est",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "PREFIJO": "EST",
+        "AREA_TXT": "Datos y probabilidad"
+      },
+      "estimado_usd": 18
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "fun",
+      "rama": "tanda/simplificar-219/fun",
+      "relacion": "paralelo",
+      "depende_de": [
+        "quitar"
+      ],
+      "titulo": "Recortar y juntar las lecciones de Funciones según el temario nuevo",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-area.md",
+      "tope_usd": 25,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "25",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/fun",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "PREFIJO": "FUN",
+        "AREA_TXT": "Funciones"
+      },
+      "estimado_usd": 14
+    },
+    {
+      "lote": "simplificar-219",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "modelo": "opus",
+      "id": "cierre",
+      "rama": "tanda/simplificar-219/cierre",
+      "relacion": "cadena",
+      "depende_de": [
+        "alg",
+        "ari",
+        "geo",
+        "est",
+        "fun"
+      ],
+      "titulo": "Juntar las ramas, candado completo y propuesta de numeración nueva (sin aplicarla)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/simplificar-219-cierre.md",
+      "tope_usd": 25,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)",
+        "Bash(git mv *)",
+        "PowerShell(git mv *)",
+        "Bash(git merge *)",
+        "PowerShell(git merge *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/simplificar-219",
+        "../aiw-console/tandas/anexos/simplificar-219",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "simplificar-219",
+        "TOPE": "25",
+        "TRABAJO": "{{MC}}/_tandas/registro/simplificar-219/cierre",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/simplificar-219",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "estimado_usd": 12
     }
   ]
 }

@@ -9455,6 +9455,144 @@
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       },
       "estimado_usd": 12
+    },
+    {
+      "lote": "correccion-alumnos-19dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "geo",
+      "rama": "tanda/correccion-alumnos-19dic/geo",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Corregir Geometría con lo que encontraron los alumnos (llave de API, sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/correccion-alumnos-19dic.md",
+      "tope_usd": 38,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "correccion-alumnos-19dic",
+        "TOPE": "38",
+        "PREFIJO": "GEO",
+        "AREA_TXT": "Geometría",
+        "TRABAJO": "{{MC}}/_tandas/registro/correccion-alumnos-19dic/geo",
+        "ALUMNOS": "docs/alumnos-geometria-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "ANEXOS_ALG": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "estimado_usd": 38,
+      "modelo": "opus"
+    },
+    {
+      "lote": "correccion-alumnos-19dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "est",
+      "rama": "tanda/correccion-alumnos-19dic/est",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Corregir Datos y probabilidad con lo que encontraron los alumnos (llave de API, sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/correccion-alumnos-19dic.md",
+      "tope_usd": 28,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "correccion-alumnos-19dic",
+        "TOPE": "28",
+        "PREFIJO": "EST",
+        "AREA_TXT": "Datos y probabilidad",
+        "TRABAJO": "{{MC}}/_tandas/registro/correccion-alumnos-19dic/est",
+        "ALUMNOS": "docs/alumnos-estadistica-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "ANEXOS_ALG": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "estimado_usd": 28,
+      "modelo": "opus"
+    },
+    {
+      "lote": "correccion-alumnos-19dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "fun",
+      "rama": "tanda/correccion-alumnos-19dic/fun",
+      "relacion": "cadena",
+      "depende_de": [],
+      "titulo": "Corregir Funciones con lo que encontraron los alumnos (llave de API, sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/correccion-alumnos-19dic.md",
+      "tope_usd": 24,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LOTE": "correccion-alumnos-19dic",
+        "TOPE": "24",
+        "PREFIJO": "FUN",
+        "AREA_TXT": "Funciones",
+        "TRABAJO": "{{MC}}/_tandas/registro/correccion-alumnos-19dic/fun",
+        "ALUMNOS": "docs/alumnos-funciones-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/correccion-alumnos-19dic",
+        "ANEXOS_ALG": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
+      },
+      "estimado_usd": 24,
+      "modelo": "opus"
     }
   ]
 }

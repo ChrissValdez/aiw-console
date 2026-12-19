@@ -8979,6 +8979,186 @@
         "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md"
       },
       "estimado_usd": 12
+    },
+    {
+      "lote": "algebra-ocho-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "q1",
+      "rama": "tanda/algebra-ocho-18dic/q1",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-19 y ALG-44 (se quedan igual en el temario simplificado) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-ocho-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-19 ALG-44",
+        "LECS_TXT": "ALG-19 y ALG-44",
+        "PRIMERO": "ALG-19",
+        "FUERA": "Segunda tanda del piloto de Chris (18-dic): lecciones que se quedan igual en el temario simplificado, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-ocho-18dic/q1",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-ocho-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-ocho-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "q2",
+      "rama": "tanda/algebra-ocho-18dic/q2",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-05 y ALG-20 (se quedan igual en el temario simplificado) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-ocho-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-05 ALG-20",
+        "LECS_TXT": "ALG-05 y ALG-20",
+        "PRIMERO": "ALG-05",
+        "FUERA": "Segunda tanda del piloto de Chris (18-dic): lecciones que se quedan igual en el temario simplificado, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-ocho-18dic/q2",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-ocho-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-ocho-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "q3",
+      "rama": "tanda/algebra-ocho-18dic/q3",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-31 y ALG-63 (se quedan igual en el temario simplificado) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-ocho-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-31 ALG-63",
+        "LECS_TXT": "ALG-31 y ALG-63",
+        "PRIMERO": "ALG-31",
+        "FUERA": "Segunda tanda del piloto de Chris (18-dic): lecciones que se quedan igual en el temario simplificado, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-ocho-18dic/q3",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-ocho-18dic"
+      },
+      "estimado_usd": 25
+    },
+    {
+      "lote": "algebra-ocho-18dic",
+      "tipo": "claude",
+      "linea": "B",
+      "atencion": "SEMI_ATTENDED",
+      "esfuerzo": "high",
+      "id": "q4",
+      "rama": "tanda/algebra-ocho-18dic/q4",
+      "relacion": "paralelo",
+      "depende_de": [],
+      "titulo": "Corregir ALG-37 y ALG-55 (se quedan igual en el temario simplificado) con lo que encontraron los alumnos y lo que decidió Chris (sin fusionar)",
+      "repo": "cantu-lessons",
+      "instrucciones": "instrucciones/algebra-correccion-18dic.md",
+      "tope_usd": 50,
+      "aprobado": true,
+      "permisos_extra": [
+        "Bash(git clone *)",
+        "PowerShell(git clone *)",
+        "Bash(git fetch *)",
+        "PowerShell(git fetch *)",
+        "Bash(git -C *)"
+      ],
+      "dirs_extra": [
+        "_tandas/registro",
+        "_tandas/algebra-ocho-18dic",
+        "../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "../aiw-console/tandas/anexos/claridad-17dic",
+        "../aiw-console/context/metodo-cantu"
+      ],
+      "vars": {
+        "MC": "{{MC}}",
+        "LECS": "ALG-37 ALG-55",
+        "LECS_TXT": "ALG-37 y ALG-55",
+        "PRIMERO": "ALG-37",
+        "FUERA": "Segunda tanda del piloto de Chris (18-dic): lecciones que se quedan igual en el temario simplificado, dos por sesión.",
+        "TOPE": "50",
+        "TRABAJO": "{{MC}}/_tandas/registro/algebra-ocho-18dic/q4",
+        "ALUMNOS": "{{MC}}/_tandas/registro/algebra-alumnos-18dic",
+        "ANEXOS": "{{MC}}/../aiw-console/tandas/anexos/algebra-correccion-18dic",
+        "CLARIDAD": "{{MC}}/../aiw-console/tandas/anexos/claridad-17dic",
+        "REGLAS_CASA": "{{MC}}/../aiw-console/context/metodo-cantu/REGLAS.md",
+        "LOTE": "algebra-ocho-18dic"
+      },
+      "estimado_usd": 25
     }
   ]
 }
